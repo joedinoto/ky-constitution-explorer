@@ -82,7 +82,7 @@ toc_lines = [
     "# Constitution of Kentucky (1891–2026)",
     "",
     "**Ratified:** August 3, 1891 (revised September 28, 1891) &bull; **Includes amendments ratified on or before November 3, 2026**  ",
-    "**Companion Files:** [Executive Summary & Amendment Analysis](KY_CONSTITUTION_SUMMARY.md) &bull; [Word Count & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone Analysis](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](output_html/kentucky_constitution.html)",
+    "**Companion Files:** [Executive Summary](KY_CONSTITUTION_SUMMARY.md) &bull; [Word & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](output_html/kentucky_constitution.html)",
     "",
     "---",
     "",
