@@ -1,14 +1,14 @@
 # Constitution of Kentucky (1891–2026)
 
 **Ratified:** August 3, 1891 (revised September 28, 1891) &bull; **Includes amendments ratified on or before November 3, 2026**  
-**Companion Files:** [Executive Summary & Amendment Analysis](KY_CONSTITUTION_SUMMARY.md) &bull; Interactive Offline HTML App (`output_html/kentucky_constitution.html`)
+**Companion Files:** [Executive Summary & Amendment Analysis](KY_CONSTITUTION_SUMMARY.md) &bull; [Word Count & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone Analysis](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](output_html/kentucky_constitution.html)
 
 ---
 
 ## Table of Contents
 
 ### PREAMBLE
-- <a id="toc-preamble"></a>[**Preamble**](#preamble)
+- <a id="toc-section-preamble"></a>[**Preamble**](#section-preamble)
 ### BILL OF RIGHTS
 - <a id="toc-bill-of-rights"></a>[**Bill of Rights**](#bill-of-rights)
 - <a id="toc-section-1"></a>[**Section 1**](#section-1) — Rights of life, liberty, worship, pursuit of safety and happiness, free
@@ -324,7 +324,7 @@
 
 ## PREAMBLE
 
-<a id="preamble"></a>
+<a id="section-preamble"></a>
 #### Preamble
 
 > **Status:** Original 1891 Text (Unamended)
@@ -337,7 +337,7 @@ blessings, do ordain and establish this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=309) &bull; [↑ Back to TOC Entry](#toc-preamble) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=309) &bull; [↑ Back to TOC Entry](#toc-section-preamble) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 

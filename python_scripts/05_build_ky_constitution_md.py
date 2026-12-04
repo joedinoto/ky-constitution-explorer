@@ -39,7 +39,7 @@ for _, r in df_sec.iterrows():
     idx = int(r["index_order"])
     sec_id = str(r["section_id"]).strip()
     title_str = str(r["section_title"]).strip()
-    anchor = re.sub(r"[^a-zA-Z0-9]+", "-", sec_id.lower()).strip("-")
+    anchor = "section-preamble" if sec_id.lower() == "preamble" else re.sub(r"[^a-zA-Z0-9]+", "-", sec_id.lower()).strip("-")
 
     m_num = re.match(r"^Section\s+([0-9]+[A-Z]?)$", sec_id, flags=re.IGNORECASE)
     if m_num:
@@ -82,7 +82,7 @@ toc_lines = [
     "# Constitution of Kentucky (1891–2026)",
     "",
     "**Ratified:** August 3, 1891 (revised September 28, 1891) &bull; **Includes amendments ratified on or before November 3, 2026**  ",
-    "**Companion Files:** [Executive Summary & Amendment Analysis](KY_CONSTITUTION_SUMMARY.md) &bull; Interactive Offline HTML App (`output_html/kentucky_constitution.html`)",
+    "**Companion Files:** [Executive Summary & Amendment Analysis](KY_CONSTITUTION_SUMMARY.md) &bull; [Word Count & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone Analysis](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](output_html/kentucky_constitution.html)",
     "",
     "---",
     "",
