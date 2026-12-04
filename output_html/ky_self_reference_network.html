@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kentucky Constitution — Self-Reference Citation Network</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; overflow: hidden; }
+  #hud { position: fixed; top: 14px; left: 14px; z-index: 10; background: rgba(15,23,42,0.92); border: 1px solid #334155; border-radius: 8px; padding: 14px 16px; max-width: 340px; }
+  #hud h1 { margin: 0 0 6px; font-size: 15px; color: #93c5fd; }
+  #hud p { margin: 0 0 8px; font-size: 12px; color: #cbd5e1; line-height: 1.45; }
+  #info-box { font-size: 12px; border-top: 1px solid #334155; padding-top: 8px; color: #e2e8f0; }
+  a { color: #60a5fa; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: grab; }
+</style>
+</head>
+<body>
+
+  <h1>KY Constitution Cross-Reference Map</h1>
+  <p>54 connected sections &bull; 47 directed citations.<br/>Drag nodes to rearrange; hover or click a node to inspect citations.</p>
+  <div id="info-box">Hover over any section node to inspect its incoming &amp; outgoing citations.</div>
+</div>
+<canvas id="net"></canvas>
+<script>
+const NODES = [{"id": "Section 100", "short": "\u00a7100", "title": "Qualifications of officers for counties and districts.", "dept": "THE EXECUTIVE DEPARTMENT", "anchor": "section-100", "in_deg": 0, "out_deg": 2}, {"id": "Section 110", "short": "\u00a7110", "title": "Composition -- Jurisdiction -- Quorum -- Special justices -- Districts --", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-110", "in_deg": 1, "out_deg": 0}, {"id": "Section 111", "short": "\u00a7111", "title": "Composition -- Jurisdiction -- Administration -- Panels.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-111", "in_deg": 1, "out_deg": 0}, {"id": "Section 112", "short": "\u00a7112", "title": "Location -- Circuits -- Composition -- Administration -- Jurisdiction.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-112", "in_deg": 1, "out_deg": 0}, {"id": "Section 113", "short": "\u00a7113", "title": "Location -- Districts -- Composition -- Administration -- Trial", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-113", "in_deg": 1, "out_deg": 0}, {"id": "Section 114", "short": "\u00a7114", "title": "Selection -- Removal.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-114", "in_deg": 1, "out_deg": 0}, {"id": "Section 115", "short": "\u00a7115", "title": "Right of appeal -- Procedure.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-115", "in_deg": 1, "out_deg": 0}, {"id": "Section 116", "short": "\u00a7116", "title": "Rules governing jurisdiction, personnel, procedure, bar membership.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-116", "in_deg": 1, "out_deg": 0}, {"id": "Section 117", "short": "\u00a7117", "title": "Election.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-117", "in_deg": 1, "out_deg": 0}, {"id": "Section 118", "short": "\u00a7118", "title": "Vacancies.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-118", "in_deg": 1, "out_deg": 1}, {"id": "Section 119", "short": "\u00a7119", "title": "Terms of office.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-119", "in_deg": 1, "out_deg": 0}, {"id": "Section 120", "short": "\u00a7120", "title": "Compensation -- Expenses.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-120", "in_deg": 1, "out_deg": 0}, {"id": "Section 121", "short": "\u00a7121", "title": "Retirement and removal.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-121", "in_deg": 1, "out_deg": 0}, {"id": "Section 122", "short": "\u00a7122", "title": "Eligibility.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-122", "in_deg": 1, "out_deg": 0}, {"id": "Section 123", "short": "\u00a7123", "title": "Prohibited activities.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-123", "in_deg": 1, "out_deg": 0}, {"id": "Section 124", "short": "\u00a7124", "title": "Conflicting provisions.", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-124", "in_deg": 0, "out_deg": 17}, {"id": "Section 125", "short": "\u00a7125", "title": "(Repealed 1975)", "dept": "THE JUDICIAL DEPARTMENT", "anchor": "section-125", "in_deg": 1, "out_deg": 0}, {"id": "Section 140", "short": "\u00a7140", "title": "County Court for each county -- Judge -- Compensation -- Commission", "dept": "COUNTY COURTS", "anchor": "section-140", "in_deg": 1, "out_deg": 0}, {"id": "Section 142", "short": "\u00a7142", "title": "Justices' districts -- One Justice for each district -- Jurisdiction and", "dept": "JUSTICES OF THE PEACE", "anchor": "section-142", "in_deg": 1, "out_deg": 1}, {"id": "Section 145", "short": "\u00a7145", "title": "Persons entitled to vote.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-145", "in_deg": 1, "out_deg": 0}, {"id": "Section 146", "short": "\u00a7146", "title": "Soldiers or sailors stationed in State are not residents.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-146", "in_deg": 1, "out_deg": 0}, {"id": "Section 147", "short": "\u00a7147", "title": "Registration of voters -- Manner of voting -- Absent voting -- Voting", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-147", "in_deg": 1, "out_deg": 0}, {"id": "Section 148", "short": "\u00a7148", "title": "Number of elections -- Day and hours of election -- Qualifications of", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-148", "in_deg": 1, "out_deg": 0}, {"id": "Section 149", "short": "\u00a7149", "title": "Privilege from arrest during voting.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-149", "in_deg": 1, "out_deg": 0}, {"id": "Section 150", "short": "\u00a7150", "title": "Disqualification from office for using money or property to secure or", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-150", "in_deg": 1, "out_deg": 0}, {"id": "Section 151", "short": "\u00a7151", "title": "Person guilty of fraud, intimidation, bribery, or corrupt practice to be", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-151", "in_deg": 1, "out_deg": 0}, {"id": "Section 152", "short": "\u00a7152", "title": "Vacancies -- When filled by appointment, when by election-- Who to", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-152", "in_deg": 2, "out_deg": 0}, {"id": "Section 153", "short": "\u00a7153", "title": "Power of General Assembly as to elections.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-153", "in_deg": 1, "out_deg": 0}, {"id": "Section 154", "short": "\u00a7154", "title": "Laws as to sale or gift of liquor on election days.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-154", "in_deg": 1, "out_deg": 0}, {"id": "Section 155", "short": "\u00a7155", "title": "School elections not governed by Constitution.", "dept": "SUFFRAGE AND ELECTIONS", "anchor": "section-155", "in_deg": 0, "out_deg": 10}, {"id": "Section 157", "short": "\u00a7157", "title": "Maximum tax rate for cities, counties, and taxing districts.", "dept": "MUNICIPALITIES", "anchor": "section-157", "in_deg": 1, "out_deg": 0}, {"id": "Section 157A", "short": "\u00a7157A", "title": "Credit of Commonwealth may be loaned or given to county for roads", "dept": "MUNICIPALITIES", "anchor": "section-157a", "in_deg": 0, "out_deg": 1}, {"id": "Section 166", "short": "\u00a7166", "title": "Expiration of city charters granted prior to Constitution.", "dept": "MUNICIPALITIES", "anchor": "section-166", "in_deg": 0, "out_deg": 1}, {"id": "Section 167", "short": "\u00a7167", "title": "Time of election of city, urban-county, and town officers.", "dept": "MUNICIPALITIES", "anchor": "section-167", "in_deg": 1, "out_deg": 0}, {"id": "Section 170", "short": "\u00a7170", "title": "Property exempt from taxation -- Cities may exempt factories for five", "dept": "REVENUE AND TAXATION", "anchor": "section-170", "in_deg": 1, "out_deg": 2}, {"id": "Section 171", "short": "\u00a7171", "title": "State tax to be levied -- Taxes to be levied and collected for public", "dept": "REVENUE AND TAXATION", "anchor": "section-171", "in_deg": 2, "out_deg": 0}, {"id": "Section 172", "short": "\u00a7172", "title": "Property to be assessed at fair cash value -- Punishment of assessor for", "dept": "REVENUE AND TAXATION", "anchor": "section-172", "in_deg": 3, "out_deg": 0}, {"id": "Section 172A", "short": "\u00a7172A", "title": "Assessment for ad valorem tax purposes of agricultural and", "dept": "REVENUE AND TAXATION", "anchor": "section-172a", "in_deg": 0, "out_deg": 2}, {"id": "Section 172B", "short": "\u00a7172B", "title": "Property assessment or reassessment moratoriums.", "dept": "REVENUE AND TAXATION", "anchor": "section-172b", "in_deg": 0, "out_deg": 3}, {"id": "Section 184", "short": "\u00a7184", "title": "Common school fund -- What constitutes -- Use -- Vote on tax for", "dept": "EDUCATION", "anchor": "section-184", "in_deg": 1, "out_deg": 0}, {"id": "Section 188", "short": "\u00a7188", "title": "Refund of Federal direct tax part of school fund -- Irredeemable bond.", "dept": "EDUCATION", "anchor": "section-188", "in_deg": 0, "out_deg": 1}, {"id": "Section 213", "short": "\u00a7213", "title": "Railroad companies to handle traffic with connecting carriers without", "dept": "RAILROADS AND COMMERCE", "anchor": "section-213", "in_deg": 1, "out_deg": 0}, {"id": "Section 214", "short": "\u00a7214", "title": "Railroad not to make exclusive or preferential contract.", "dept": "RAILROADS AND COMMERCE", "anchor": "section-214", "in_deg": 1, "out_deg": 0}, {"id": "Section 215", "short": "\u00a7215", "title": "Freight to be handled without discrimination.", "dept": "RAILROADS AND COMMERCE", "anchor": "section-215", "in_deg": 1, "out_deg": 0}, {"id": "Section 217", "short": "\u00a7217", "title": "Penalties for violating Sections 213, 214, 215, or 216 -- Attorney", "dept": "RAILROADS AND COMMERCE", "anchor": "section-217", "in_deg": 0, "out_deg": 3}, {"id": "Section 228", "short": "\u00a7228", "title": "Oath of officers and attorneys.", "dept": "GENERAL PROVISIONS", "anchor": "section-228", "in_deg": 1, "out_deg": 0}, {"id": "Section 240", "short": "\u00a7240", "title": "Pardon of person convicted of dueling.", "dept": "GENERAL PROVISIONS", "anchor": "section-240", "in_deg": 0, "out_deg": 1}, {"id": "Section 3", "short": "\u00a73", "title": "Men are equal -- No exclusive grant except for public services -- Property", "dept": "BILL OF RIGHTS", "anchor": "section-3", "in_deg": 1, "out_deg": 0}, {"id": "Section 49", "short": "\u00a749", "title": "Power to contract debts -- Limit.", "dept": "THE LEGISLATIVE DEPARTMENT", "anchor": "section-49", "in_deg": 1, "out_deg": 0}, {"id": "Section 50", "short": "\u00a750", "title": "Purposes for which debt may be contracted -- Tax to discharge -- Public", "dept": "THE LEGISLATIVE DEPARTMENT", "anchor": "section-50", "in_deg": 0, "out_deg": 1}, {"id": "Section 95", "short": "\u00a795", "title": "Time of election of elected Constitutional State officers.", "dept": "THE EXECUTIVE DEPARTMENT", "anchor": "section-95", "in_deg": 1, "out_deg": 0}, {"id": "Section 96", "short": "\u00a796", "title": "Compensation of Constitutional State officers.", "dept": "THE EXECUTIVE DEPARTMENT", "anchor": "section-96", "in_deg": 0, "out_deg": 1}, {"id": "Section 97", "short": "\u00a797", "title": "Commonwealth's Attorney and Circuit Court Clerk -- Election -- Term.", "dept": "THE EXECUTIVE DEPARTMENT", "anchor": "section-97", "in_deg": 1, "out_deg": 0}, {"id": "Section 99", "short": "\u00a799", "title": "County officers, justices of the peace, and constables -- Election -- Term.", "dept": "THE EXECUTIVE DEPARTMENT", "anchor": "section-99", "in_deg": 2, "out_deg": 0}];
+const EDGES = [{"source": "Section 50", "target": "Section 49"}, {"source": "Section 96", "target": "Section 95"}, {"source": "Section 100", "target": "Section 97"}, {"source": "Section 100", "target": "Section 99"}, {"source": "Section 118", "target": "Section 152"}, {"source": "Section 124", "target": "Section 110"}, {"source": "Section 124", "target": "Section 111"}, {"source": "Section 124", "target": "Section 112"}, {"source": "Section 124", "target": "Section 113"}, {"source": "Section 124", "target": "Section 114"}, {"source": "Section 124", "target": "Section 115"}, {"source": "Section 124", "target": "Section 116"}, {"source": "Section 124", "target": "Section 117"}, {"source": "Section 124", "target": "Section 118"}, {"source": "Section 124", "target": "Section 119"}, {"source": "Section 124", "target": "Section 120"}, {"source": "Section 124", "target": "Section 121"}, {"source": "Section 124", "target": "Section 122"}, {"source": "Section 124", "target": "Section 123"}, {"source": "Section 124", "target": "Section 125"}, {"source": "Section 124", "target": "Section 140"}, {"source": "Section 124", "target": "Section 142"}, {"source": "Section 142", "target": "Section 99"}, {"source": "Section 155", "target": "Section 145"}, {"source": "Section 155", "target": "Section 146"}, {"source": "Section 155", "target": "Section 147"}, {"source": "Section 155", "target": "Section 148"}, {"source": "Section 155", "target": "Section 149"}, {"source": "Section 155", "target": "Section 150"}, {"source": "Section 155", "target": "Section 151"}, {"source": "Section 155", "target": "Section 152"}, {"source": "Section 155", "target": "Section 153"}, {"source": "Section 155", "target": "Section 154"}, {"source": "Section 157A", "target": "Section 157"}, {"source": "Section 166", "target": "Section 167"}, {"source": "Section 170", "target": "Section 3"}, {"source": "Section 170", "target": "Section 172"}, {"source": "Section 172A", "target": "Section 171"}, {"source": "Section 172A", "target": "Section 172"}, {"source": "Section 172B", "target": "Section 170"}, {"source": "Section 172B", "target": "Section 171"}, {"source": "Section 172B", "target": "Section 172"}, {"source": "Section 188", "target": "Section 184"}, {"source": "Section 217", "target": "Section 213"}, {"source": "Section 217", "target": "Section 214"}, {"source": "Section 217", "target": "Section 215"}, {"source": "Section 240", "target": "Section 228"}];
+const canvas = document.getElementById("net");
+const ctx = canvas.getContext("2d");
+let W = canvas.width = window.innerWidth;
+let H = canvas.height = window.innerHeight;
+window.addEventListener("resize", () => { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; });
+
+const DEPT_COLORS = {};
+const PALETTE = ["#38bdf8","#fbbf24","#34d399","#f87171","#a78bfa","#fb923c","#f472b6","#2dd4bf","#a3e635","#60a5fa","#e879f9","#facc15"];
+let cIdx = 0;
+NODES.forEach((n, i) => {
+  if (!DEPT_COLORS[n.dept]) DEPT_COLORS[n.dept] = PALETTE[cIdx++ % PALETTE.length];
+  const angle = (i / NODES.length) * Math.PI * 2;
+  const rad = Math.min(W, H) * 0.34;
+  n.x = W / 2 + Math.cos(angle) * rad + (Math.random() - 0.5) * 40;
+  n.y = H / 2 + Math.sin(angle) * rad + (Math.random() - 0.5) * 40;
+  n.vx = 0; n.vy = 0;
+  n.r = 7 + Math.min(18, n.in_deg * 2.5);
+});
+
+const nodeMap = Object.fromEntries(NODES.map(n => [n.id, n]));
+let dragNode = null, hoverNode = null;
+
+function step() {
+  for (let i = 0; i < NODES.length; i++) {
+    const a = NODES[i];
+    a.vx += (W / 2 - a.x) * 0.0012;
+    a.vy += (H / 2 - a.y) * 0.0012;
+    for (let j = i + 1; j < NODES.length; j++) {
+      const b = NODES[j];
+      let dx = a.x - b.x, dy = a.y - b.y;
+      let d2 = dx * dx + dy * dy + 1;
+      let f = 1400 / d2;
+      let d = Math.sqrt(d2);
+      a.vx += (dx / d) * f; a.vy += (dy / d) * f;
+      b.vx -= (dx / d) * f; b.vy -= (dy / d) * f;
+    }
+  }
+  EDGES.forEach(e => {
+    const s = nodeMap[e.source], t = nodeMap[e.target];
+    if (!s || !t) return;
+    let dx = t.x - s.x, dy = t.y - s.y;
+    let d = Math.sqrt(dx * dx + dy * dy) || 1;
+    let f = (d - 115) * 0.008;
+    s.vx += (dx / d) * f; s.vy += (dy / d) * f;
+    t.vx -= (dx / d) * f; t.vy -= (dy / d) * f;
+  });
+  NODES.forEach(n => {
+    if (n === dragNode) return;
+    n.vx *= 0.85; n.vy *= 0.85;
+    n.x = Math.max(30, Math.min(W - 30, n.x + n.vx));
+    n.y = Math.max(30, Math.min(H - 30, n.y + n.vy));
+  });
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  EDGES.forEach(e => {
+    const s = nodeMap[e.source], t = nodeMap[e.target];
+    if (!s || !t) return;
+    const isHi = hoverNode && (hoverNode.id === s.id || hoverNode.id === t.id);
+    ctx.strokeStyle = isHi ? "#fbbf24" : "rgba(148,163,184,0.25)";
+    ctx.lineWidth = isHi ? 2 : 1;
+    ctx.beginPath(); ctx.moveTo(s.x, s.y); ctx.lineTo(t.x, t.y); ctx.stroke();
+    const ang = Math.atan2(t.y - s.y, t.x - s.x);
+    const ax = t.x - Math.cos(ang) * (t.r + 4), ay = t.y - Math.sin(ang) * (t.r + 4);
+    ctx.fillStyle = isHi ? "#fbbf24" : "rgba(148,163,184,0.45)";
+    ctx.beginPath();
+    ctx.moveTo(ax, ay);
+    ctx.lineTo(ax - 7 * Math.cos(ang - 0.35), ay - 7 * Math.sin(ang - 0.35));
+    ctx.lineTo(ax - 7 * Math.cos(ang + 0.35), ay - 7 * Math.sin(ang + 0.35));
+    ctx.closePath(); ctx.fill();
+  });
+  NODES.forEach(n => {
+    ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+    ctx.fillStyle = DEPT_COLORS[n.dept]; ctx.fill();
+    ctx.lineWidth = (hoverNode && hoverNode.id === n.id) ? 2.5 : 1;
+    ctx.strokeStyle = "#ffffff"; ctx.stroke();
+    ctx.fillStyle = "#f8fafc"; ctx.font = "bold 10.5px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText(n.short, n.x, n.y - n.r - 4);
+  });
+}
+
+function loop() { step(); draw(); requestAnimationFrame(loop); }
+loop();
+
+canvas.addEventListener("mousemove", e => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  if (dragNode) { dragNode.x = mx; dragNode.y = my; return; }
+  hoverNode = NODES.find(n => Math.hypot(n.x - mx, n.y - my) <= n.r + 4) || null;
+  canvas.style.cursor = hoverNode ? "pointer" : "grab";
+  if (hoverNode) {
+    const cites = EDGES.filter(x => x.source === hoverNode.id).map(x => x.target).join(", ") || "None";
+    const citedBy = EDGES.filter(x => x.target === hoverNode.id).map(x => x.source).join(", ") || "None";
+    document.getElementById("info-box").innerHTML =
+      `<strong>${hoverNode.id}</strong> (${hoverNode.dept})<br/><em>${hoverNode.title}</em><br/><br/>` +
+      `<strong>Cites (${hoverNode.out_deg}):</strong> ${cites}<br/>` +
+      `<strong>Cited by (${hoverNode.in_deg}):</strong> ${citedBy}<br/>` +
+      `<a href="kentucky_constitution.html#${hoverNode.anchor}" target="_blank">Open in Constitution Reader &nearr;</a>`;
+  }
+});
+canvas.addEventListener("mousedown", () => { if (hoverNode) dragNode = hoverNode; });
+window.addEventListener("mouseup", () => { dragNode = null; });
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+phrase,count,type
+general assembly,187,bigram_content
+assembly shall,73,bigram_content
+supreme court,47,bigram_content
+governor shall,36,bigram_content
+repeal ratified,32,bigram_content
+time repeal,32,bigram_content
+ratified november,32,bigram_content
+court shall,31,bigram_content
+city town,31,bigram_content
+shall elected,27,bigram_content
+circuit court,25,bigram_content
+person shall,22,bigram_content
+court appeals,21,bigram_content
+shall power,20,bigram_content
+shall provide,19,bigram_content
+provided law,19,bigram_content
+read time,18,bigram_content
+general law,18,bigram_content
+catchline read,18,bigram_content
+lieutenant governor,18,bigram_content
+general assembly shall,72,trigram_content
+repeal ratified november,32,trigram_content
+read time repeal,18,trigram_content
+catchline read time,18,trigram_content
+ratified november effective,17,trigram_content
+november effective january,17,trigram_content
+catchline time repeal,14,trigram_content
+supreme court shall,13,trigram_content
+assembly shall provide,13,trigram_content
+general assembly provide,13,trigram_content
+lieutenant governor shall,12,trigram_content
+governor lieutenant governor,11,trigram_content
+justice supreme court,11,trigram_content
+house general assembly,10,trigram_content
+county city town,10,trigram_content
+city town county,10,trigram_content
+members elected house,9,trigram_content
+provide general law,8,trigram_content
+judge court appeals,7,trigram_content
+assembly shall power,7,trigram_content
+of the,421,bigram_all
+shall be,338,bigram_all
+general assembly,187,bigram_all
+the general,183,bigram_all
+to the,131,bigram_all
+for the,127,bigram_all
+by the,116,bigram_all
+may be,98,bigram_all
+in the,88,bigram_all
+the same,75,bigram_all
+shall have,73,bigram_all
+assembly shall,72,bigram_all
+by law,70,bigram_all
+and the,69,bigram_all
+the commonwealth,67,bigram_all
+this constitution,64,bigram_all
+to be,64,bigram_all
+of any,60,bigram_all
+the governor,60,bigram_all
+in this,58,bigram_all
+the general assembly,178,trigram_all
+general assembly shall,71,trigram_all
+as may be,42,trigram_all
+the supreme court,42,trigram_all
+of the general,40,trigram_all
+general assembly may,38,trigram_all
+of the commonwealth,36,trigram_all
+repeal ratified on,32,trigram_all
+at time of,32,trigram_all
+time of repeal,32,trigram_all
+ratified on november,32,trigram_all
+the court of,25,trigram_all
+by the general,24,trigram_all
+of the state,22,trigram_all
+shall be elected,22,trigram_all
+shall not be,22,trigram_all
+in this state,22,trigram_all
+be prescribed by,21,trigram_all
+court of appeals,21,trigram_all
+shall have been,20,trigram_all

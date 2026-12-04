@@ -1,0 +1,278 @@
+index_order,major_category,sub_category,section_id,section_title,word_count,char_count,is_repealed,amendment_count
+0,PREAMBLE,,Preamble,Preamble,34,223,False,0
+1,BILL OF RIGHTS,,Bill of Rights,Bill of Rights,19,122,False,0
+2,BILL OF RIGHTS,,Section 1,"Rights of life, liberty, worship, pursuit of safety and happiness, free",156,1001,False,0
+3,BILL OF RIGHTS,,Section 2,Absolute and arbitrary power denied.,23,140,False,0
+4,BILL OF RIGHTS,,Section 3,Men are equal -- No exclusive grant except for public services -- Property,75,462,False,0
+5,BILL OF RIGHTS,,Section 4,"Power inherent in the people -- Right to alter, reform, or abolish",60,367,False,0
+6,BILL OF RIGHTS,,Section 5,Right of religious freedom.,132,763,False,0
+7,BILL OF RIGHTS,,Section 6,Elections to be free and equal.,7,38,False,0
+8,BILL OF RIGHTS,,Section 7,Right of trial by jury.,28,168,False,0
+9,BILL OF RIGHTS,,Section 8,Freedom of speech and of the press.,56,324,False,0
+10,BILL OF RIGHTS,,Section 9,Truth may be given in evidence in prosecution for publishing matters,79,463,False,0
+11,BILL OF RIGHTS,,Section 10,Security from search and seizure -- Conditions of issuance of warrant.,49,298,False,0
+12,BILL OF RIGHTS,,Section 11,Rights of accused in criminal prosecution -- Change of venue.,142,788,False,0
+13,BILL OF RIGHTS,,Section 12,Indictable offense not to be prosecuted by information -- Exceptions.,49,282,False,0
+14,BILL OF RIGHTS,,Section 13,Double jeopardy -- Property not to be taken for public use without,45,265,False,0
+15,BILL OF RIGHTS,,Section 14,Right of judicial remedy for injury -- Speedy trial.,38,214,False,0
+16,BILL OF RIGHTS,,Section 15,Laws to be suspended only by General Assembly.,16,92,False,0
+17,BILL OF RIGHTS,,Section 16,Right to bail -- Habeas corpus.,48,288,False,0
+18,BILL OF RIGHTS,,Section 17,"Excessive bail or fine, or cruel punishment, prohibited.",14,98,False,0
+19,BILL OF RIGHTS,,Section 18,Imprisonment for debt restricted.,39,214,False,0
+20,BILL OF RIGHTS,,Section 19,Ex post facto law or law impairing contract forbidden -- Rules of,193,1127,False,1
+21,BILL OF RIGHTS,,Section 20,"Attainder, operation of restricted.",35,210,False,0
+22,BILL OF RIGHTS,,Section 21,Descent in case of suicide or casualty.,38,206,False,0
+23,BILL OF RIGHTS,,Section 22,Standing armies restricted -- Military subordinate to civil -- Quartering,69,382,False,0
+24,BILL OF RIGHTS,,Section 23,"No office of nobility or hereditary distinction, or for longer than a term",34,191,False,0
+25,BILL OF RIGHTS,,Section 24,Emigration to be free.,8,50,False,0
+26,BILL OF RIGHTS,,Section 25,Slavery and involuntary servitude forbidden.,23,146,False,0
+27,BILL OF RIGHTS,,Section 26,General powers subordinate to Bill of Rights -- Laws contrary thereto,51,304,False,0
+28,RIGHTS OF VICTIMS OF CRIME,,Section 26A,Rights of victims of crime.,570,3458,False,1
+29,DISTRIBUTION OF THE POWERS OF GOVERNMENT,,Section 27,"Powers of government divided among legislative, executive, and judicial",51,312,False,0
+30,DISTRIBUTION OF THE POWERS OF GOVERNMENT,,Section 28,One department not to exercise power belonging to another.,32,208,False,0
+31,THE LEGISLATIVE DEPARTMENT,,Section 29,Legislative power vested in General Assembly.,27,170,False,0
+32,THE LEGISLATIVE DEPARTMENT,,Section 30,Term of office of Senators and Representatives.,57,344,False,1
+33,THE LEGISLATIVE DEPARTMENT,,Section 31,Time of election and term of office of Senators and Representatives.,50,298,False,1
+34,THE LEGISLATIVE DEPARTMENT,,Section 32,Qualifications of Senators and Representatives.,112,583,False,0
+35,THE LEGISLATIVE DEPARTMENT,,Section 33,Senatorial and Representative districts.,173,1097,False,0
+36,THE LEGISLATIVE DEPARTMENT,,Section 34,Officers of Houses of General Assembly.,22,140,False,0
+37,THE LEGISLATIVE DEPARTMENT,,Section 35,Number of Senators and Representatives.,14,92,False,0
+38,THE LEGISLATIVE DEPARTMENT,,Section 36,Time and place of meetings of General Assembly.,226,1362,False,2
+39,THE LEGISLATIVE DEPARTMENT,,Section 37,Majority constitutes quorum -- Powers of less than a quorum.,58,312,False,0
+40,THE LEGISLATIVE DEPARTMENT,,Section 38,"Each House to judge qualifications, elections, and returns of its",35,217,False,0
+41,THE LEGISLATIVE DEPARTMENT,,Section 39,Powers of each House as to rules and conduct of members -- Contempt -,164,919,False,0
+42,THE LEGISLATIVE DEPARTMENT,,Section 40,Journals -- When vote to be entered.,43,229,False,0
+43,THE LEGISLATIVE DEPARTMENT,,Section 41,Adjournment during session.,35,194,False,0
+44,THE LEGISLATIVE DEPARTMENT,,Section 42,Compensation of members -- Length of sessions -- Legislative day.,112,678,False,2
+45,THE LEGISLATIVE DEPARTMENT,,Section 43,Privileges from arrest and from questioning as to speech or debate.,60,343,False,0
+46,THE LEGISLATIVE DEPARTMENT,,Section 44,Ineligibility of members to civil office created or given increased,66,386,False,0
+47,THE LEGISLATIVE DEPARTMENT,,Section 45,Collector of public money ineligible unless he has quietus.,69,391,False,0
+48,THE LEGISLATIVE DEPARTMENT,,Section 46,"Bills must be reported by committee, printed, and read -- How bill",198,1065,False,0
+49,THE LEGISLATIVE DEPARTMENT,,Section 47,Bills to raise revenue must originate in House of Representatives.,37,238,False,0
+50,THE LEGISLATIVE DEPARTMENT,,Section 48,Resources of Sinking Fund not to be diminished -- Preservation of fund.,85,454,False,0
+51,THE LEGISLATIVE DEPARTMENT,,Section 49,Power to contract debts -- Limit.,86,533,False,0
+52,THE LEGISLATIVE DEPARTMENT,,Section 50,Purposes for which debt may be contracted -- Tax to discharge -- Public,135,772,False,0
+53,THE LEGISLATIVE DEPARTMENT,,Section 51,"Law may not relate to more than one subject, to be expressed in title --",65,378,False,0
+54,THE LEGISLATIVE DEPARTMENT,,Section 52,General Assembly may not release debt to State or to county or city.,40,256,False,0
+55,THE LEGISLATIVE DEPARTMENT,,Section 53,"Investigation of accounts of Treasurer and Auditor -- Report,",82,533,False,0
+56,THE LEGISLATIVE DEPARTMENT,,Section 54,No restriction on recovery for injury or death.,26,148,False,0
+57,THE LEGISLATIVE DEPARTMENT,,Section 55,When laws to take effect -- Emergency legislation.,90,495,False,0
+58,THE LEGISLATIVE DEPARTMENT,,Section 56,Signing of bills -- Enrollment -- Presentation to Governor.,184,1030,False,0
+59,THE LEGISLATIVE DEPARTMENT,,Section 57,Member having personal interest to make disclosure and not vote.,43,232,False,0
+60,THE LEGISLATIVE DEPARTMENT,,Section 58,General Assembly not to audit nor allow private claim -- Exception --,46,290,False,0
+61,THE LEGISLATIVE DEPARTMENT,,Section 59,Local and special legislation.,604,3825,False,0
+62,THE LEGISLATIVE DEPARTMENT,,Section 60,General law not to be made special or local by amendment -- No special,188,1130,False,0
+63,THE LEGISLATIVE DEPARTMENT,,Section 61,Provision to be made for local option on sale of liquor -- Time of,92,516,False,2
+64,THE LEGISLATIVE DEPARTMENT,,Section 62,Style of laws.,24,136,False,0
+65,COUNTIES AND COUNTY SEATS,,Section 63,Area of counties -- Boundaries -- Creation and abolishment of counties.,81,460,False,0
+66,COUNTIES AND COUNTY SEATS,,Section 64,"Division of county or removal of county seat, election required --",111,632,False,0
+67,COUNTIES AND COUNTY SEATS,,Section 65,Striking territory from county -- Liability for indebtedness.,64,351,False,0
+68,IMPEACHMENTS,,Section 66,Power of impeachment vested in House.,11,70,False,0
+69,IMPEACHMENTS,,Section 67,Trial of impeachments by Senate.,35,217,False,0
+70,IMPEACHMENTS,,Section 68,Civil officers liable to impeachment -- Judgment -- Criminal liability.,60,378,False,0
+71,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 69,Executive power vested in Governor.,25,154,False,0
+72,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 70,Election of Governor and Lieutenant Governor -- Term -- Tie vote.,99,555,False,1
+73,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 71,Gubernatorial succession.,25,152,False,1
+74,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 72,Qualifications of Governor and Lieutenant Governor -- Duties of,56,335,False,1
+75,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 73,When terms of Governor and Lieutenant Governor begin.,36,232,False,1
+76,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 74,Compensation of Governor and Lieutenant Governor.,26,161,False,1
+77,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 75,"Governor is Commander-in-Chief of army, navy and militia.",51,288,False,0
+78,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 76,Power of Governor to fill vacancies.,35,230,False,0
+79,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 77,"Power of Governor to remit fines and forfeitures, commute sentences,",150,887,False,1
+80,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 78,Governor may require information from state officers.,24,152,False,0
+81,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 79,Reports and recommendations to General Assembly.,30,180,False,0
+82,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 80,"Governor may call extraordinary session of General Assembly, adjourn",89,533,False,0
+83,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 81,Governor to enforce laws.,10,56,False,0
+84,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 82,Succession of Lieutenant Governor.,33,204,False,1
+85,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 83,(Repealed 1992),20,129,True,1
+86,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 84,When Lieutenant Governor to act as Governor -- President of the,274,1617,False,1
+87,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 85,President of Senate -- Election -- Powers.,83,475,False,1
+88,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 86,Compensation of President of the Senate.,61,364,False,1
+89,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 87,Who to act as Governor in absence of Lieutenant Governor and,126,740,False,1
+90,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 88,Signature of bills by Governor -- Veto -- Passage over veto -- Partial,272,1489,False,0
+91,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 89,Concurrent orders and resolutions on same footing as bill.,72,427,False,0
+92,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 90,Contest of election for Governor or Lieutenant Governor.,27,176,False,0
+93,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 91,Constitutional State officers -- Election -- Qualifications -- Term of,186,1094,False,1
+94,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 92,Qualifications of Attorney General.,13,89,False,0
+95,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 93,Succession of elected Constitutional State Officers -- Duties -- Inferior,134,849,False,1
+96,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 94,(Repealed 1992),18,110,True,1
+97,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 95,Time of election of elected Constitutional State officers.,51,354,False,1
+98,THE EXECUTIVE DEPARTMENT,Officers for the State at Large,Section 96,Compensation of Constitutional State officers.,17,99,False,0
+99,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 97,Commonwealth's Attorney and Circuit Court Clerk -- Election -- Term.,65,397,False,1
+100,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 98,Compensation of Commonwealth's Attorney.,109,602,False,0
+101,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 99,"County officers, justices of the peace, and constables -- Election -- Term.",90,546,False,2
+102,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 100,Qualifications of officers for counties and districts.,177,960,False,0
+103,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 101,Qualifications and jurisdiction of constables.,36,246,False,0
+104,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 102,Officers for new counties.,36,199,False,0
+105,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 103,Bonds of county officers and other officers.,56,344,False,0
+106,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 104,Abolishment of office of assessor -- Assessor may not succeed himself.,50,297,False,0
+107,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 105,Consolidation of offices of sheriff and jailer.,52,297,False,0
+108,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 106,Fees of county officers -- Fees in counties having seventy-five thousand,93,549,False,0
+109,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 107,Additional county or district offices may be created.,35,211,False,0
+110,THE EXECUTIVE DEPARTMENT,Officers for Districts and Counties,Section 108,Abolishment of office of Commonwealth's Attorney.,52,310,False,0
+111,THE JUDICIAL DEPARTMENT,,Section 109,The judicial power -- Unified system -- Impeachment.,72,449,False,1
+112,THE JUDICIAL DEPARTMENT,The Supreme Court,Section 110,Composition -- Jurisdiction -- Quorum -- Special justices -- Districts --,361,2144,False,1
+113,THE JUDICIAL DEPARTMENT,The Court of Appeals,Section 111,Composition -- Jurisdiction -- Administration -- Panels.,235,1373,False,1
+114,THE JUDICIAL DEPARTMENT,The Circuit Court,Section 112,Location -- Circuits -- Composition -- Administration -- Jurisdiction.,303,1847,False,2
+115,THE JUDICIAL DEPARTMENT,The District Court,Section 113,Location -- Districts -- Composition -- Administration -- Trial,338,2063,False,1
+116,THE JUDICIAL DEPARTMENT,Clerks of Courts,Section 114,Selection -- Removal.,81,450,False,1
+117,THE JUDICIAL DEPARTMENT,Appellate Policy -- Rule-Making Power,Section 115,Right of appeal -- Procedure.,91,526,False,1
+118,THE JUDICIAL DEPARTMENT,Appellate Policy -- Rule-Making Power,Section 116,"Rules governing jurisdiction, personnel, procedure, bar membership.",54,331,False,1
+119,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 117,Election.,33,196,False,1
+120,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 118,Vacancies.,320,1861,False,1
+121,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 119,Terms of office.,78,435,False,1
+122,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 120,Compensation -- Expenses.,49,287,False,1
+123,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 121,Retirement and removal.,136,784,False,1
+124,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 122,Eligibility.,124,656,False,1
+125,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 123,Prohibited activities.,49,273,False,1
+126,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 124,Conflicting provisions.,141,848,False,1
+127,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 125,(Repealed 1975),21,131,True,1
+128,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 126,(Repealed 1975),20,132,True,1
+129,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 127,(Repealed 1975),20,127,True,1
+130,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 128,(Repealed 1975),19,125,True,1
+131,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 129,(Repealed 1975),23,162,True,1
+132,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 130,(Repealed 1975),20,134,True,1
+133,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 131,(Repealed 1975),20,125,True,1
+134,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 132,(Repealed 1975),22,157,True,1
+135,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 133,(Repealed 1975),20,132,True,1
+136,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 134,(Repealed 1975),21,131,True,1
+137,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 135,(Repealed 1975),20,137,True,1
+138,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 136,(Repealed 1975),21,134,True,1
+139,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 137,(Repealed 1975),37,259,True,1
+140,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 138,(Repealed 1975),25,185,True,1
+141,THE JUDICIAL DEPARTMENT,Offices of Justices and Judges,Section 139,(Repealed 1975),26,176,True,1
+142,COUNTY COURTS,,Section 140,County Court for each county -- Judge -- Compensation -- Commission,78,435,False,0
+143,COUNTY COURTS,,Section 141,(Repealed 1975),20,131,True,1
+144,JUSTICES OF THE PEACE,,Section 142,Justices' districts -- One Justice for each district -- Jurisdiction and,149,902,False,0
+145,JUSTICES OF THE PEACE,,Section 143,(Repealed 1975),25,162,True,1
+146,FISCAL COURTS,,Section 144,Fiscal Court for each county -- To consist of Justices of the Peace or,119,687,False,0
+147,SUFFRAGE AND ELECTIONS,,Section 145,Persons entitled to vote.,163,896,False,2
+148,SUFFRAGE AND ELECTIONS,,Section 146,Soldiers or sailors stationed in State are not residents.,29,158,False,0
+149,SUFFRAGE AND ELECTIONS,,Section 147,Registration of voters -- Manner of voting -- Absent voting -- Voting,236,1396,False,2
+150,SUFFRAGE AND ELECTIONS,,Section 148,Number of elections -- Day and hours of election -- Qualifications of,138,812,False,1
+151,SUFFRAGE AND ELECTIONS,,Section 149,Privilege from arrest during voting.,38,233,False,0
+152,SUFFRAGE AND ELECTIONS,,Section 150,Disqualification from office for using money or property to secure or,338,2024,False,0
+153,SUFFRAGE AND ELECTIONS,,Section 151,"Person guilty of fraud, intimidation, bribery, or corrupt practice to be",77,456,False,0
+154,SUFFRAGE AND ELECTIONS,,Section 152,"Vacancies -- When filled by appointment, when by election-- Who to",290,1699,False,0
+155,SUFFRAGE AND ELECTIONS,,Section 153,Power of General Assembly as to elections.,50,324,False,0
+156,SUFFRAGE AND ELECTIONS,,Section 154,Laws as to sale or gift of liquor on election days.,30,177,False,0
+157,SUFFRAGE AND ELECTIONS,,Section 155,School elections not governed by Constitution.,58,350,False,1
+158,MUNICIPALITIES,,Section 156,(Repealed 1994),34,227,True,1
+159,MUNICIPALITIES,,Section 156A,"General Assembly authorized to provide for creation, governmental",109,748,False,1
+160,MUNICIPALITIES,,Section 156B,General Assembly authorized to permit municipal home rule for,43,256,False,1
+161,MUNICIPALITIES,,Section 157,"Maximum tax rate for cities, counties, and taxing districts.",97,581,False,1
+162,MUNICIPALITIES,,Section 157A,Credit of Commonwealth may be loaned or given to county for roads,174,1009,False,1
+163,MUNICIPALITIES,,Section 157B,"Adoption of budget required for cities, counties, and taxing districts -",147,889,False,1
+164,MUNICIPALITIES,,Section 158,"Maximum indebtedness of cities, counties, and taxing districts --",177,1135,False,1
+165,MUNICIPALITIES,,Section 159,Tax to pay indebtedness in not more than forty years must be levied.,67,396,False,0
+166,MUNICIPALITIES,,Section 160,Municipal officers -- Election and term of office -- Officers ineligible --,363,2084,False,1
+167,MUNICIPALITIES,,Section 161,"Compensation of city, county, or municipal officer not to be changed",57,332,False,0
+168,MUNICIPALITIES,,Section 162,"Unauthorized contracts of cities, counties, and municipalities are void.",43,263,False,0
+169,MUNICIPALITIES,,Section 163,Public utilities must obtain franchise to use streets.,100,594,False,0
+170,MUNICIPALITIES,,Section 164,Term of franchises limited -- Advertisement and bids.,86,516,False,0
+171,MUNICIPALITIES,,Section 165,Incompatible offices and employments.,87,497,False,0
+172,MUNICIPALITIES,,Section 166,Expiration of city charters granted prior to Constitution.,121,741,False,0
+173,MUNICIPALITIES,,Section 167,"Time of election of city, urban-county, and town officers.",36,232,False,1
+174,MUNICIPALITIES,,Section 168,Ordinance not to fix less penalty than statute for same offense --,44,261,False,0
+175,REVENUE AND TAXATION,,Section 169,Fiscal year.,19,103,False,0
+176,REVENUE AND TAXATION,,Section 170,Property exempt from taxation -- Cities may exempt factories for five,416,2622,False,6
+177,REVENUE AND TAXATION,,Section 171,State tax to be levied -- Taxes to be levied and collected for public,516,3062,False,1
+178,REVENUE AND TAXATION,,Section 172,Property to be assessed at fair cash value -- Punishment of assessor for,81,484,False,0
+179,REVENUE AND TAXATION,,Section 172A,Assessment for ad valorem tax purposes of agricultural and,172,1107,False,1
+180,REVENUE AND TAXATION,,Section 172B,Property assessment or reassessment moratoriums.,124,872,False,1
+181,REVENUE AND TAXATION,,Section 173,Officer receiving profit on public funds guilty of felony.,87,499,False,0
+182,REVENUE AND TAXATION,,Section 174,"Property to be taxed according to value, whether corporate or",65,437,False,0
+183,REVENUE AND TAXATION,,Section 175,Power to tax property not to be surrendered.,24,132,False,0
+184,REVENUE AND TAXATION,,Section 176,Commonwealth not to assume debt of county or city -- Exception.,39,242,False,0
+185,REVENUE AND TAXATION,,Section 177,"Commonwealth not to lend credit, nor become stockholder in",61,412,False,0
+186,REVENUE AND TAXATION,,Section 178,"Law for borrowing money to specify purpose, for which alone money",49,269,False,0
+187,REVENUE AND TAXATION,,Section 179,"Political subdivision not to become stockholder in corporation, or",105,681,False,0
+188,REVENUE AND TAXATION,,Section 180,"Act or ordinance levying any tax must specify purpose, for which alone",59,347,False,1
+189,REVENUE AND TAXATION,,Section 181,"General Assembly may not levy tax for political subdivision, but may",205,1296,False,1
+190,REVENUE AND TAXATION,,Section 182,Railroad taxes -- How assessed and collected.,45,282,False,0
+191,EDUCATION,,Section 183,General Assembly to provide for school system.,18,127,False,0
+192,EDUCATION,,Section 184,Common school fund -- What constitutes -- Use -- Vote on tax for,191,1131,False,0
+193,EDUCATION,,Section 185,Interest on school fund -- Investment.,101,545,False,0
+194,EDUCATION,,Section 186,Distribution and use of school fund.,55,320,False,3
+195,EDUCATION,,Section 187,Race or color not to affect distribution of school fund.,16,89,False,1
+196,EDUCATION,,Section 188,Refund of Federal direct tax part of school fund -- Irredeemable bond.,104,569,False,0
+197,EDUCATION,,Section 189,"School money not to be used for church, sectarian, or denominational",38,219,False,0
+198,CORPORATIONS,,Section 190,Regulation of corporations by General Assembly.,67,466,False,1
+199,CORPORATIONS,,Section 191,(Repealed 2002),18,127,True,1
+200,CORPORATIONS,,Section 192,(Repealed 2002),21,147,True,1
+201,CORPORATIONS,,Section 193,(Repealed 2002),31,174,True,1
+202,CORPORATIONS,,Section 194,(Repealed 2002),22,134,True,1
+203,CORPORATIONS,,Section 195,Corporation property subject to eminent domain; corporations not to,81,489,False,0
+204,CORPORATIONS,,Section 196,Regulation of common carriers -- No relief from common-law liability.,39,255,False,0
+205,CORPORATIONS,,Section 197,Free passes or reduced rates to officers forbidden.,121,690,False,0
+206,CORPORATIONS,,Section 198,(Repealed 2002),21,130,True,1
+207,CORPORATIONS,,Section 199,Telegraph and telephone companies -- Right to construct lines --,170,1089,False,0
+208,CORPORATIONS,,Section 200,(Repealed 2002),20,140,True,1
+209,CORPORATIONS,,Section 201,"Public utility company not to consolidate with, acquire or operate",279,1745,False,2
+210,CORPORATIONS,,Section 202,(Repealed 2002),20,130,True,1
+211,CORPORATIONS,,Section 203,(Repealed 2002),21,142,True,1
+212,CORPORATIONS,,Section 204,Bank officer liable for receiving deposit for insolvent bank.,80,496,False,0
+213,CORPORATIONS,,Section 205,Forfeiture of corporate charters in case of abuse or detrimental use.,48,314,False,0
+214,CORPORATIONS,,Section 206,Warehouses subject to legislative control -- Inspection -- Protection of,65,416,False,0
+215,CORPORATIONS,,Section 207,(Repealed 2002),18,127,True,1
+216,CORPORATIONS,,Section 208,(Repealed 2002),18,127,True,1
+217,RAILROADS AND COMMERCE,,Section 209,(Repealed 2000),26,217,True,1
+218,RAILROADS AND COMMERCE,,Section 210,Common carrier corporation not to be interested in other business.,68,408,False,0
+219,RAILROADS AND COMMERCE,,Section 211,Foreign railroad corporation may not condemn or acquire real estate.,75,413,False,0
+220,RAILROADS AND COMMERCE,,Section 212,"Rolling stock, earnings, and personal property of railroads subject to",160,942,False,0
+221,RAILROADS AND COMMERCE,,Section 213,Railroad companies to handle traffic with connecting carriers without,172,1083,False,0
+222,RAILROADS AND COMMERCE,,Section 214,Railroad not to make exclusive or preferential contract.,48,322,False,0
+223,RAILROADS AND COMMERCE,,Section 215,Freight to be handled without discrimination.,56,337,False,0
+224,RAILROADS AND COMMERCE,,Section 216,Railroad must allow tracks of others to cross or unite.,34,213,False,0
+225,RAILROADS AND COMMERCE,,Section 217,"Penalties for violating Sections 213, 214, 215, or 216 -- Attorney",113,732,False,0
+226,RAILROADS AND COMMERCE,,Section 218,Long and short hauls.,206,1272,False,1
+227,THE MILITIA,,Section 219,"Militia, what to consist of.",43,244,False,0
+228,THE MILITIA,,Section 220,General Assembly to provide for militia -- Exemptions from service.,33,230,False,0
+229,THE MILITIA,,Section 221,Government of militia to conform to Army regulations.,27,170,False,0
+230,THE MILITIA,,Section 222,Officers of militia -- Adjutant General.,132,899,False,0
+231,THE MILITIA,,Section 223,"Safekeeping of public arms, military records, relics, and banners.",22,144,False,0
+232,GENERAL PROVISIONS,,Section 224,Bonds -- What officers to give -- Liability on.,26,159,False,0
+233,GENERAL PROVISIONS,,Section 225,Armed men not to be brought into State -- Exception.,46,261,False,0
+234,GENERAL PROVISIONS,,Section 226,State lottery -- Charitable lotteries and charitable gift enterprises --,243,1610,False,2
+235,GENERAL PROVISIONS,,Section 226A,(Repealed 1935),24,184,True,2
+236,GENERAL PROVISIONS,,Section 227,"Prosecution and removal of local officers for misfeasance, malfeasance,",132,818,False,1
+237,GENERAL PROVISIONS,,Section 228,Oath of officers and attorneys.,181,1012,False,0
+238,GENERAL PROVISIONS,,Section 229,"""Treason"" defined -- Evidence necessary to convict.",49,279,False,0
+239,GENERAL PROVISIONS,,Section 230,Money not to be drawn from Treasury unless appropriated -- Annual,123,824,False,1
+240,GENERAL PROVISIONS,,Section 231,Suits against the Commonwealth.,21,121,False,0
+241,GENERAL PROVISIONS,,Section 232,Manner of administering oath.,35,200,False,0
+242,GENERAL PROVISIONS,,Section 233,General laws of Virginia in force in this State until repealed.,76,415,True,0
+243,GENERAL PROVISIONS,,Section 233A,Valid or recognized marriage -- Legal status of unmarried,40,244,False,1
+244,GENERAL PROVISIONS,,Section 234,Residence and place of office of public officers.,46,274,False,0
+245,GENERAL PROVISIONS,,Section 235,Salaries of public officers not to be changed during term -- Deductions,60,337,False,0
+246,GENERAL PROVISIONS,,Section 236,When officers to enter upon duties.,42,262,False,0
+247,GENERAL PROVISIONS,,Section 237,Federal office incompatible with State office.,51,284,False,0
+248,GENERAL PROVISIONS,,Section 238,Discharge of sureties on officers' bonds.,28,170,False,0
+249,GENERAL PROVISIONS,,Section 239,Disqualification from office for presenting or accepting challenge to,103,585,False,0
+250,GENERAL PROVISIONS,,Section 240,Pardon of person convicted of dueling.,67,389,False,0
+251,GENERAL PROVISIONS,,Section 241,Recovery for wrongful death.,96,562,False,0
+252,GENERAL PROVISIONS,,Section 242,Just compensation to be made in condemning private property -- Right,115,734,False,0
+253,GENERAL PROVISIONS,,Section 243,Child labor.,37,218,False,0
+254,GENERAL PROVISIONS,,Section 244,Wage-earners in industry or of corporations to be paid in money.,34,226,False,0
+255,GENERAL PROVISIONS,,Section 244A,Old age assistance.,23,132,False,1
+256,GENERAL PROVISIONS,,Section 245,Revision of statutes to conform to Constitution.,156,952,False,0
+257,GENERAL PROVISIONS,,Section 246,Maximum limit on compensation of public officers.,189,1145,False,1
+258,GENERAL PROVISIONS,,Section 247,Public printing -- Contract for -- Officers not to have interest in --,80,480,False,0
+259,GENERAL PROVISIONS,,Section 248,Juries -- Number of jurors -- Three-fourths may indict or give verdict.,105,576,False,0
+260,GENERAL PROVISIONS,,Section 249,Employees of General Assembly -- Number and compensation.,96,589,False,0
+261,GENERAL PROVISIONS,,Section 250,"Arbitration, method for to be provided.",40,229,False,0
+262,GENERAL PROVISIONS,,Section 251,Limitation of actions to recover possession of land based on early,124,744,False,0
+263,GENERAL PROVISIONS,,Section 252,Houses of reform to be established and maintained.,66,402,False,0
+264,GENERAL PROVISIONS,,Section 253,Working of penitentiary prisoners -- When and where permitted.,191,1141,False,1
+265,GENERAL PROVISIONS,,Section 254,Control and support of convicts -- Leasing of labor.,30,182,False,0
+266,GENERAL PROVISIONS,,Section 255,Frankfort is state capital.,34,202,False,0
+267,GENERAL PROVISIONS,,Section 255A,"Personal right to hunt, fish, and harvest wildlife - Limitations.",87,579,False,1
+268,MODE OF REVISION,,Section 256,Amendments to Constitution -- How proposed and voted upon.,362,2088,False,1
+269,MODE OF REVISION,,Section 257,Publication of proposed amendments.,53,277,False,0
+270,MODE OF REVISION,,Section 258,"Constitutional Convention -- How proposed, voted upon, and called.",311,1745,False,0
+271,MODE OF REVISION,,Section 259,Number and qualifications of delegates.,35,220,False,0
+272,MODE OF REVISION,,Section 260,Election of delegates -- meeting.,56,328,False,0
+273,MODE OF REVISION,,Section 261,Certification of election and compensation of delegates.,29,192,False,0
+274,MODE OF REVISION,,Section 262,Determination of election and qualifications of delegates -- Contests.,51,305,False,0
+275,MODE OF REVISION,,Section 263,Notice of election on question of calling convention.,41,217,False,0
+276,SCHEDULE,,Schedule and Ordinance,Schedule and Ordinance,653,4233,False,0
