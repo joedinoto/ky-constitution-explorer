@@ -1,320 +1,320 @@
 # Constitution of Kentucky (1891–2026)
 
 **Ratified:** August 3, 1891 (revised September 28, 1891) &bull; **Includes amendments ratified on or before November 3, 2026**  
-**Companion Files:** [Executive Summary](KY_CONSTITUTION_SUMMARY.md) &bull; [Word & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](output_html/kentucky_constitution.html)
+**Companion Files:** [Executive Summary](KY_CONSTITUTION_SUMMARY.md) &bull; [Word & Phrase Analysis](KY_CONSTITUTION_TEXT_ANALYSIS.md) &bull; [Citation Network & Tone](KY_CONSTITUTION_NETWORK_AND_TONE.md) &bull; [Interactive Constitution Reader](https://joedinoto.github.io/ky-constitution-explorer/output_html/kentucky_constitution.html)
 
 ---
 
 ## Table of Contents
 
 ### PREAMBLE
-- <a id="toc-section-preamble"></a>[**Preamble**](#section-preamble)
+- <a id="toc-sec-preamble"></a>[**Preamble**](#sec-preamble)
 ### BILL OF RIGHTS
-- <a id="toc-bill-of-rights"></a>[**Bill of Rights**](#bill-of-rights)
-- <a id="toc-section-1"></a>[**Section 1**](#section-1) — Rights of life, liberty, worship, pursuit of safety and happiness, free
-- <a id="toc-section-2"></a>[**Section 2**](#section-2) — Absolute and arbitrary power denied.
-- <a id="toc-section-3"></a>[**Section 3**](#section-3) — Men are equal -- No exclusive grant except for public services -- Property
-- <a id="toc-section-4"></a>[**Section 4**](#section-4) — Power inherent in the people -- Right to alter, reform, or abolish
-- <a id="toc-section-5"></a>[**Section 5**](#section-5) — Right of religious freedom.
-- <a id="toc-section-6"></a>[**Section 6**](#section-6) — Elections to be free and equal.
-- <a id="toc-section-7"></a>[**Section 7**](#section-7) — Right of trial by jury.
-- <a id="toc-section-8"></a>[**Section 8**](#section-8) — Freedom of speech and of the press.
-- <a id="toc-section-9"></a>[**Section 9**](#section-9) — Truth may be given in evidence in prosecution for publishing matters
-- <a id="toc-section-10"></a>[**Section 10**](#section-10) — Security from search and seizure -- Conditions of issuance of warrant.
-- <a id="toc-section-11"></a>[**Section 11**](#section-11) — Rights of accused in criminal prosecution -- Change of venue.
-- <a id="toc-section-12"></a>[**Section 12**](#section-12) — Indictable offense not to be prosecuted by information -- Exceptions.
-- <a id="toc-section-13"></a>[**Section 13**](#section-13) — Double jeopardy -- Property not to be taken for public use without
-- <a id="toc-section-14"></a>[**Section 14**](#section-14) — Right of judicial remedy for injury -- Speedy trial.
-- <a id="toc-section-15"></a>[**Section 15**](#section-15) — Laws to be suspended only by General Assembly.
-- <a id="toc-section-16"></a>[**Section 16**](#section-16) — Right to bail -- Habeas corpus.
-- <a id="toc-section-17"></a>[**Section 17**](#section-17) — Excessive bail or fine, or cruel punishment, prohibited.
-- <a id="toc-section-18"></a>[**Section 18**](#section-18) — Imprisonment for debt restricted.
-- <a id="toc-section-19"></a>[**Section 19**](#section-19) — Ex post facto law or law impairing contract forbidden -- Rules of *(Amended 1988)*
-- <a id="toc-section-20"></a>[**Section 20**](#section-20) — Attainder, operation of restricted.
-- <a id="toc-section-21"></a>[**Section 21**](#section-21) — Descent in case of suicide or casualty.
-- <a id="toc-section-22"></a>[**Section 22**](#section-22) — Standing armies restricted -- Military subordinate to civil -- Quartering
-- <a id="toc-section-23"></a>[**Section 23**](#section-23) — No office of nobility or hereditary distinction, or for longer than a term
-- <a id="toc-section-24"></a>[**Section 24**](#section-24) — Emigration to be free.
-- <a id="toc-section-25"></a>[**Section 25**](#section-25) — Slavery and involuntary servitude forbidden.
-- <a id="toc-section-26"></a>[**Section 26**](#section-26) — General powers subordinate to Bill of Rights -- Laws contrary thereto
+- <a id="toc-sec-bill-of-rights"></a>[**Bill of Rights**](#sec-bill-of-rights)
+- <a id="toc-sec-section-1"></a>[**Section 1**](#sec-section-1) — Rights of life, liberty, worship, pursuit of safety and happiness, free
+- <a id="toc-sec-section-2"></a>[**Section 2**](#sec-section-2) — Absolute and arbitrary power denied.
+- <a id="toc-sec-section-3"></a>[**Section 3**](#sec-section-3) — Men are equal -- No exclusive grant except for public services -- Property
+- <a id="toc-sec-section-4"></a>[**Section 4**](#sec-section-4) — Power inherent in the people -- Right to alter, reform, or abolish
+- <a id="toc-sec-section-5"></a>[**Section 5**](#sec-section-5) — Right of religious freedom.
+- <a id="toc-sec-section-6"></a>[**Section 6**](#sec-section-6) — Elections to be free and equal.
+- <a id="toc-sec-section-7"></a>[**Section 7**](#sec-section-7) — Right of trial by jury.
+- <a id="toc-sec-section-8"></a>[**Section 8**](#sec-section-8) — Freedom of speech and of the press.
+- <a id="toc-sec-section-9"></a>[**Section 9**](#sec-section-9) — Truth may be given in evidence in prosecution for publishing matters
+- <a id="toc-sec-section-10"></a>[**Section 10**](#sec-section-10) — Security from search and seizure -- Conditions of issuance of warrant.
+- <a id="toc-sec-section-11"></a>[**Section 11**](#sec-section-11) — Rights of accused in criminal prosecution -- Change of venue.
+- <a id="toc-sec-section-12"></a>[**Section 12**](#sec-section-12) — Indictable offense not to be prosecuted by information -- Exceptions.
+- <a id="toc-sec-section-13"></a>[**Section 13**](#sec-section-13) — Double jeopardy -- Property not to be taken for public use without
+- <a id="toc-sec-section-14"></a>[**Section 14**](#sec-section-14) — Right of judicial remedy for injury -- Speedy trial.
+- <a id="toc-sec-section-15"></a>[**Section 15**](#sec-section-15) — Laws to be suspended only by General Assembly.
+- <a id="toc-sec-section-16"></a>[**Section 16**](#sec-section-16) — Right to bail -- Habeas corpus.
+- <a id="toc-sec-section-17"></a>[**Section 17**](#sec-section-17) — Excessive bail or fine, or cruel punishment, prohibited.
+- <a id="toc-sec-section-18"></a>[**Section 18**](#sec-section-18) — Imprisonment for debt restricted.
+- <a id="toc-sec-section-19"></a>[**Section 19**](#sec-section-19) — Ex post facto law or law impairing contract forbidden -- Rules of *(Amended 1988)*
+- <a id="toc-sec-section-20"></a>[**Section 20**](#sec-section-20) — Attainder, operation of restricted.
+- <a id="toc-sec-section-21"></a>[**Section 21**](#sec-section-21) — Descent in case of suicide or casualty.
+- <a id="toc-sec-section-22"></a>[**Section 22**](#sec-section-22) — Standing armies restricted -- Military subordinate to civil -- Quartering
+- <a id="toc-sec-section-23"></a>[**Section 23**](#sec-section-23) — No office of nobility or hereditary distinction, or for longer than a term
+- <a id="toc-sec-section-24"></a>[**Section 24**](#sec-section-24) — Emigration to be free.
+- <a id="toc-sec-section-25"></a>[**Section 25**](#sec-section-25) — Slavery and involuntary servitude forbidden.
+- <a id="toc-sec-section-26"></a>[**Section 26**](#sec-section-26) — General powers subordinate to Bill of Rights -- Laws contrary thereto
 ### RIGHTS OF VICTIMS OF CRIME
-- <a id="toc-section-26a"></a>[**Section 26A**](#section-26a) — Rights of victims of crime. *(Amended 2020)*
+- <a id="toc-sec-section-26a"></a>[**Section 26A**](#sec-section-26a) — Rights of victims of crime. *(Amended 2020)*
 ### DISTRIBUTION OF THE POWERS OF GOVERNMENT
-- <a id="toc-section-27"></a>[**Section 27**](#section-27) — Powers of government divided among legislative, executive, and judicial
-- <a id="toc-section-28"></a>[**Section 28**](#section-28) — One department not to exercise power belonging to another.
+- <a id="toc-sec-section-27"></a>[**Section 27**](#sec-section-27) — Powers of government divided among legislative, executive, and judicial
+- <a id="toc-sec-section-28"></a>[**Section 28**](#sec-section-28) — One department not to exercise power belonging to another.
 ### THE LEGISLATIVE DEPARTMENT
-- <a id="toc-section-29"></a>[**Section 29**](#section-29) — Legislative power vested in General Assembly.
-- <a id="toc-section-30"></a>[**Section 30**](#section-30) — Term of office of Senators and Representatives. *(Amended 1979)*
-- <a id="toc-section-31"></a>[**Section 31**](#section-31) — Time of election and term of office of Senators and Representatives. *(Amended 1979)*
-- <a id="toc-section-32"></a>[**Section 32**](#section-32) — Qualifications of Senators and Representatives.
-- <a id="toc-section-33"></a>[**Section 33**](#section-33) — Senatorial and Representative districts.
-- <a id="toc-section-34"></a>[**Section 34**](#section-34) — Officers of Houses of General Assembly.
-- <a id="toc-section-35"></a>[**Section 35**](#section-35) — Number of Senators and Representatives.
-- <a id="toc-section-36"></a>[**Section 36**](#section-36) — Time and place of meetings of General Assembly. *(Modified 2×: 1979, 2000)*
-- <a id="toc-section-37"></a>[**Section 37**](#section-37) — Majority constitutes quorum -- Powers of less than a quorum.
-- <a id="toc-section-38"></a>[**Section 38**](#section-38) — Each House to judge qualifications, elections, and returns of its
-- <a id="toc-section-39"></a>[**Section 39**](#section-39) — Powers of each House as to rules and conduct of members -- Contempt -
-- <a id="toc-section-40"></a>[**Section 40**](#section-40) — Journals -- When vote to be entered.
-- <a id="toc-section-41"></a>[**Section 41**](#section-41) — Adjournment during session.
-- <a id="toc-section-42"></a>[**Section 42**](#section-42) — Compensation of members -- Length of sessions -- Legislative day. *(Modified 2×: 1979, 2000)*
-- <a id="toc-section-43"></a>[**Section 43**](#section-43) — Privileges from arrest and from questioning as to speech or debate.
-- <a id="toc-section-44"></a>[**Section 44**](#section-44) — Ineligibility of members to civil office created or given increased
-- <a id="toc-section-45"></a>[**Section 45**](#section-45) — Collector of public money ineligible unless he has quietus.
-- <a id="toc-section-46"></a>[**Section 46**](#section-46) — Bills must be reported by committee, printed, and read -- How bill
-- <a id="toc-section-47"></a>[**Section 47**](#section-47) — Bills to raise revenue must originate in House of Representatives.
-- <a id="toc-section-48"></a>[**Section 48**](#section-48) — Resources of Sinking Fund not to be diminished -- Preservation of fund.
-- <a id="toc-section-49"></a>[**Section 49**](#section-49) — Power to contract debts -- Limit.
-- <a id="toc-section-50"></a>[**Section 50**](#section-50) — Purposes for which debt may be contracted -- Tax to discharge -- Public
-- <a id="toc-section-51"></a>[**Section 51**](#section-51) — Law may not relate to more than one subject, to be expressed in title --
-- <a id="toc-section-52"></a>[**Section 52**](#section-52) — General Assembly may not release debt to State or to county or city.
-- <a id="toc-section-53"></a>[**Section 53**](#section-53) — Investigation of accounts of Treasurer and Auditor -- Report,
-- <a id="toc-section-54"></a>[**Section 54**](#section-54) — No restriction on recovery for injury or death.
-- <a id="toc-section-55"></a>[**Section 55**](#section-55) — When laws to take effect -- Emergency legislation.
-- <a id="toc-section-56"></a>[**Section 56**](#section-56) — Signing of bills -- Enrollment -- Presentation to Governor.
-- <a id="toc-section-57"></a>[**Section 57**](#section-57) — Member having personal interest to make disclosure and not vote.
-- <a id="toc-section-58"></a>[**Section 58**](#section-58) — General Assembly not to audit nor allow private claim -- Exception --
-- <a id="toc-section-59"></a>[**Section 59**](#section-59) — Local and special legislation.
-- <a id="toc-section-60"></a>[**Section 60**](#section-60) — General law not to be made special or local by amendment -- No special
-- <a id="toc-section-61"></a>[**Section 61**](#section-61) — Provision to be made for local option on sale of liquor -- Time of *(Modified 2×: 1918, 1935)*
-- <a id="toc-section-62"></a>[**Section 62**](#section-62) — Style of laws.
+- <a id="toc-sec-section-29"></a>[**Section 29**](#sec-section-29) — Legislative power vested in General Assembly.
+- <a id="toc-sec-section-30"></a>[**Section 30**](#sec-section-30) — Term of office of Senators and Representatives. *(Amended 1979)*
+- <a id="toc-sec-section-31"></a>[**Section 31**](#sec-section-31) — Time of election and term of office of Senators and Representatives. *(Amended 1979)*
+- <a id="toc-sec-section-32"></a>[**Section 32**](#sec-section-32) — Qualifications of Senators and Representatives.
+- <a id="toc-sec-section-33"></a>[**Section 33**](#sec-section-33) — Senatorial and Representative districts.
+- <a id="toc-sec-section-34"></a>[**Section 34**](#sec-section-34) — Officers of Houses of General Assembly.
+- <a id="toc-sec-section-35"></a>[**Section 35**](#sec-section-35) — Number of Senators and Representatives.
+- <a id="toc-sec-section-36"></a>[**Section 36**](#sec-section-36) — Time and place of meetings of General Assembly. *(Modified 2×: 1979, 2000)*
+- <a id="toc-sec-section-37"></a>[**Section 37**](#sec-section-37) — Majority constitutes quorum -- Powers of less than a quorum.
+- <a id="toc-sec-section-38"></a>[**Section 38**](#sec-section-38) — Each House to judge qualifications, elections, and returns of its
+- <a id="toc-sec-section-39"></a>[**Section 39**](#sec-section-39) — Powers of each House as to rules and conduct of members -- Contempt -
+- <a id="toc-sec-section-40"></a>[**Section 40**](#sec-section-40) — Journals -- When vote to be entered.
+- <a id="toc-sec-section-41"></a>[**Section 41**](#sec-section-41) — Adjournment during session.
+- <a id="toc-sec-section-42"></a>[**Section 42**](#sec-section-42) — Compensation of members -- Length of sessions -- Legislative day. *(Modified 2×: 1979, 2000)*
+- <a id="toc-sec-section-43"></a>[**Section 43**](#sec-section-43) — Privileges from arrest and from questioning as to speech or debate.
+- <a id="toc-sec-section-44"></a>[**Section 44**](#sec-section-44) — Ineligibility of members to civil office created or given increased
+- <a id="toc-sec-section-45"></a>[**Section 45**](#sec-section-45) — Collector of public money ineligible unless he has quietus.
+- <a id="toc-sec-section-46"></a>[**Section 46**](#sec-section-46) — Bills must be reported by committee, printed, and read -- How bill
+- <a id="toc-sec-section-47"></a>[**Section 47**](#sec-section-47) — Bills to raise revenue must originate in House of Representatives.
+- <a id="toc-sec-section-48"></a>[**Section 48**](#sec-section-48) — Resources of Sinking Fund not to be diminished -- Preservation of fund.
+- <a id="toc-sec-section-49"></a>[**Section 49**](#sec-section-49) — Power to contract debts -- Limit.
+- <a id="toc-sec-section-50"></a>[**Section 50**](#sec-section-50) — Purposes for which debt may be contracted -- Tax to discharge -- Public
+- <a id="toc-sec-section-51"></a>[**Section 51**](#sec-section-51) — Law may not relate to more than one subject, to be expressed in title --
+- <a id="toc-sec-section-52"></a>[**Section 52**](#sec-section-52) — General Assembly may not release debt to State or to county or city.
+- <a id="toc-sec-section-53"></a>[**Section 53**](#sec-section-53) — Investigation of accounts of Treasurer and Auditor -- Report,
+- <a id="toc-sec-section-54"></a>[**Section 54**](#sec-section-54) — No restriction on recovery for injury or death.
+- <a id="toc-sec-section-55"></a>[**Section 55**](#sec-section-55) — When laws to take effect -- Emergency legislation.
+- <a id="toc-sec-section-56"></a>[**Section 56**](#sec-section-56) — Signing of bills -- Enrollment -- Presentation to Governor.
+- <a id="toc-sec-section-57"></a>[**Section 57**](#sec-section-57) — Member having personal interest to make disclosure and not vote.
+- <a id="toc-sec-section-58"></a>[**Section 58**](#sec-section-58) — General Assembly not to audit nor allow private claim -- Exception --
+- <a id="toc-sec-section-59"></a>[**Section 59**](#sec-section-59) — Local and special legislation.
+- <a id="toc-sec-section-60"></a>[**Section 60**](#sec-section-60) — General law not to be made special or local by amendment -- No special
+- <a id="toc-sec-section-61"></a>[**Section 61**](#sec-section-61) — Provision to be made for local option on sale of liquor -- Time of *(Modified 2×: 1918, 1935)*
+- <a id="toc-sec-section-62"></a>[**Section 62**](#sec-section-62) — Style of laws.
 ### COUNTIES AND COUNTY SEATS
-- <a id="toc-section-63"></a>[**Section 63**](#section-63) — Area of counties -- Boundaries -- Creation and abolishment of counties.
-- <a id="toc-section-64"></a>[**Section 64**](#section-64) — Division of county or removal of county seat, election required --
-- <a id="toc-section-65"></a>[**Section 65**](#section-65) — Striking territory from county -- Liability for indebtedness.
+- <a id="toc-sec-section-63"></a>[**Section 63**](#sec-section-63) — Area of counties -- Boundaries -- Creation and abolishment of counties.
+- <a id="toc-sec-section-64"></a>[**Section 64**](#sec-section-64) — Division of county or removal of county seat, election required --
+- <a id="toc-sec-section-65"></a>[**Section 65**](#sec-section-65) — Striking territory from county -- Liability for indebtedness.
 ### IMPEACHMENTS
-- <a id="toc-section-66"></a>[**Section 66**](#section-66) — Power of impeachment vested in House.
-- <a id="toc-section-67"></a>[**Section 67**](#section-67) — Trial of impeachments by Senate.
-- <a id="toc-section-68"></a>[**Section 68**](#section-68) — Civil officers liable to impeachment -- Judgment -- Criminal liability.
+- <a id="toc-sec-section-66"></a>[**Section 66**](#sec-section-66) — Power of impeachment vested in House.
+- <a id="toc-sec-section-67"></a>[**Section 67**](#sec-section-67) — Trial of impeachments by Senate.
+- <a id="toc-sec-section-68"></a>[**Section 68**](#sec-section-68) — Civil officers liable to impeachment -- Judgment -- Criminal liability.
 ### THE EXECUTIVE DEPARTMENT
 #### Officers for the State at Large
-- <a id="toc-section-69"></a>[**Section 69**](#section-69) — Executive power vested in Governor.
-- <a id="toc-section-70"></a>[**Section 70**](#section-70) — Election of Governor and Lieutenant Governor -- Term -- Tie vote. *(Amended 1992)*
-- <a id="toc-section-71"></a>[**Section 71**](#section-71) — Gubernatorial succession. *(Amended 1992)*
-- <a id="toc-section-72"></a>[**Section 72**](#section-72) — Qualifications of Governor and Lieutenant Governor -- Duties of *(Amended 1992)*
-- <a id="toc-section-73"></a>[**Section 73**](#section-73) — When terms of Governor and Lieutenant Governor begin. *(Amended 1992)*
-- <a id="toc-section-74"></a>[**Section 74**](#section-74) — Compensation of Governor and Lieutenant Governor. *(Amended 1992)*
-- <a id="toc-section-75"></a>[**Section 75**](#section-75) — Governor is Commander-in-Chief of army, navy and militia.
-- <a id="toc-section-76"></a>[**Section 76**](#section-76) — Power of Governor to fill vacancies.
-- <a id="toc-section-77"></a>[**Section 77**](#section-77) — Power of Governor to remit fines and forfeitures, commute sentences, *(Amended 2026)*
-- <a id="toc-section-78"></a>[**Section 78**](#section-78) — Governor may require information from state officers.
-- <a id="toc-section-79"></a>[**Section 79**](#section-79) — Reports and recommendations to General Assembly.
-- <a id="toc-section-80"></a>[**Section 80**](#section-80) — Governor may call extraordinary session of General Assembly, adjourn
-- <a id="toc-section-81"></a>[**Section 81**](#section-81) — Governor to enforce laws.
-- <a id="toc-section-82"></a>[**Section 82**](#section-82) — Succession of Lieutenant Governor. *(Amended 1992)*
-- <a id="toc-section-83"></a>[**Section 83**](#section-83) — (Repealed 1992) *(Repealed 1992)*
-- <a id="toc-section-84"></a>[**Section 84**](#section-84) — When Lieutenant Governor to act as Governor -- President of the *(Amended 1992)*
-- <a id="toc-section-85"></a>[**Section 85**](#section-85) — President of Senate -- Election -- Powers. *(Amended 1992)*
-- <a id="toc-section-86"></a>[**Section 86**](#section-86) — Compensation of President of the Senate. *(Amended 1992)*
-- <a id="toc-section-87"></a>[**Section 87**](#section-87) — Who to act as Governor in absence of Lieutenant Governor and *(Amended 1992)*
-- <a id="toc-section-88"></a>[**Section 88**](#section-88) — Signature of bills by Governor -- Veto -- Passage over veto -- Partial
-- <a id="toc-section-89"></a>[**Section 89**](#section-89) — Concurrent orders and resolutions on same footing as bill.
-- <a id="toc-section-90"></a>[**Section 90**](#section-90) — Contest of election for Governor or Lieutenant Governor.
-- <a id="toc-section-91"></a>[**Section 91**](#section-91) — Constitutional State officers -- Election -- Qualifications -- Term of *(Amended 1992)*
-- <a id="toc-section-92"></a>[**Section 92**](#section-92) — Qualifications of Attorney General.
-- <a id="toc-section-93"></a>[**Section 93**](#section-93) — Succession of elected Constitutional State Officers -- Duties -- Inferior *(Amended 1992)*
-- <a id="toc-section-94"></a>[**Section 94**](#section-94) — (Repealed 1992) *(Repealed 1992)*
-- <a id="toc-section-95"></a>[**Section 95**](#section-95) — Time of election of elected Constitutional State officers. *(Amended 1992)*
-- <a id="toc-section-96"></a>[**Section 96**](#section-96) — Compensation of Constitutional State officers.
+- <a id="toc-sec-section-69"></a>[**Section 69**](#sec-section-69) — Executive power vested in Governor.
+- <a id="toc-sec-section-70"></a>[**Section 70**](#sec-section-70) — Election of Governor and Lieutenant Governor -- Term -- Tie vote. *(Amended 1992)*
+- <a id="toc-sec-section-71"></a>[**Section 71**](#sec-section-71) — Gubernatorial succession. *(Amended 1992)*
+- <a id="toc-sec-section-72"></a>[**Section 72**](#sec-section-72) — Qualifications of Governor and Lieutenant Governor -- Duties of *(Amended 1992)*
+- <a id="toc-sec-section-73"></a>[**Section 73**](#sec-section-73) — When terms of Governor and Lieutenant Governor begin. *(Amended 1992)*
+- <a id="toc-sec-section-74"></a>[**Section 74**](#sec-section-74) — Compensation of Governor and Lieutenant Governor. *(Amended 1992)*
+- <a id="toc-sec-section-75"></a>[**Section 75**](#sec-section-75) — Governor is Commander-in-Chief of army, navy and militia.
+- <a id="toc-sec-section-76"></a>[**Section 76**](#sec-section-76) — Power of Governor to fill vacancies.
+- <a id="toc-sec-section-77"></a>[**Section 77**](#sec-section-77) — Power of Governor to remit fines and forfeitures, commute sentences, *(Amended 2026)*
+- <a id="toc-sec-section-78"></a>[**Section 78**](#sec-section-78) — Governor may require information from state officers.
+- <a id="toc-sec-section-79"></a>[**Section 79**](#sec-section-79) — Reports and recommendations to General Assembly.
+- <a id="toc-sec-section-80"></a>[**Section 80**](#sec-section-80) — Governor may call extraordinary session of General Assembly, adjourn
+- <a id="toc-sec-section-81"></a>[**Section 81**](#sec-section-81) — Governor to enforce laws.
+- <a id="toc-sec-section-82"></a>[**Section 82**](#sec-section-82) — Succession of Lieutenant Governor. *(Amended 1992)*
+- <a id="toc-sec-section-83"></a>[**Section 83**](#sec-section-83) — (Repealed 1992) *(Repealed 1992)*
+- <a id="toc-sec-section-84"></a>[**Section 84**](#sec-section-84) — When Lieutenant Governor to act as Governor -- President of the *(Amended 1992)*
+- <a id="toc-sec-section-85"></a>[**Section 85**](#sec-section-85) — President of Senate -- Election -- Powers. *(Amended 1992)*
+- <a id="toc-sec-section-86"></a>[**Section 86**](#sec-section-86) — Compensation of President of the Senate. *(Amended 1992)*
+- <a id="toc-sec-section-87"></a>[**Section 87**](#sec-section-87) — Who to act as Governor in absence of Lieutenant Governor and *(Amended 1992)*
+- <a id="toc-sec-section-88"></a>[**Section 88**](#sec-section-88) — Signature of bills by Governor -- Veto -- Passage over veto -- Partial
+- <a id="toc-sec-section-89"></a>[**Section 89**](#sec-section-89) — Concurrent orders and resolutions on same footing as bill.
+- <a id="toc-sec-section-90"></a>[**Section 90**](#sec-section-90) — Contest of election for Governor or Lieutenant Governor.
+- <a id="toc-sec-section-91"></a>[**Section 91**](#sec-section-91) — Constitutional State officers -- Election -- Qualifications -- Term of *(Amended 1992)*
+- <a id="toc-sec-section-92"></a>[**Section 92**](#sec-section-92) — Qualifications of Attorney General.
+- <a id="toc-sec-section-93"></a>[**Section 93**](#sec-section-93) — Succession of elected Constitutional State Officers -- Duties -- Inferior *(Amended 1992)*
+- <a id="toc-sec-section-94"></a>[**Section 94**](#sec-section-94) — (Repealed 1992) *(Repealed 1992)*
+- <a id="toc-sec-section-95"></a>[**Section 95**](#sec-section-95) — Time of election of elected Constitutional State officers. *(Amended 1992)*
+- <a id="toc-sec-section-96"></a>[**Section 96**](#sec-section-96) — Compensation of Constitutional State officers.
 #### Officers for Districts and Counties
-- <a id="toc-section-97"></a>[**Section 97**](#section-97) — Commonwealth's Attorney and Circuit Court Clerk -- Election -- Term. *(Amended 1992)*
-- <a id="toc-section-98"></a>[**Section 98**](#section-98) — Compensation of Commonwealth's Attorney.
-- <a id="toc-section-99"></a>[**Section 99**](#section-99) — County officers, justices of the peace, and constables -- Election -- Term. *(Modified 2×: 1984, 1992)*
-- <a id="toc-section-100"></a>[**Section 100**](#section-100) — Qualifications of officers for counties and districts.
-- <a id="toc-section-101"></a>[**Section 101**](#section-101) — Qualifications and jurisdiction of constables.
-- <a id="toc-section-102"></a>[**Section 102**](#section-102) — Officers for new counties.
-- <a id="toc-section-103"></a>[**Section 103**](#section-103) — Bonds of county officers and other officers.
-- <a id="toc-section-104"></a>[**Section 104**](#section-104) — Abolishment of office of assessor -- Assessor may not succeed himself.
-- <a id="toc-section-105"></a>[**Section 105**](#section-105) — Consolidation of offices of sheriff and jailer.
-- <a id="toc-section-106"></a>[**Section 106**](#section-106) — Fees of county officers -- Fees in counties having seventy-five thousand
-- <a id="toc-section-107"></a>[**Section 107**](#section-107) — Additional county or district offices may be created.
-- <a id="toc-section-108"></a>[**Section 108**](#section-108) — Abolishment of office of Commonwealth's Attorney.
+- <a id="toc-sec-section-97"></a>[**Section 97**](#sec-section-97) — Commonwealth's Attorney and Circuit Court Clerk -- Election -- Term. *(Amended 1992)*
+- <a id="toc-sec-section-98"></a>[**Section 98**](#sec-section-98) — Compensation of Commonwealth's Attorney.
+- <a id="toc-sec-section-99"></a>[**Section 99**](#sec-section-99) — County officers, justices of the peace, and constables -- Election -- Term. *(Modified 2×: 1984, 1992)*
+- <a id="toc-sec-section-100"></a>[**Section 100**](#sec-section-100) — Qualifications of officers for counties and districts.
+- <a id="toc-sec-section-101"></a>[**Section 101**](#sec-section-101) — Qualifications and jurisdiction of constables.
+- <a id="toc-sec-section-102"></a>[**Section 102**](#sec-section-102) — Officers for new counties.
+- <a id="toc-sec-section-103"></a>[**Section 103**](#sec-section-103) — Bonds of county officers and other officers.
+- <a id="toc-sec-section-104"></a>[**Section 104**](#sec-section-104) — Abolishment of office of assessor -- Assessor may not succeed himself.
+- <a id="toc-sec-section-105"></a>[**Section 105**](#sec-section-105) — Consolidation of offices of sheriff and jailer.
+- <a id="toc-sec-section-106"></a>[**Section 106**](#sec-section-106) — Fees of county officers -- Fees in counties having seventy-five thousand
+- <a id="toc-sec-section-107"></a>[**Section 107**](#sec-section-107) — Additional county or district offices may be created.
+- <a id="toc-sec-section-108"></a>[**Section 108**](#sec-section-108) — Abolishment of office of Commonwealth's Attorney.
 ### THE JUDICIAL DEPARTMENT
-- <a id="toc-section-109"></a>[**Section 109**](#section-109) — The judicial power -- Unified system -- Impeachment. *(Repealed 1975)*
+- <a id="toc-sec-section-109"></a>[**Section 109**](#sec-section-109) — The judicial power -- Unified system -- Impeachment. *(Repealed 1975)*
 #### The Supreme Court
-- <a id="toc-section-110"></a>[**Section 110**](#section-110) — Composition -- Jurisdiction -- Quorum -- Special justices -- Districts -- *(Repealed 1975)*
+- <a id="toc-sec-section-110"></a>[**Section 110**](#sec-section-110) — Composition -- Jurisdiction -- Quorum -- Special justices -- Districts -- *(Repealed 1975)*
 #### The Court of Appeals
-- <a id="toc-section-111"></a>[**Section 111**](#section-111) — Composition -- Jurisdiction -- Administration -- Panels. *(Repealed 1975)*
+- <a id="toc-sec-section-111"></a>[**Section 111**](#sec-section-111) — Composition -- Jurisdiction -- Administration -- Panels. *(Repealed 1975)*
 #### The Circuit Court
-- <a id="toc-section-112"></a>[**Section 112**](#section-112) — Location -- Circuits -- Composition -- Administration -- Jurisdiction. *(Repealed 1974, 2002)*
+- <a id="toc-sec-section-112"></a>[**Section 112**](#sec-section-112) — Location -- Circuits -- Composition -- Administration -- Jurisdiction. *(Repealed 1974, 2002)*
 #### The District Court
-- <a id="toc-section-113"></a>[**Section 113**](#section-113) — Location -- Districts -- Composition -- Administration -- Trial *(Repealed 1975)*
+- <a id="toc-sec-section-113"></a>[**Section 113**](#sec-section-113) — Location -- Districts -- Composition -- Administration -- Trial *(Repealed 1975)*
 #### Clerks of Courts
-- <a id="toc-section-114"></a>[**Section 114**](#section-114) — Selection -- Removal. *(Repealed 1975)*
+- <a id="toc-sec-section-114"></a>[**Section 114**](#sec-section-114) — Selection -- Removal. *(Repealed 1975)*
 #### Appellate Policy -- Rule-Making Power
-- <a id="toc-section-115"></a>[**Section 115**](#section-115) — Right of appeal -- Procedure. *(Repealed 1975)*
-- <a id="toc-section-116"></a>[**Section 116**](#section-116) — Rules governing jurisdiction, personnel, procedure, bar membership. *(Repealed 1975)*
+- <a id="toc-sec-section-115"></a>[**Section 115**](#sec-section-115) — Right of appeal -- Procedure. *(Repealed 1975)*
+- <a id="toc-sec-section-116"></a>[**Section 116**](#sec-section-116) — Rules governing jurisdiction, personnel, procedure, bar membership. *(Repealed 1975)*
 #### Offices of Justices and Judges
-- <a id="toc-section-117"></a>[**Section 117**](#section-117) — Election. *(Repealed 1975)*
-- <a id="toc-section-118"></a>[**Section 118**](#section-118) — Vacancies. *(Repealed 1975)*
-- <a id="toc-section-119"></a>[**Section 119**](#section-119) — Terms of office. *(Repealed 1975)*
-- <a id="toc-section-120"></a>[**Section 120**](#section-120) — Compensation -- Expenses. *(Repealed 1975)*
-- <a id="toc-section-121"></a>[**Section 121**](#section-121) — Retirement and removal. *(Repealed 1975)*
-- <a id="toc-section-122"></a>[**Section 122**](#section-122) — Eligibility. *(Repealed 1975)*
-- <a id="toc-section-123"></a>[**Section 123**](#section-123) — Prohibited activities. *(Repealed 1975)*
-- <a id="toc-section-124"></a>[**Section 124**](#section-124) — Conflicting provisions. *(Repealed 1975)*
-- <a id="toc-section-125"></a>[**Section 125**](#section-125) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-126"></a>[**Section 126**](#section-126) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-127"></a>[**Section 127**](#section-127) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-128"></a>[**Section 128**](#section-128) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-129"></a>[**Section 129**](#section-129) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-130"></a>[**Section 130**](#section-130) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-131"></a>[**Section 131**](#section-131) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-132"></a>[**Section 132**](#section-132) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-133"></a>[**Section 133**](#section-133) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-134"></a>[**Section 134**](#section-134) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-135"></a>[**Section 135**](#section-135) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-136"></a>[**Section 136**](#section-136) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-137"></a>[**Section 137**](#section-137) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-138"></a>[**Section 138**](#section-138) — (Repealed 1975) *(Repealed 1975)*
-- <a id="toc-section-139"></a>[**Section 139**](#section-139) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-117"></a>[**Section 117**](#sec-section-117) — Election. *(Repealed 1975)*
+- <a id="toc-sec-section-118"></a>[**Section 118**](#sec-section-118) — Vacancies. *(Repealed 1975)*
+- <a id="toc-sec-section-119"></a>[**Section 119**](#sec-section-119) — Terms of office. *(Repealed 1975)*
+- <a id="toc-sec-section-120"></a>[**Section 120**](#sec-section-120) — Compensation -- Expenses. *(Repealed 1975)*
+- <a id="toc-sec-section-121"></a>[**Section 121**](#sec-section-121) — Retirement and removal. *(Repealed 1975)*
+- <a id="toc-sec-section-122"></a>[**Section 122**](#sec-section-122) — Eligibility. *(Repealed 1975)*
+- <a id="toc-sec-section-123"></a>[**Section 123**](#sec-section-123) — Prohibited activities. *(Repealed 1975)*
+- <a id="toc-sec-section-124"></a>[**Section 124**](#sec-section-124) — Conflicting provisions. *(Repealed 1975)*
+- <a id="toc-sec-section-125"></a>[**Section 125**](#sec-section-125) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-126"></a>[**Section 126**](#sec-section-126) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-127"></a>[**Section 127**](#sec-section-127) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-128"></a>[**Section 128**](#sec-section-128) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-129"></a>[**Section 129**](#sec-section-129) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-130"></a>[**Section 130**](#sec-section-130) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-131"></a>[**Section 131**](#sec-section-131) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-132"></a>[**Section 132**](#sec-section-132) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-133"></a>[**Section 133**](#sec-section-133) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-134"></a>[**Section 134**](#sec-section-134) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-135"></a>[**Section 135**](#sec-section-135) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-136"></a>[**Section 136**](#sec-section-136) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-137"></a>[**Section 137**](#sec-section-137) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-138"></a>[**Section 138**](#sec-section-138) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-139"></a>[**Section 139**](#sec-section-139) — (Repealed 1975) *(Repealed 1975)*
 ### COUNTY COURTS
-- <a id="toc-section-140"></a>[**Section 140**](#section-140) — County Court for each county -- Judge -- Compensation -- Commission
-- <a id="toc-section-141"></a>[**Section 141**](#section-141) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-140"></a>[**Section 140**](#sec-section-140) — County Court for each county -- Judge -- Compensation -- Commission
+- <a id="toc-sec-section-141"></a>[**Section 141**](#sec-section-141) — (Repealed 1975) *(Repealed 1975)*
 ### JUSTICES OF THE PEACE
-- <a id="toc-section-142"></a>[**Section 142**](#section-142) — Justices' districts -- One Justice for each district -- Jurisdiction and
-- <a id="toc-section-143"></a>[**Section 143**](#section-143) — (Repealed 1975) *(Repealed 1975)*
+- <a id="toc-sec-section-142"></a>[**Section 142**](#sec-section-142) — Justices' districts -- One Justice for each district -- Jurisdiction and
+- <a id="toc-sec-section-143"></a>[**Section 143**](#sec-section-143) — (Repealed 1975) *(Repealed 1975)*
 ### FISCAL COURTS
-- <a id="toc-section-144"></a>[**Section 144**](#section-144) — Fiscal Court for each county -- To consist of Justices of the Peace or
+- <a id="toc-sec-section-144"></a>[**Section 144**](#sec-section-144) — Fiscal Court for each county -- To consist of Justices of the Peace or
 ### SUFFRAGE AND ELECTIONS
-- <a id="toc-section-145"></a>[**Section 145**](#section-145) — Persons entitled to vote. *(Modified 2×: 1955, 2024)*
-- <a id="toc-section-146"></a>[**Section 146**](#section-146) — Soldiers or sailors stationed in State are not residents.
-- <a id="toc-section-147"></a>[**Section 147**](#section-147) — Registration of voters -- Manner of voting -- Absent voting -- Voting *(Modified 2×: 1941, 1945)*
-- <a id="toc-section-148"></a>[**Section 148**](#section-148) — Number of elections -- Day and hours of election -- Qualifications of *(Amended 1992)*
-- <a id="toc-section-149"></a>[**Section 149**](#section-149) — Privilege from arrest during voting.
-- <a id="toc-section-150"></a>[**Section 150**](#section-150) — Disqualification from office for using money or property to secure or
-- <a id="toc-section-151"></a>[**Section 151**](#section-151) — Person guilty of fraud, intimidation, bribery, or corrupt practice to be
-- <a id="toc-section-152"></a>[**Section 152**](#section-152) — Vacancies -- When filled by appointment, when by election-- Who to
-- <a id="toc-section-153"></a>[**Section 153**](#section-153) — Power of General Assembly as to elections.
-- <a id="toc-section-154"></a>[**Section 154**](#section-154) — Laws as to sale or gift of liquor on election days.
-- <a id="toc-section-155"></a>[**Section 155**](#section-155) — School elections not governed by Constitution. *(Amended 2024)*
+- <a id="toc-sec-section-145"></a>[**Section 145**](#sec-section-145) — Persons entitled to vote. *(Modified 2×: 1955, 2024)*
+- <a id="toc-sec-section-146"></a>[**Section 146**](#sec-section-146) — Soldiers or sailors stationed in State are not residents.
+- <a id="toc-sec-section-147"></a>[**Section 147**](#sec-section-147) — Registration of voters -- Manner of voting -- Absent voting -- Voting *(Modified 2×: 1941, 1945)*
+- <a id="toc-sec-section-148"></a>[**Section 148**](#sec-section-148) — Number of elections -- Day and hours of election -- Qualifications of *(Amended 1992)*
+- <a id="toc-sec-section-149"></a>[**Section 149**](#sec-section-149) — Privilege from arrest during voting.
+- <a id="toc-sec-section-150"></a>[**Section 150**](#sec-section-150) — Disqualification from office for using money or property to secure or
+- <a id="toc-sec-section-151"></a>[**Section 151**](#sec-section-151) — Person guilty of fraud, intimidation, bribery, or corrupt practice to be
+- <a id="toc-sec-section-152"></a>[**Section 152**](#sec-section-152) — Vacancies -- When filled by appointment, when by election-- Who to
+- <a id="toc-sec-section-153"></a>[**Section 153**](#sec-section-153) — Power of General Assembly as to elections.
+- <a id="toc-sec-section-154"></a>[**Section 154**](#sec-section-154) — Laws as to sale or gift of liquor on election days.
+- <a id="toc-sec-section-155"></a>[**Section 155**](#sec-section-155) — School elections not governed by Constitution. *(Amended 2024)*
 ### MUNICIPALITIES
-- <a id="toc-section-156"></a>[**Section 156**](#section-156) — (Repealed 1994) *(Repealed 1994)*
-- <a id="toc-section-156a"></a>[**Section 156A**](#section-156a) — General Assembly authorized to provide for creation, governmental *(Amended 1994)*
-- <a id="toc-section-156b"></a>[**Section 156B**](#section-156b) — General Assembly authorized to permit municipal home rule for *(Amended 1994)*
-- <a id="toc-section-157"></a>[**Section 157**](#section-157) — Maximum tax rate for cities, counties, and taxing districts. *(Amended 1994)*
-- <a id="toc-section-157a"></a>[**Section 157A**](#section-157a) — Credit of Commonwealth may be loaned or given to county for roads *(Amended 1908)*
-- <a id="toc-section-157b"></a>[**Section 157B**](#section-157b) — Adoption of budget required for cities, counties, and taxing districts - *(Amended 1994)*
-- <a id="toc-section-158"></a>[**Section 158**](#section-158) — Maximum indebtedness of cities, counties, and taxing districts -- *(Amended 1994)*
-- <a id="toc-section-159"></a>[**Section 159**](#section-159) — Tax to pay indebtedness in not more than forty years must be levied.
-- <a id="toc-section-160"></a>[**Section 160**](#section-160) — Municipal officers -- Election and term of office -- Officers ineligible -- *(Amended 1986)*
-- <a id="toc-section-161"></a>[**Section 161**](#section-161) — Compensation of city, county, or municipal officer not to be changed
-- <a id="toc-section-162"></a>[**Section 162**](#section-162) — Unauthorized contracts of cities, counties, and municipalities are void.
-- <a id="toc-section-163"></a>[**Section 163**](#section-163) — Public utilities must obtain franchise to use streets.
-- <a id="toc-section-164"></a>[**Section 164**](#section-164) — Term of franchises limited -- Advertisement and bids.
-- <a id="toc-section-165"></a>[**Section 165**](#section-165) — Incompatible offices and employments.
-- <a id="toc-section-166"></a>[**Section 166**](#section-166) — Expiration of city charters granted prior to Constitution.
-- <a id="toc-section-167"></a>[**Section 167**](#section-167) — Time of election of city, urban-county, and town officers. *(Amended 1992)*
-- <a id="toc-section-168"></a>[**Section 168**](#section-168) — Ordinance not to fix less penalty than statute for same offense --
+- <a id="toc-sec-section-156"></a>[**Section 156**](#sec-section-156) — (Repealed 1994) *(Repealed 1994)*
+- <a id="toc-sec-section-156a"></a>[**Section 156A**](#sec-section-156a) — General Assembly authorized to provide for creation, governmental *(Amended 1994)*
+- <a id="toc-sec-section-156b"></a>[**Section 156B**](#sec-section-156b) — General Assembly authorized to permit municipal home rule for *(Amended 1994)*
+- <a id="toc-sec-section-157"></a>[**Section 157**](#sec-section-157) — Maximum tax rate for cities, counties, and taxing districts. *(Amended 1994)*
+- <a id="toc-sec-section-157a"></a>[**Section 157A**](#sec-section-157a) — Credit of Commonwealth may be loaned or given to county for roads *(Amended 1908)*
+- <a id="toc-sec-section-157b"></a>[**Section 157B**](#sec-section-157b) — Adoption of budget required for cities, counties, and taxing districts - *(Amended 1994)*
+- <a id="toc-sec-section-158"></a>[**Section 158**](#sec-section-158) — Maximum indebtedness of cities, counties, and taxing districts -- *(Amended 1994)*
+- <a id="toc-sec-section-159"></a>[**Section 159**](#sec-section-159) — Tax to pay indebtedness in not more than forty years must be levied.
+- <a id="toc-sec-section-160"></a>[**Section 160**](#sec-section-160) — Municipal officers -- Election and term of office -- Officers ineligible -- *(Amended 1986)*
+- <a id="toc-sec-section-161"></a>[**Section 161**](#sec-section-161) — Compensation of city, county, or municipal officer not to be changed
+- <a id="toc-sec-section-162"></a>[**Section 162**](#sec-section-162) — Unauthorized contracts of cities, counties, and municipalities are void.
+- <a id="toc-sec-section-163"></a>[**Section 163**](#sec-section-163) — Public utilities must obtain franchise to use streets.
+- <a id="toc-sec-section-164"></a>[**Section 164**](#sec-section-164) — Term of franchises limited -- Advertisement and bids.
+- <a id="toc-sec-section-165"></a>[**Section 165**](#sec-section-165) — Incompatible offices and employments.
+- <a id="toc-sec-section-166"></a>[**Section 166**](#sec-section-166) — Expiration of city charters granted prior to Constitution.
+- <a id="toc-sec-section-167"></a>[**Section 167**](#sec-section-167) — Time of election of city, urban-county, and town officers. *(Amended 1992)*
+- <a id="toc-sec-section-168"></a>[**Section 168**](#sec-section-168) — Ordinance not to fix less penalty than statute for same offense --
 ### REVENUE AND TAXATION
-- <a id="toc-section-169"></a>[**Section 169**](#section-169) — Fiscal year.
-- <a id="toc-section-170"></a>[**Section 170**](#section-170) — Property exempt from taxation -- Cities may exempt factories for five *(Modified 6×: 1955, 1971, 1975, 1981, 1990, 1998)*
-- <a id="toc-section-171"></a>[**Section 171**](#section-171) — State tax to be levied -- Taxes to be levied and collected for public *(Amended 1915)*
-- <a id="toc-section-172"></a>[**Section 172**](#section-172) — Property to be assessed at fair cash value -- Punishment of assessor for
-- <a id="toc-section-172a"></a>[**Section 172A**](#section-172a) — Assessment for ad valorem tax purposes of agricultural and *(Amended 1968)*
-- <a id="toc-section-172b"></a>[**Section 172B**](#section-172b) — Property assessment or reassessment moratoriums. *(Amended 1980)*
-- <a id="toc-section-173"></a>[**Section 173**](#section-173) — Officer receiving profit on public funds guilty of felony.
-- <a id="toc-section-174"></a>[**Section 174**](#section-174) — Property to be taxed according to value, whether corporate or
-- <a id="toc-section-175"></a>[**Section 175**](#section-175) — Power to tax property not to be surrendered.
-- <a id="toc-section-176"></a>[**Section 176**](#section-176) — Commonwealth not to assume debt of county or city -- Exception.
-- <a id="toc-section-177"></a>[**Section 177**](#section-177) — Commonwealth not to lend credit, nor become stockholder in
-- <a id="toc-section-178"></a>[**Section 178**](#section-178) — Law for borrowing money to specify purpose, for which alone money
-- <a id="toc-section-179"></a>[**Section 179**](#section-179) — Political subdivision not to become stockholder in corporation, or
-- <a id="toc-section-180"></a>[**Section 180**](#section-180) — Act or ordinance levying any tax must specify purpose, for which alone *(Amended 1996)*
-- <a id="toc-section-181"></a>[**Section 181**](#section-181) — General Assembly may not levy tax for political subdivision, but may *(Amended 1903)*
-- <a id="toc-section-182"></a>[**Section 182**](#section-182) — Railroad taxes -- How assessed and collected.
+- <a id="toc-sec-section-169"></a>[**Section 169**](#sec-section-169) — Fiscal year.
+- <a id="toc-sec-section-170"></a>[**Section 170**](#sec-section-170) — Property exempt from taxation -- Cities may exempt factories for five *(Modified 6×: 1955, 1971, 1975, 1981, 1990, 1998)*
+- <a id="toc-sec-section-171"></a>[**Section 171**](#sec-section-171) — State tax to be levied -- Taxes to be levied and collected for public *(Amended 1915)*
+- <a id="toc-sec-section-172"></a>[**Section 172**](#sec-section-172) — Property to be assessed at fair cash value -- Punishment of assessor for
+- <a id="toc-sec-section-172a"></a>[**Section 172A**](#sec-section-172a) — Assessment for ad valorem tax purposes of agricultural and *(Amended 1968)*
+- <a id="toc-sec-section-172b"></a>[**Section 172B**](#sec-section-172b) — Property assessment or reassessment moratoriums. *(Amended 1980)*
+- <a id="toc-sec-section-173"></a>[**Section 173**](#sec-section-173) — Officer receiving profit on public funds guilty of felony.
+- <a id="toc-sec-section-174"></a>[**Section 174**](#sec-section-174) — Property to be taxed according to value, whether corporate or
+- <a id="toc-sec-section-175"></a>[**Section 175**](#sec-section-175) — Power to tax property not to be surrendered.
+- <a id="toc-sec-section-176"></a>[**Section 176**](#sec-section-176) — Commonwealth not to assume debt of county or city -- Exception.
+- <a id="toc-sec-section-177"></a>[**Section 177**](#sec-section-177) — Commonwealth not to lend credit, nor become stockholder in
+- <a id="toc-sec-section-178"></a>[**Section 178**](#sec-section-178) — Law for borrowing money to specify purpose, for which alone money
+- <a id="toc-sec-section-179"></a>[**Section 179**](#sec-section-179) — Political subdivision not to become stockholder in corporation, or
+- <a id="toc-sec-section-180"></a>[**Section 180**](#sec-section-180) — Act or ordinance levying any tax must specify purpose, for which alone *(Amended 1996)*
+- <a id="toc-sec-section-181"></a>[**Section 181**](#sec-section-181) — General Assembly may not levy tax for political subdivision, but may *(Amended 1903)*
+- <a id="toc-sec-section-182"></a>[**Section 182**](#sec-section-182) — Railroad taxes -- How assessed and collected.
 ### EDUCATION
-- <a id="toc-section-183"></a>[**Section 183**](#section-183) — General Assembly to provide for school system.
-- <a id="toc-section-184"></a>[**Section 184**](#section-184) — Common school fund -- What constitutes -- Use -- Vote on tax for
-- <a id="toc-section-185"></a>[**Section 185**](#section-185) — Interest on school fund -- Investment.
-- <a id="toc-section-186"></a>[**Section 186**](#section-186) — Distribution and use of school fund. *(Modified 3×: 1941, 1949, 1953)*
-- <a id="toc-section-187"></a>[**Section 187**](#section-187) — Race or color not to affect distribution of school fund. *(Amended 1996)*
-- <a id="toc-section-188"></a>[**Section 188**](#section-188) — Refund of Federal direct tax part of school fund -- Irredeemable bond.
-- <a id="toc-section-189"></a>[**Section 189**](#section-189) — School money not to be used for church, sectarian, or denominational
+- <a id="toc-sec-section-183"></a>[**Section 183**](#sec-section-183) — General Assembly to provide for school system.
+- <a id="toc-sec-section-184"></a>[**Section 184**](#sec-section-184) — Common school fund -- What constitutes -- Use -- Vote on tax for
+- <a id="toc-sec-section-185"></a>[**Section 185**](#sec-section-185) — Interest on school fund -- Investment.
+- <a id="toc-sec-section-186"></a>[**Section 186**](#sec-section-186) — Distribution and use of school fund. *(Modified 3×: 1941, 1949, 1953)*
+- <a id="toc-sec-section-187"></a>[**Section 187**](#sec-section-187) — Race or color not to affect distribution of school fund. *(Amended 1996)*
+- <a id="toc-sec-section-188"></a>[**Section 188**](#sec-section-188) — Refund of Federal direct tax part of school fund -- Irredeemable bond.
+- <a id="toc-sec-section-189"></a>[**Section 189**](#sec-section-189) — School money not to be used for church, sectarian, or denominational
 ### CORPORATIONS
-- <a id="toc-section-190"></a>[**Section 190**](#section-190) — Regulation of corporations by General Assembly. *(Amended 2002)*
-- <a id="toc-section-191"></a>[**Section 191**](#section-191) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-192"></a>[**Section 192**](#section-192) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-193"></a>[**Section 193**](#section-193) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-194"></a>[**Section 194**](#section-194) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-195"></a>[**Section 195**](#section-195) — Corporation property subject to eminent domain; corporations not to
-- <a id="toc-section-196"></a>[**Section 196**](#section-196) — Regulation of common carriers -- No relief from common-law liability.
-- <a id="toc-section-197"></a>[**Section 197**](#section-197) — Free passes or reduced rates to officers forbidden.
-- <a id="toc-section-198"></a>[**Section 198**](#section-198) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-199"></a>[**Section 199**](#section-199) — Telegraph and telephone companies -- Right to construct lines --
-- <a id="toc-section-200"></a>[**Section 200**](#section-200) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-201"></a>[**Section 201**](#section-201) — Public utility company not to consolidate with, acquire or operate *(Modified 2×: 1917, 2000)*
-- <a id="toc-section-202"></a>[**Section 202**](#section-202) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-203"></a>[**Section 203**](#section-203) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-204"></a>[**Section 204**](#section-204) — Bank officer liable for receiving deposit for insolvent bank.
-- <a id="toc-section-205"></a>[**Section 205**](#section-205) — Forfeiture of corporate charters in case of abuse or detrimental use.
-- <a id="toc-section-206"></a>[**Section 206**](#section-206) — Warehouses subject to legislative control -- Inspection -- Protection of
-- <a id="toc-section-207"></a>[**Section 207**](#section-207) — (Repealed 2002) *(Repealed 2002)*
-- <a id="toc-section-208"></a>[**Section 208**](#section-208) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-190"></a>[**Section 190**](#sec-section-190) — Regulation of corporations by General Assembly. *(Amended 2002)*
+- <a id="toc-sec-section-191"></a>[**Section 191**](#sec-section-191) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-192"></a>[**Section 192**](#sec-section-192) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-193"></a>[**Section 193**](#sec-section-193) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-194"></a>[**Section 194**](#sec-section-194) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-195"></a>[**Section 195**](#sec-section-195) — Corporation property subject to eminent domain; corporations not to
+- <a id="toc-sec-section-196"></a>[**Section 196**](#sec-section-196) — Regulation of common carriers -- No relief from common-law liability.
+- <a id="toc-sec-section-197"></a>[**Section 197**](#sec-section-197) — Free passes or reduced rates to officers forbidden.
+- <a id="toc-sec-section-198"></a>[**Section 198**](#sec-section-198) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-199"></a>[**Section 199**](#sec-section-199) — Telegraph and telephone companies -- Right to construct lines --
+- <a id="toc-sec-section-200"></a>[**Section 200**](#sec-section-200) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-201"></a>[**Section 201**](#sec-section-201) — Public utility company not to consolidate with, acquire or operate *(Modified 2×: 1917, 2000)*
+- <a id="toc-sec-section-202"></a>[**Section 202**](#sec-section-202) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-203"></a>[**Section 203**](#sec-section-203) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-204"></a>[**Section 204**](#sec-section-204) — Bank officer liable for receiving deposit for insolvent bank.
+- <a id="toc-sec-section-205"></a>[**Section 205**](#sec-section-205) — Forfeiture of corporate charters in case of abuse or detrimental use.
+- <a id="toc-sec-section-206"></a>[**Section 206**](#sec-section-206) — Warehouses subject to legislative control -- Inspection -- Protection of
+- <a id="toc-sec-section-207"></a>[**Section 207**](#sec-section-207) — (Repealed 2002) *(Repealed 2002)*
+- <a id="toc-sec-section-208"></a>[**Section 208**](#sec-section-208) — (Repealed 2002) *(Repealed 2002)*
 ### RAILROADS AND COMMERCE
-- <a id="toc-section-209"></a>[**Section 209**](#section-209) — (Repealed 2000) *(Repealed 2000)*
-- <a id="toc-section-210"></a>[**Section 210**](#section-210) — Common carrier corporation not to be interested in other business.
-- <a id="toc-section-211"></a>[**Section 211**](#section-211) — Foreign railroad corporation may not condemn or acquire real estate.
-- <a id="toc-section-212"></a>[**Section 212**](#section-212) — Rolling stock, earnings, and personal property of railroads subject to
-- <a id="toc-section-213"></a>[**Section 213**](#section-213) — Railroad companies to handle traffic with connecting carriers without
-- <a id="toc-section-214"></a>[**Section 214**](#section-214) — Railroad not to make exclusive or preferential contract.
-- <a id="toc-section-215"></a>[**Section 215**](#section-215) — Freight to be handled without discrimination.
-- <a id="toc-section-216"></a>[**Section 216**](#section-216) — Railroad must allow tracks of others to cross or unite.
-- <a id="toc-section-217"></a>[**Section 217**](#section-217) — Penalties for violating Sections 213, 214, 215, or 216 -- Attorney
-- <a id="toc-section-218"></a>[**Section 218**](#section-218) — Long and short hauls. *(Amended 2000)*
+- <a id="toc-sec-section-209"></a>[**Section 209**](#sec-section-209) — (Repealed 2000) *(Repealed 2000)*
+- <a id="toc-sec-section-210"></a>[**Section 210**](#sec-section-210) — Common carrier corporation not to be interested in other business.
+- <a id="toc-sec-section-211"></a>[**Section 211**](#sec-section-211) — Foreign railroad corporation may not condemn or acquire real estate.
+- <a id="toc-sec-section-212"></a>[**Section 212**](#sec-section-212) — Rolling stock, earnings, and personal property of railroads subject to
+- <a id="toc-sec-section-213"></a>[**Section 213**](#sec-section-213) — Railroad companies to handle traffic with connecting carriers without
+- <a id="toc-sec-section-214"></a>[**Section 214**](#sec-section-214) — Railroad not to make exclusive or preferential contract.
+- <a id="toc-sec-section-215"></a>[**Section 215**](#sec-section-215) — Freight to be handled without discrimination.
+- <a id="toc-sec-section-216"></a>[**Section 216**](#sec-section-216) — Railroad must allow tracks of others to cross or unite.
+- <a id="toc-sec-section-217"></a>[**Section 217**](#sec-section-217) — Penalties for violating Sections 213, 214, 215, or 216 -- Attorney
+- <a id="toc-sec-section-218"></a>[**Section 218**](#sec-section-218) — Long and short hauls. *(Amended 2000)*
 ### THE MILITIA
-- <a id="toc-section-219"></a>[**Section 219**](#section-219) — Militia, what to consist of.
-- <a id="toc-section-220"></a>[**Section 220**](#section-220) — General Assembly to provide for militia -- Exemptions from service.
-- <a id="toc-section-221"></a>[**Section 221**](#section-221) — Government of militia to conform to Army regulations.
-- <a id="toc-section-222"></a>[**Section 222**](#section-222) — Officers of militia -- Adjutant General.
-- <a id="toc-section-223"></a>[**Section 223**](#section-223) — Safekeeping of public arms, military records, relics, and banners.
+- <a id="toc-sec-section-219"></a>[**Section 219**](#sec-section-219) — Militia, what to consist of.
+- <a id="toc-sec-section-220"></a>[**Section 220**](#sec-section-220) — General Assembly to provide for militia -- Exemptions from service.
+- <a id="toc-sec-section-221"></a>[**Section 221**](#sec-section-221) — Government of militia to conform to Army regulations.
+- <a id="toc-sec-section-222"></a>[**Section 222**](#sec-section-222) — Officers of militia -- Adjutant General.
+- <a id="toc-sec-section-223"></a>[**Section 223**](#sec-section-223) — Safekeeping of public arms, military records, relics, and banners.
 ### GENERAL PROVISIONS
-- <a id="toc-section-224"></a>[**Section 224**](#section-224) — Bonds -- What officers to give -- Liability on.
-- <a id="toc-section-225"></a>[**Section 225**](#section-225) — Armed men not to be brought into State -- Exception.
-- <a id="toc-section-226"></a>[**Section 226**](#section-226) — State lottery -- Charitable lotteries and charitable gift enterprises -- *(Modified 2×: 1988, 1992)*
-- <a id="toc-section-226a"></a>[**Section 226A**](#section-226a) — (Repealed 1935) *(Repealed 1918, 1935)*
-- <a id="toc-section-227"></a>[**Section 227**](#section-227) — Prosecution and removal of local officers for misfeasance, malfeasance, *(Amended 1919)*
-- <a id="toc-section-228"></a>[**Section 228**](#section-228) — Oath of officers and attorneys.
-- <a id="toc-section-229"></a>[**Section 229**](#section-229) — "Treason" defined -- Evidence necessary to convict.
-- <a id="toc-section-230"></a>[**Section 230**](#section-230) — Money not to be drawn from Treasury unless appropriated -- Annual *(Amended 1945)*
-- <a id="toc-section-231"></a>[**Section 231**](#section-231) — Suits against the Commonwealth.
-- <a id="toc-section-232"></a>[**Section 232**](#section-232) — Manner of administering oath.
-- <a id="toc-section-233"></a>[**Section 233**](#section-233) — General laws of Virginia in force in this State until repealed.
-- <a id="toc-section-233a"></a>[**Section 233A**](#section-233a) — Valid or recognized marriage -- Legal status of unmarried *(Amended 2004)*
-- <a id="toc-section-234"></a>[**Section 234**](#section-234) — Residence and place of office of public officers.
-- <a id="toc-section-235"></a>[**Section 235**](#section-235) — Salaries of public officers not to be changed during term -- Deductions
-- <a id="toc-section-236"></a>[**Section 236**](#section-236) — When officers to enter upon duties.
-- <a id="toc-section-237"></a>[**Section 237**](#section-237) — Federal office incompatible with State office.
-- <a id="toc-section-238"></a>[**Section 238**](#section-238) — Discharge of sureties on officers' bonds.
-- <a id="toc-section-239"></a>[**Section 239**](#section-239) — Disqualification from office for presenting or accepting challenge to
-- <a id="toc-section-240"></a>[**Section 240**](#section-240) — Pardon of person convicted of dueling.
-- <a id="toc-section-241"></a>[**Section 241**](#section-241) — Recovery for wrongful death.
-- <a id="toc-section-242"></a>[**Section 242**](#section-242) — Just compensation to be made in condemning private property -- Right
-- <a id="toc-section-243"></a>[**Section 243**](#section-243) — Child labor.
-- <a id="toc-section-244"></a>[**Section 244**](#section-244) — Wage-earners in industry or of corporations to be paid in money.
-- <a id="toc-section-244a"></a>[**Section 244A**](#section-244a) — Old age assistance. *(Amended 1935)*
-- <a id="toc-section-245"></a>[**Section 245**](#section-245) — Revision of statutes to conform to Constitution.
-- <a id="toc-section-246"></a>[**Section 246**](#section-246) — Maximum limit on compensation of public officers. *(Amended 1949)*
-- <a id="toc-section-247"></a>[**Section 247**](#section-247) — Public printing -- Contract for -- Officers not to have interest in --
-- <a id="toc-section-248"></a>[**Section 248**](#section-248) — Juries -- Number of jurors -- Three-fourths may indict or give verdict.
-- <a id="toc-section-249"></a>[**Section 249**](#section-249) — Employees of General Assembly -- Number and compensation.
-- <a id="toc-section-250"></a>[**Section 250**](#section-250) — Arbitration, method for to be provided.
-- <a id="toc-section-251"></a>[**Section 251**](#section-251) — Limitation of actions to recover possession of land based on early
-- <a id="toc-section-252"></a>[**Section 252**](#section-252) — Houses of reform to be established and maintained.
-- <a id="toc-section-253"></a>[**Section 253**](#section-253) — Working of penitentiary prisoners -- When and where permitted. *(Amended 1915)*
-- <a id="toc-section-254"></a>[**Section 254**](#section-254) — Control and support of convicts -- Leasing of labor.
-- <a id="toc-section-255"></a>[**Section 255**](#section-255) — Frankfort is state capital.
-- <a id="toc-section-255a"></a>[**Section 255A**](#section-255a) — Personal right to hunt, fish, and harvest wildlife - Limitations. *(Amended 2011)*
+- <a id="toc-sec-section-224"></a>[**Section 224**](#sec-section-224) — Bonds -- What officers to give -- Liability on.
+- <a id="toc-sec-section-225"></a>[**Section 225**](#sec-section-225) — Armed men not to be brought into State -- Exception.
+- <a id="toc-sec-section-226"></a>[**Section 226**](#sec-section-226) — State lottery -- Charitable lotteries and charitable gift enterprises -- *(Modified 2×: 1988, 1992)*
+- <a id="toc-sec-section-226a"></a>[**Section 226A**](#sec-section-226a) — (Repealed 1935) *(Repealed 1918, 1935)*
+- <a id="toc-sec-section-227"></a>[**Section 227**](#sec-section-227) — Prosecution and removal of local officers for misfeasance, malfeasance, *(Amended 1919)*
+- <a id="toc-sec-section-228"></a>[**Section 228**](#sec-section-228) — Oath of officers and attorneys.
+- <a id="toc-sec-section-229"></a>[**Section 229**](#sec-section-229) — "Treason" defined -- Evidence necessary to convict.
+- <a id="toc-sec-section-230"></a>[**Section 230**](#sec-section-230) — Money not to be drawn from Treasury unless appropriated -- Annual *(Amended 1945)*
+- <a id="toc-sec-section-231"></a>[**Section 231**](#sec-section-231) — Suits against the Commonwealth.
+- <a id="toc-sec-section-232"></a>[**Section 232**](#sec-section-232) — Manner of administering oath.
+- <a id="toc-sec-section-233"></a>[**Section 233**](#sec-section-233) — General laws of Virginia in force in this State until repealed.
+- <a id="toc-sec-section-233a"></a>[**Section 233A**](#sec-section-233a) — Valid or recognized marriage -- Legal status of unmarried *(Amended 2004)*
+- <a id="toc-sec-section-234"></a>[**Section 234**](#sec-section-234) — Residence and place of office of public officers.
+- <a id="toc-sec-section-235"></a>[**Section 235**](#sec-section-235) — Salaries of public officers not to be changed during term -- Deductions
+- <a id="toc-sec-section-236"></a>[**Section 236**](#sec-section-236) — When officers to enter upon duties.
+- <a id="toc-sec-section-237"></a>[**Section 237**](#sec-section-237) — Federal office incompatible with State office.
+- <a id="toc-sec-section-238"></a>[**Section 238**](#sec-section-238) — Discharge of sureties on officers' bonds.
+- <a id="toc-sec-section-239"></a>[**Section 239**](#sec-section-239) — Disqualification from office for presenting or accepting challenge to
+- <a id="toc-sec-section-240"></a>[**Section 240**](#sec-section-240) — Pardon of person convicted of dueling.
+- <a id="toc-sec-section-241"></a>[**Section 241**](#sec-section-241) — Recovery for wrongful death.
+- <a id="toc-sec-section-242"></a>[**Section 242**](#sec-section-242) — Just compensation to be made in condemning private property -- Right
+- <a id="toc-sec-section-243"></a>[**Section 243**](#sec-section-243) — Child labor.
+- <a id="toc-sec-section-244"></a>[**Section 244**](#sec-section-244) — Wage-earners in industry or of corporations to be paid in money.
+- <a id="toc-sec-section-244a"></a>[**Section 244A**](#sec-section-244a) — Old age assistance. *(Amended 1935)*
+- <a id="toc-sec-section-245"></a>[**Section 245**](#sec-section-245) — Revision of statutes to conform to Constitution.
+- <a id="toc-sec-section-246"></a>[**Section 246**](#sec-section-246) — Maximum limit on compensation of public officers. *(Amended 1949)*
+- <a id="toc-sec-section-247"></a>[**Section 247**](#sec-section-247) — Public printing -- Contract for -- Officers not to have interest in --
+- <a id="toc-sec-section-248"></a>[**Section 248**](#sec-section-248) — Juries -- Number of jurors -- Three-fourths may indict or give verdict.
+- <a id="toc-sec-section-249"></a>[**Section 249**](#sec-section-249) — Employees of General Assembly -- Number and compensation.
+- <a id="toc-sec-section-250"></a>[**Section 250**](#sec-section-250) — Arbitration, method for to be provided.
+- <a id="toc-sec-section-251"></a>[**Section 251**](#sec-section-251) — Limitation of actions to recover possession of land based on early
+- <a id="toc-sec-section-252"></a>[**Section 252**](#sec-section-252) — Houses of reform to be established and maintained.
+- <a id="toc-sec-section-253"></a>[**Section 253**](#sec-section-253) — Working of penitentiary prisoners -- When and where permitted. *(Amended 1915)*
+- <a id="toc-sec-section-254"></a>[**Section 254**](#sec-section-254) — Control and support of convicts -- Leasing of labor.
+- <a id="toc-sec-section-255"></a>[**Section 255**](#sec-section-255) — Frankfort is state capital.
+- <a id="toc-sec-section-255a"></a>[**Section 255A**](#sec-section-255a) — Personal right to hunt, fish, and harvest wildlife - Limitations. *(Amended 2011)*
 ### MODE OF REVISION
-- <a id="toc-section-256"></a>[**Section 256**](#section-256) — Amendments to Constitution -- How proposed and voted upon. *(Amended 1979)*
-- <a id="toc-section-257"></a>[**Section 257**](#section-257) — Publication of proposed amendments.
-- <a id="toc-section-258"></a>[**Section 258**](#section-258) — Constitutional Convention -- How proposed, voted upon, and called.
-- <a id="toc-section-259"></a>[**Section 259**](#section-259) — Number and qualifications of delegates.
-- <a id="toc-section-260"></a>[**Section 260**](#section-260) — Election of delegates -- meeting.
-- <a id="toc-section-261"></a>[**Section 261**](#section-261) — Certification of election and compensation of delegates.
-- <a id="toc-section-262"></a>[**Section 262**](#section-262) — Determination of election and qualifications of delegates -- Contests.
-- <a id="toc-section-263"></a>[**Section 263**](#section-263) — Notice of election on question of calling convention.
+- <a id="toc-sec-section-256"></a>[**Section 256**](#sec-section-256) — Amendments to Constitution -- How proposed and voted upon. *(Amended 1979)*
+- <a id="toc-sec-section-257"></a>[**Section 257**](#sec-section-257) — Publication of proposed amendments.
+- <a id="toc-sec-section-258"></a>[**Section 258**](#sec-section-258) — Constitutional Convention -- How proposed, voted upon, and called.
+- <a id="toc-sec-section-259"></a>[**Section 259**](#sec-section-259) — Number and qualifications of delegates.
+- <a id="toc-sec-section-260"></a>[**Section 260**](#sec-section-260) — Election of delegates -- meeting.
+- <a id="toc-sec-section-261"></a>[**Section 261**](#sec-section-261) — Certification of election and compensation of delegates.
+- <a id="toc-sec-section-262"></a>[**Section 262**](#sec-section-262) — Determination of election and qualifications of delegates -- Contests.
+- <a id="toc-sec-section-263"></a>[**Section 263**](#sec-section-263) — Notice of election on question of calling convention.
 ### SCHEDULE
-- <a id="toc-schedule-and-ordinance"></a>[**Schedule and Ordinance**](#schedule-and-ordinance)
+- <a id="toc-sec-schedule-and-ordinance"></a>[**Schedule and Ordinance**](#sec-schedule-and-ordinance)
 
 ---
 
@@ -324,7 +324,7 @@
 
 ## PREAMBLE
 
-<a id="section-preamble"></a>
+<a id="sec-preamble"></a>
 #### Preamble
 
 > **Status:** Original 1891 Text (Unamended)
@@ -337,13 +337,13 @@ blessings, do ordain and establish this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=309) &bull; [↑ Back to TOC Entry](#toc-section-preamble) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=309) &bull; [↑ Back to TOC Entry](#toc-sec-preamble) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## BILL OF RIGHTS
 
-<a id="bill-of-rights"></a>
+<a id="sec-bill-of-rights"></a>
 #### Bill of Rights
 
 > **Status:** Original 1891 Text (Unamended)
@@ -354,9 +354,9 @@ recognized and established, we declare that:
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=2) &bull; [↑ Back to TOC Entry](#toc-bill-of-rights) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=2) &bull; [↑ Back to TOC Entry](#toc-sec-bill-of-rights) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-1"></a>
+<a id="sec-section-1"></a>
 #### Section 1 — Rights of life, liberty, worship, pursuit of safety and happiness, free
 
 > **Status:** Original 1891 Text (Unamended)
@@ -395,9 +395,9 @@ concealed weapons.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=3) &bull; [↑ Back to TOC Entry](#toc-section-1) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=3) &bull; [↑ Back to TOC Entry](#toc-sec-section-1) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-2"></a>
+<a id="sec-section-2"></a>
 #### Section 2 — Absolute and arbitrary power denied.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -408,9 +408,9 @@ nowhere in a republic, not even in the largest majority.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=4) &bull; [↑ Back to TOC Entry](#toc-section-2) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=4) &bull; [↑ Back to TOC Entry](#toc-sec-section-2) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-3"></a>
+<a id="sec-section-3"></a>
 #### Section 3 — Men are equal -- No exclusive grant except for public services -- Property
 
 > **Status:** Original 1891 Text (Unamended)
@@ -429,9 +429,9 @@ shall remain subject to revocation, alteration or amendment.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=5) &bull; [↑ Back to TOC Entry](#toc-section-3) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=5) &bull; [↑ Back to TOC Entry](#toc-sec-section-3) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-4"></a>
+<a id="sec-section-4"></a>
 #### Section 4 — Power inherent in the people -- Right to alter, reform, or abolish
 
 > **Status:** Original 1891 Text (Unamended)
@@ -450,9 +450,9 @@ proper.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=6) &bull; [↑ Back to TOC Entry](#toc-section-4) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=6) &bull; [↑ Back to TOC Entry](#toc-sec-section-4) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-5"></a>
+<a id="sec-section-5"></a>
 #### Section 5 — Right of religious freedom.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -477,9 +477,9 @@ whatever, control or interfere with the rights of conscience.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=7) &bull; [↑ Back to TOC Entry](#toc-section-5) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=7) &bull; [↑ Back to TOC Entry](#toc-sec-section-5) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-6"></a>
+<a id="sec-section-6"></a>
 #### Section 6 — Elections to be free and equal.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -488,9 +488,9 @@ All elections shall be free and equal.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=8) &bull; [↑ Back to TOC Entry](#toc-section-6) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=8) &bull; [↑ Back to TOC Entry](#toc-sec-section-6) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-7"></a>
+<a id="sec-section-7"></a>
 #### Section 7 — Right of trial by jury.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -501,9 +501,9 @@ inviolate, subject to such modifications as may be authorized by this Constituti
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=9) &bull; [↑ Back to TOC Entry](#toc-section-7) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=9) &bull; [↑ Back to TOC Entry](#toc-sec-section-7) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-8"></a>
+<a id="sec-section-8"></a>
 #### Section 8 — Freedom of speech and of the press.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -518,9 +518,9 @@ print on any subject, being responsible for the abuse of that liberty.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=10) &bull; [↑ Back to TOC Entry](#toc-section-8) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=10) &bull; [↑ Back to TOC Entry](#toc-sec-section-8) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-9"></a>
+<a id="sec-section-9"></a>
 #### Section 9 — Truth may be given in evidence in prosecution for publishing matters
 
 > **Status:** Original 1891 Text (Unamended)
@@ -539,9 +539,9 @@ court, as in other cases.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=11) &bull; [↑ Back to TOC Entry](#toc-section-9) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=11) &bull; [↑ Back to TOC Entry](#toc-sec-section-9) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-10"></a>
+<a id="sec-section-10"></a>
 #### Section 10 — Security from search and seizure -- Conditions of issuance of warrant.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -556,9 +556,9 @@ cause supported by oath or affirmation.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=12) &bull; [↑ Back to TOC Entry](#toc-section-10) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=12) &bull; [↑ Back to TOC Entry](#toc-sec-section-10) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-11"></a>
+<a id="sec-section-11"></a>
 #### Section 11 — Rights of accused in criminal prosecution -- Change of venue.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -583,9 +583,9 @@ the change to be made to the most convenient county in which a fair trial can be
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=13) &bull; [↑ Back to TOC Entry](#toc-section-11) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=13) &bull; [↑ Back to TOC Entry](#toc-sec-section-11) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-12"></a>
+<a id="sec-section-12"></a>
 #### Section 12 — Indictable offense not to be prosecuted by information -- Exceptions.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -600,9 +600,9 @@ misdemeanor in office.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=14) &bull; [↑ Back to TOC Entry](#toc-section-12) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=14) &bull; [↑ Back to TOC Entry](#toc-sec-section-12) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-13"></a>
+<a id="sec-section-13"></a>
 #### Section 13 — Double jeopardy -- Property not to be taken for public use without
 
 > **Status:** Original 1891 Text (Unamended)
@@ -617,9 +617,9 @@ representatives, and without just compensation being previously made to him.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=15) &bull; [↑ Back to TOC Entry](#toc-section-13) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=15) &bull; [↑ Back to TOC Entry](#toc-sec-section-13) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-14"></a>
+<a id="sec-section-14"></a>
 #### Section 14 — Right of judicial remedy for injury -- Speedy trial.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -632,9 +632,9 @@ administered without sale, denial or delay.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=16) &bull; [↑ Back to TOC Entry](#toc-section-14) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=16) &bull; [↑ Back to TOC Entry](#toc-sec-section-14) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-15"></a>
+<a id="sec-section-15"></a>
 #### Section 15 — Laws to be suspended only by General Assembly.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -645,9 +645,9 @@ authority.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=17) &bull; [↑ Back to TOC Entry](#toc-section-15) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=17) &bull; [↑ Back to TOC Entry](#toc-sec-section-15) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-16"></a>
+<a id="sec-section-16"></a>
 #### Section 16 — Right to bail -- Habeas corpus.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -662,9 +662,9 @@ safety may require it.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=18) &bull; [↑ Back to TOC Entry](#toc-section-16) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=18) &bull; [↑ Back to TOC Entry](#toc-sec-section-16) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-17"></a>
+<a id="sec-section-17"></a>
 #### Section 17 — Excessive bail or fine, or cruel punishment, prohibited.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -675,9 +675,9 @@ punishment inflicted.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=19) &bull; [↑ Back to TOC Entry](#toc-section-17) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=19) &bull; [↑ Back to TOC Entry](#toc-sec-section-17) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-18"></a>
+<a id="sec-section-18"></a>
 #### Section 18 — Imprisonment for debt restricted.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -690,9 +690,9 @@ manner as shall be prescribed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=20) &bull; [↑ Back to TOC Entry](#toc-section-18) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=20) &bull; [↑ Back to TOC Entry](#toc-sec-section-18) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-19"></a>
+<a id="sec-section-19"></a>
 #### Section 19 — Ex post facto law or law impairing contract forbidden -- Rules of
 
 > **Status:** Modified (1× — 1988)
@@ -728,10 +728,10 @@ commonly known to be in use in Kentucky in the area affected at the time the ins
 was executed.
 
 - **Ratified On:** November 8, 1988.
-- **History:** 1988 amendment was proposed by 1988 Ky. Acts ch. 117, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=21) &bull; [↑ Back to TOC Entry](#toc-section-19) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1988 amendment was proposed by 1988 Ky. Acts ch. 117, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=21) &bull; [↑ Back to TOC Entry](#toc-sec-section-19) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-20"></a>
+<a id="sec-section-20"></a>
 #### Section 20 — Attainder, operation of restricted.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -744,9 +744,9 @@ forfeiture of estate to the Commonwealth.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=22) &bull; [↑ Back to TOC Entry](#toc-section-20) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=22) &bull; [↑ Back to TOC Entry](#toc-sec-section-20) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-21"></a>
+<a id="sec-section-21"></a>
 #### Section 21 — Descent in case of suicide or casualty.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -759,9 +759,9 @@ forfeiture by reason thereof.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=23) &bull; [↑ Back to TOC Entry](#toc-section-21) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=23) &bull; [↑ Back to TOC Entry](#toc-sec-section-21) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-22"></a>
+<a id="sec-section-22"></a>
 #### Section 22 — Standing armies restricted -- Military subordinate to civil -- Quartering
 
 > **Status:** Original 1891 Text (Unamended)
@@ -780,9 +780,9 @@ prescribed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=24) &bull; [↑ Back to TOC Entry](#toc-section-22) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=24) &bull; [↑ Back to TOC Entry](#toc-sec-section-22) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-23"></a>
+<a id="sec-section-23"></a>
 #### Section 23 — No office of nobility or hereditary distinction, or for longer than a term
 
 > **Status:** Original 1891 Text (Unamended)
@@ -797,9 +797,9 @@ years.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=25) &bull; [↑ Back to TOC Entry](#toc-section-23) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=25) &bull; [↑ Back to TOC Entry](#toc-sec-section-23) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-24"></a>
+<a id="sec-section-24"></a>
 #### Section 24 — Emigration to be free.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -808,9 +808,9 @@ Emigration from the State shall not be prohibited.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=26) &bull; [↑ Back to TOC Entry](#toc-section-24) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=26) &bull; [↑ Back to TOC Entry](#toc-sec-section-24) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-25"></a>
+<a id="sec-section-25"></a>
 #### Section 25 — Slavery and involuntary servitude forbidden.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -821,9 +821,9 @@ punishment for crime, whereof the party shall have been duly convicted.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=27) &bull; [↑ Back to TOC Entry](#toc-section-25) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=27) &bull; [↑ Back to TOC Entry](#toc-sec-section-25) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-26"></a>
+<a id="sec-section-26"></a>
 #### Section 26 — General powers subordinate to Bill of Rights -- Laws contrary thereto
 
 > **Status:** Original 1891 Text (Unamended)
@@ -840,13 +840,13 @@ to this Constitution, shall be void.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=28) &bull; [↑ Back to TOC Entry](#toc-section-26) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=28) &bull; [↑ Back to TOC Entry](#toc-sec-section-26) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## RIGHTS OF VICTIMS OF CRIME
 
-<a id="section-26a"></a>
+<a id="sec-section-26a"></a>
 #### Section 26A — Rights of victims of crime.
 
 > **Status:** Modified (1× — 2020)
@@ -932,14 +932,14 @@ section or any law enacted under this section shall be construed as creating:
 (2) A ground for any relief requested by the defendant.
 
 - **Ratified On:** November 3, 2020.
-- **History:** Creation proposed by 2020 Ky. Acts ch. 85, [sec. 2](#section-2).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=305) &bull; [↑ Back to TOC Entry](#toc-section-26a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 2020 Ky. Acts ch. 85, [sec. 2](#sec-section-2).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=305) &bull; [↑ Back to TOC Entry](#toc-sec-section-26a) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## DISTRIBUTION OF THE POWERS OF GOVERNMENT
 
-<a id="section-27"></a>
+<a id="sec-section-27"></a>
 #### Section 27 — Powers of government divided among legislative, executive, and judicial
 
 > **Status:** Original 1891 Text (Unamended)
@@ -956,9 +956,9 @@ another; and those which are judicial, to another.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=30) &bull; [↑ Back to TOC Entry](#toc-section-27) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=30) &bull; [↑ Back to TOC Entry](#toc-sec-section-27) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-28"></a>
+<a id="sec-section-28"></a>
 #### Section 28 — One department not to exercise power belonging to another.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -971,13 +971,13 @@ hereinafter expressly directed or permitted.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=31) &bull; [↑ Back to TOC Entry](#toc-section-28) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=31) &bull; [↑ Back to TOC Entry](#toc-sec-section-28) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## THE LEGISLATIVE DEPARTMENT
 
-<a id="section-29"></a>
+<a id="sec-section-29"></a>
 #### Section 29 — Legislative power vested in General Assembly.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -990,9 +990,9 @@ Kentucky."
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=33) &bull; [↑ Back to TOC Entry](#toc-section-29) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=33) &bull; [↑ Back to TOC Entry](#toc-sec-section-29) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-30"></a>
+<a id="sec-section-30"></a>
 #### Section 30 — Term of office of Senators and Representatives.
 
 > **Status:** Modified (1× — 1979)
@@ -1008,10 +1008,10 @@ Representatives and Senators shall begin upon the first day of January of the ye
 succeeding their election.
 
 - **Ratified On:** November 6, 1979.
-- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34) &bull; [↑ Back to TOC Entry](#toc-section-30) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=34) &bull; [↑ Back to TOC Entry](#toc-sec-section-30) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-31"></a>
+<a id="sec-section-31"></a>
 #### Section 31 — Time of election and term of office of Senators and Representatives.
 
 > **Status:** Modified (1× — 1979)
@@ -1025,10 +1025,10 @@ which the term of his predecessor in office will then expire and in every Repres
 District one Representative for two years.
 
 - **Ratified On:** November 6, 1979.
-- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35) &bull; [↑ Back to TOC Entry](#toc-section-31) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=35) &bull; [↑ Back to TOC Entry](#toc-sec-section-31) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-32"></a>
+<a id="sec-section-32"></a>
 #### Section 32 — Qualifications of Senators and Representatives.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1049,9 +1049,9 @@ district for which he may be chosen.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=36) &bull; [↑ Back to TOC Entry](#toc-section-32) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=36) &bull; [↑ Back to TOC Entry](#toc-sec-section-32) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-33"></a>
+<a id="sec-section-33"></a>
 #### Section 33 — Senatorial and Representative districts.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1084,9 +1084,9 @@ district shall be contiguous.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=37) &bull; [↑ Back to TOC Entry](#toc-section-33) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=37) &bull; [↑ Back to TOC Entry](#toc-sec-section-33) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-34"></a>
+<a id="sec-section-34"></a>
 #### Section 34 — Officers of Houses of General Assembly.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1097,9 +1097,9 @@ Senate shall have power to choose its officers biennially.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=38) &bull; [↑ Back to TOC Entry](#toc-section-34) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=38) &bull; [↑ Back to TOC Entry](#toc-sec-section-34) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-35"></a>
+<a id="sec-section-35"></a>
 #### Section 35 — Number of Senators and Representatives.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1110,9 +1110,9 @@ thirty-eight.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=39) &bull; [↑ Back to TOC Entry](#toc-section-35) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=39) &bull; [↑ Back to TOC Entry](#toc-sec-section-35) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-36"></a>
+<a id="sec-section-36"></a>
 #### Section 36 — Time and place of meetings of General Assembly.
 
 > **Status:** Modified (2× — 1979, 2000)
@@ -1152,10 +1152,10 @@ insurrection or pestilence, when it may, by proclamation of the Governor, assemb
 the time being, elsewhere.
 
 - **Ratified On:** November 7, 2000.
-- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 407, [sec. 1](#section-1), and ratified November 7, 2000; 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 2](#section-2), and ratified November 6, 1979; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=40) &bull; [↑ Back to TOC Entry](#toc-section-36) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 407, [sec. 1](#sec-section-1), and ratified November 7, 2000; 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 2](#sec-section-2), and ratified November 6, 1979; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=40) &bull; [↑ Back to TOC Entry](#toc-sec-section-36) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-37"></a>
+<a id="sec-section-37"></a>
 #### Section 37 — Majority constitutes quorum -- Powers of less than a quorum.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1170,9 +1170,9 @@ manner and under such penalties as may be prescribed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=41) &bull; [↑ Back to TOC Entry](#toc-section-37) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=41) &bull; [↑ Back to TOC Entry](#toc-sec-section-37) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-38"></a>
+<a id="sec-section-38"></a>
 #### Section 38 — Each House to judge qualifications, elections, and returns of its
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1187,9 +1187,9 @@ shall be directed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=42) &bull; [↑ Back to TOC Entry](#toc-section-38) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=42) &bull; [↑ Back to TOC Entry](#toc-sec-section-38) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-39"></a>
+<a id="sec-section-39"></a>
 #### Section 39 — Powers of each House as to rules and conduct of members -- Contempt -
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1220,9 +1220,9 @@ extend beyond the session of the General Assembly.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=43) &bull; [↑ Back to TOC Entry](#toc-section-39) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=43) &bull; [↑ Back to TOC Entry](#toc-sec-section-39) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-40"></a>
+<a id="sec-section-40"></a>
 #### Section 40 — Journals -- When vote to be entered.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1235,9 +1235,9 @@ any two of the members elected, be entered on the journal.
 
 - **Ratified On:** August 3, 1891 and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=44) &bull; [↑ Back to TOC Entry](#toc-section-40) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=44) &bull; [↑ Back to TOC Entry](#toc-sec-section-40) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-41"></a>
+<a id="sec-section-41"></a>
 #### Section 41 — Adjournment during session.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1250,9 +1250,9 @@ which it may be sitting.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=45) &bull; [↑ Back to TOC Entry](#toc-section-41) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=45) &bull; [↑ Back to TOC Entry](#toc-sec-section-41) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-42"></a>
+<a id="sec-section-42"></a>
 #### Section 42 — Compensation of members -- Length of sessions -- Legislative day.
 
 > **Status:** Modified (2× — 1979, 2000)
@@ -1274,10 +1274,10 @@ a court of impeachment. A legislative day shall be construed to mean a calendar 
 exclusive of Sundays, legal holidays, or any day on which neither House meets.
 
 - **Ratified On:** November 7, 2000.
-- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 407, [sec. 2](#section-2); 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 3](#section-3), and ratified November 6, 1979; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=46) &bull; [↑ Back to TOC Entry](#toc-section-42) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 407, [sec. 2](#sec-section-2); 1979 amendment was proposed by 1978 Ky. Acts ch. 440, [sec. 3](#sec-section-3), and ratified November 6, 1979; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=46) &bull; [↑ Back to TOC Entry](#toc-sec-section-42) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-43"></a>
+<a id="sec-section-43"></a>
 #### Section 43 — Privileges from arrest and from questioning as to speech or debate.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1292,9 +1292,9 @@ any speech or debate in either House they shall not be questioned in any other p
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=47) &bull; [↑ Back to TOC Entry](#toc-section-43) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=47) &bull; [↑ Back to TOC Entry](#toc-sec-section-43) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-44"></a>
+<a id="sec-section-44"></a>
 #### Section 44 — Ineligibility of members to civil office created or given increased
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1313,9 +1313,9 @@ election of the people.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=48) &bull; [↑ Back to TOC Entry](#toc-section-44) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=48) &bull; [↑ Back to TOC Entry](#toc-sec-section-44) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-45"></a>
+<a id="sec-section-45"></a>
 #### Section 45 — Collector of public money ineligible unless he has quietus.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1332,9 +1332,9 @@ public moneys for which he may have been responsible.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=49) &bull; [↑ Back to TOC Entry](#toc-section-45) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=49) &bull; [↑ Back to TOC Entry](#toc-sec-section-45) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-46"></a>
+<a id="sec-section-46"></a>
 #### Section 46 — Bills must be reported by committee, printed, and read -- How bill
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1367,9 +1367,9 @@ members elected to each House.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=50) &bull; [↑ Back to TOC Entry](#toc-section-46) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=50) &bull; [↑ Back to TOC Entry](#toc-sec-section-46) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-47"></a>
+<a id="sec-section-47"></a>
 #### Section 47 — Bills to raise revenue must originate in House of Representatives.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1382,9 +1382,9 @@ under color of amendment, which does not relate to raising revenue.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=51) &bull; [↑ Back to TOC Entry](#toc-section-47) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=51) &bull; [↑ Back to TOC Entry](#toc-sec-section-47) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-48"></a>
+<a id="sec-section-48"></a>
 #### Section 48 — Resources of Sinking Fund not to be diminished -- Preservation of fund.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1403,9 +1403,9 @@ State is fully satisfied.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=52) &bull; [↑ Back to TOC Entry](#toc-section-48) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=52) &bull; [↑ Back to TOC Entry](#toc-sec-section-48) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-49"></a>
+<a id="sec-section-49"></a>
 #### Section 49 — Power to contract debts -- Limit.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1426,9 +1426,9 @@ defense.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=53) &bull; [↑ Back to TOC Entry](#toc-section-49) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=53) &bull; [↑ Back to TOC Entry](#toc-sec-section-49) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-50"></a>
+<a id="sec-section-50"></a>
 #### Section 50 — Purposes for which debt may be contracted -- Tax to discharge -- Public
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1437,7 +1437,7 @@ vote.
 
 No act of the General Assembly shall authorize any debt to be contracted on behalf
 
-of the Commonwealth except for the purposes mentioned in [Section 49](#section-49), unless provision
+of the Commonwealth except for the purposes mentioned in [Section 49](#sec-section-49), unless provision
 
 be made therein to levy and collect an annual tax sufficient to pay the interest stipulated,
 
@@ -1455,9 +1455,9 @@ discharge the debt so contracted, or the interest thereon.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=54) &bull; [↑ Back to TOC Entry](#toc-section-50) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=54) &bull; [↑ Back to TOC Entry](#toc-sec-section-50) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-51"></a>
+<a id="sec-section-51"></a>
 #### Section 51 — Law may not relate to more than one subject, to be expressed in title --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1474,9 +1474,9 @@ revised, amended, extended or conferred, shall be reenacted and published at len
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=55) &bull; [↑ Back to TOC Entry](#toc-section-51) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=55) &bull; [↑ Back to TOC Entry](#toc-sec-section-51) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-52"></a>
+<a id="sec-section-52"></a>
 #### Section 52 — General Assembly may not release debt to State or to county or city.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1489,9 +1489,9 @@ corporation or individual to this Commonwealth, or to any county or municipality
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=56) &bull; [↑ Back to TOC Entry](#toc-section-52) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=56) &bull; [↑ Back to TOC Entry](#toc-sec-section-52) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-53"></a>
+<a id="sec-section-53"></a>
 #### Section 53 — Investigation of accounts of Treasurer and Auditor -- Report,
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1512,9 +1512,9 @@ Assembly for scrutiny and appropriate action.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=57) &bull; [↑ Back to TOC Entry](#toc-section-53) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=57) &bull; [↑ Back to TOC Entry](#toc-sec-section-53) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-54"></a>
+<a id="sec-section-54"></a>
 #### Section 54 — No restriction on recovery for injury or death.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1525,9 +1525,9 @@ injuries resulting in death, or for injuries to person or property.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=58) &bull; [↑ Back to TOC Entry](#toc-section-54) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=58) &bull; [↑ Back to TOC Entry](#toc-sec-section-54) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-55"></a>
+<a id="sec-section-55"></a>
 #### Section 55 — When laws to take effect -- Emergency legislation.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1546,9 +1546,9 @@ this action must be set out at length in the journal of each House.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=59) &bull; [↑ Back to TOC Entry](#toc-section-55) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=59) &bull; [↑ Back to TOC Entry](#toc-sec-section-55) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-56"></a>
+<a id="sec-section-56"></a>
 #### Section 56 — Signing of bills -- Enrollment -- Presentation to Governor.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1579,9 +1579,9 @@ same to the Governor for his signature and approval.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=60) &bull; [↑ Back to TOC Entry](#toc-section-56) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=60) &bull; [↑ Back to TOC Entry](#toc-sec-section-56) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-57"></a>
+<a id="sec-section-57"></a>
 #### Section 57 — Member having personal interest to make disclosure and not vote.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1594,9 +1594,9 @@ a member, and shall not vote thereon upon pain of expulsion.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=61) &bull; [↑ Back to TOC Entry](#toc-section-57) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=61) &bull; [↑ Back to TOC Entry](#toc-sec-section-57) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-58"></a>
+<a id="sec-section-58"></a>
 #### Section 58 — General Assembly not to audit nor allow private claim -- Exception --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1613,9 +1613,9 @@ allowed according to law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=62) &bull; [↑ Back to TOC Entry](#toc-section-58) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=62) &bull; [↑ Back to TOC Entry](#toc-sec-section-58) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-59"></a>
+<a id="sec-section-59"></a>
 #### Section 59 — Local and special legislation.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1738,9 +1738,9 @@ special law shall be enacted.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=63) &bull; [↑ Back to TOC Entry](#toc-section-59) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=63) &bull; [↑ Back to TOC Entry](#toc-sec-section-59) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-60"></a>
+<a id="sec-section-60"></a>
 #### Section 60 — General law not to be made special or local by amendment -- No special
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1775,9 +1775,9 @@ provided in this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=64) &bull; [↑ Back to TOC Entry](#toc-section-60) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=64) &bull; [↑ Back to TOC Entry](#toc-sec-section-60) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-61"></a>
+<a id="sec-section-61"></a>
 #### Section 61 — Provision to be made for local option on sale of liquor -- Time of
 
 > **Status:** Modified (2× — 1918, 1935)
@@ -1797,10 +1797,10 @@ law in force relating to the sale or gift of such liquors. All elections on this
 be held on a day other than the regular election days.
 
 - **Ratified On:** November 5, 1935.
-- **History:** 1935 reenactment was proposed by 1934 Ky. Acts ch. 58, [sec. 1](#section-1); repeal (by implication) was proposed by 1918 Ky. Acts ch. 63, [sec. 1](#section-1), and ratified on November 4, 1919, effective July 1, 1920; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=65) &bull; [↑ Back to TOC Entry](#toc-section-61) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1935 reenactment was proposed by 1934 Ky. Acts ch. 58, [sec. 1](#sec-section-1); repeal (by implication) was proposed by 1918 Ky. Acts ch. 63, [sec. 1](#sec-section-1), and ratified on November 4, 1919, effective July 1, 1920; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=65) &bull; [↑ Back to TOC Entry](#toc-sec-section-61) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-62"></a>
+<a id="sec-section-62"></a>
 #### Section 62 — Style of laws.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1811,13 +1811,13 @@ the General Assembly of the Commonwealth of Kentucky."
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=66) &bull; [↑ Back to TOC Entry](#toc-section-62) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=66) &bull; [↑ Back to TOC Entry](#toc-sec-section-62) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## COUNTIES AND COUNTY SEATS
 
-<a id="section-63"></a>
+<a id="sec-section-63"></a>
 #### Section 63 — Area of counties -- Boundaries -- Creation and abolishment of counties.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1836,9 +1836,9 @@ from abolishing any county.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=68) &bull; [↑ Back to TOC Entry](#toc-section-63) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=68) &bull; [↑ Back to TOC Entry](#toc-sec-section-63) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-64"></a>
+<a id="sec-section-64"></a>
 #### Section 64 — Division of county or removal of county seat, election required --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1861,9 +1861,9 @@ inhabitants, nor shall any county be created containing a less population.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=69) &bull; [↑ Back to TOC Entry](#toc-section-64) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=69) &bull; [↑ Back to TOC Entry](#toc-sec-section-64) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-65"></a>
+<a id="sec-section-65"></a>
 #### Section 65 — Striking territory from county -- Liability for indebtedness.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1878,13 +1878,13 @@ for its proportion of the indebtedness of the county from which it has been take
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=70) &bull; [↑ Back to TOC Entry](#toc-section-65) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=70) &bull; [↑ Back to TOC Entry](#toc-sec-section-65) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## IMPEACHMENTS
 
-<a id="section-66"></a>
+<a id="sec-section-66"></a>
 #### Section 66 — Power of impeachment vested in House.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1893,9 +1893,9 @@ The House of Representatives shall have the sole power of impeachment.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=72) &bull; [↑ Back to TOC Entry](#toc-section-66) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=72) &bull; [↑ Back to TOC Entry](#toc-sec-section-66) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-67"></a>
+<a id="sec-section-67"></a>
 #### Section 67 — Trial of impeachments by Senate.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1908,9 +1908,9 @@ concurrence of two-thirds of the Senators present.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=73) &bull; [↑ Back to TOC Entry](#toc-section-67) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=73) &bull; [↑ Back to TOC Entry](#toc-sec-section-67) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-68"></a>
+<a id="sec-section-68"></a>
 #### Section 68 — Civil officers liable to impeachment -- Judgment -- Criminal liability.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1927,7 +1927,7 @@ indictment, trial and punishment by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=74) &bull; [↑ Back to TOC Entry](#toc-section-68) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=74) &bull; [↑ Back to TOC Entry](#toc-sec-section-68) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
@@ -1935,7 +1935,7 @@ indictment, trial and punishment by law.
 
 ### Officers for the State at Large
 
-<a id="section-69"></a>
+<a id="sec-section-69"></a>
 #### Section 69 — Executive power vested in Governor.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -1946,9 +1946,9 @@ Magistrate, who shall be styled the "Governor of the Commonwealth of Kentucky."
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=77) &bull; [↑ Back to TOC Entry](#toc-section-69) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=77) &bull; [↑ Back to TOC Entry](#toc-sec-section-69) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-70"></a>
+<a id="sec-section-70"></a>
 #### Section 70 — Election of Governor and Lieutenant Governor -- Term -- Tie vote.
 
 > **Status:** Modified (1× — 1992)
@@ -1968,10 +1968,10 @@ equal and highest in votes, the election shall be determined by lot in such mann
 General Assembly may direct.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78) &bull; [↑ Back to TOC Entry](#toc-section-70) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=78) &bull; [↑ Back to TOC Entry](#toc-sec-section-70) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-71"></a>
+<a id="sec-section-71"></a>
 #### Section 71 — Gubernatorial succession.
 
 > **Status:** Modified (1× — 1992)
@@ -1981,10 +1981,10 @@ The Governor shall be ineligible for the succeeding four years after the expirat
 any second consecutive term for which he shall have been elected.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=79) &bull; [↑ Back to TOC Entry](#toc-section-71) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=79) &bull; [↑ Back to TOC Entry](#toc-sec-section-71) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-72"></a>
+<a id="sec-section-72"></a>
 #### Section 72 — Qualifications of Governor and Lieutenant Governor -- Duties of
 
 > **Status:** Modified (1× — 1992)
@@ -2000,10 +2000,10 @@ election. The duties of the Lieutenant Governor shall be prescribed by law, and 
 have such other duties as delegated by the Governor.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 3](#section-3); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=80) &bull; [↑ Back to TOC Entry](#toc-section-72) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 3](#sec-section-3); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=80) &bull; [↑ Back to TOC Entry](#toc-sec-section-72) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-73"></a>
+<a id="sec-section-73"></a>
 #### Section 73 — When terms of Governor and Lieutenant Governor begin.
 
 > **Status:** Modified (1× — 1992)
@@ -2015,10 +2015,10 @@ duties of their offices on the fifth Tuesday succeeding their election, and shal
 the execution thereof until a successor shall have qualified.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 4](#section-4); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=81) &bull; [↑ Back to TOC Entry](#toc-section-73) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 4](#sec-section-4); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=81) &bull; [↑ Back to TOC Entry](#toc-sec-section-73) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-74"></a>
+<a id="sec-section-74"></a>
 #### Section 74 — Compensation of Governor and Lieutenant Governor.
 
 > **Status:** Modified (1× — 1992)
@@ -2028,10 +2028,10 @@ The Governor and Lieutenant Governor shall at stated times receive for the
 performance of the duties of their respective offices compensation to be fixed by law.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 5](#section-5); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=82) &bull; [↑ Back to TOC Entry](#toc-section-74) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 5](#sec-section-5); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=82) &bull; [↑ Back to TOC Entry](#toc-sec-section-74) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-75"></a>
+<a id="sec-section-75"></a>
 #### Section 75 — Governor is Commander-in-Chief of army, navy and militia.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2046,9 +2046,9 @@ resolution of the General Assembly.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=83) &bull; [↑ Back to TOC Entry](#toc-section-75) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=83) &bull; [↑ Back to TOC Entry](#toc-sec-section-75) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-76"></a>
+<a id="sec-section-76"></a>
 #### Section 76 — Power of Governor to fill vacancies.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2061,9 +2061,9 @@ been filled according to the provisions of this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=84) &bull; [↑ Back to TOC Entry](#toc-section-76) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=84) &bull; [↑ Back to TOC Entry](#toc-sec-section-76) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-77"></a>
+<a id="sec-section-77"></a>
 #### Section 77 — Power of Governor to remit fines and forfeitures, commute sentences,
 
 > **Status:** Modified (1× — 2026)
@@ -2097,10 +2097,10 @@ be vested; but he or she shall have no power to remit the fees of the Clerk, She
 Commonwealth's Attorney in penal or criminal cases.
 
 - **Ratified On:** November 3, 2026.
-- **History:** 2026 amendment was proposed by 2026 Ky. Acts ch. 12, [sec. 2](#section-2), and ratified November 3, 2026; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=85) &bull; [↑ Back to TOC Entry](#toc-section-77) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2026 amendment was proposed by 2026 Ky. Acts ch. 12, [sec. 2](#sec-section-2), and ratified November 3, 2026; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=85) &bull; [↑ Back to TOC Entry](#toc-sec-section-77) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-78"></a>
+<a id="sec-section-78"></a>
 #### Section 78 — Governor may require information from state officers.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2111,9 +2111,9 @@ Department upon any subject relating to the duties of their respective offices.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=86) &bull; [↑ Back to TOC Entry](#toc-section-78) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=86) &bull; [↑ Back to TOC Entry](#toc-sec-section-78) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-79"></a>
+<a id="sec-section-79"></a>
 #### Section 79 — Reports and recommendations to General Assembly.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2126,9 +2126,9 @@ deem expedient.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=87) &bull; [↑ Back to TOC Entry](#toc-section-79) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=87) &bull; [↑ Back to TOC Entry](#toc-sec-section-79) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-80"></a>
+<a id="sec-section-80"></a>
 #### Section 80 — Governor may call extraordinary session of General Assembly, adjourn
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2151,9 +2151,9 @@ considered.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=88) &bull; [↑ Back to TOC Entry](#toc-section-80) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=88) &bull; [↑ Back to TOC Entry](#toc-sec-section-80) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-81"></a>
+<a id="sec-section-81"></a>
 #### Section 81 — Governor to enforce laws.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2162,9 +2162,9 @@ He shall take care that the laws be faithfully executed.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=89) &bull; [↑ Back to TOC Entry](#toc-section-81) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=89) &bull; [↑ Back to TOC Entry](#toc-sec-section-81) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-82"></a>
+<a id="sec-section-82"></a>
 #### Section 82 — Succession of Lieutenant Governor.
 
 > **Status:** Modified (1× — 1992)
@@ -2176,10 +2176,10 @@ the succeeding four (4) years after the expiration of any second consecutive ter
 which he shall have been elected.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 6](#section-6); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=90) &bull; [↑ Back to TOC Entry](#toc-section-82) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 6](#sec-section-6); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=90) &bull; [↑ Back to TOC Entry](#toc-sec-section-82) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-83"></a>
+<a id="sec-section-83"></a>
 #### Section 83 — (Repealed 1992)
 
 > **Status:** Repealed (1992)
@@ -2191,10 +2191,10 @@ vote."
 Repeal Ratified on: November 3, 1992.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1992 Ky. Acts ch. 168, [sec. 18](#section-18); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=91) &bull; [↑ Back to TOC Entry](#toc-section-83) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1992 Ky. Acts ch. 168, [sec. 18](#sec-section-18); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=91) &bull; [↑ Back to TOC Entry](#toc-sec-section-83) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-84"></a>
+<a id="sec-section-84"></a>
 #### Section 84 — When Lieutenant Governor to act as Governor -- President of the
 
 > **Status:** Modified (1× — 1992)
@@ -2242,10 +2242,10 @@ Justice to the Secretary of State who shall enter such finding on the Journal of
 the Governor.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 7](#section-7); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=92) &bull; [↑ Back to TOC Entry](#toc-section-84) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 7](#sec-section-7); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=92) &bull; [↑ Back to TOC Entry](#toc-sec-section-84) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-85"></a>
+<a id="sec-section-85"></a>
 #### Section 85 — President of Senate -- Election -- Powers.
 
 > **Status:** Modified (1× — 1992)
@@ -2263,10 +2263,10 @@ removed from office, refuse to qualify, resign, or die, the President of the Sen
 like manner administer the government.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 8](#section-8); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=93) &bull; [↑ Back to TOC Entry](#toc-section-85) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 8](#sec-section-8); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=93) &bull; [↑ Back to TOC Entry](#toc-sec-section-85) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-86"></a>
+<a id="sec-section-86"></a>
 #### Section 86 — Compensation of President of the Senate.
 
 > **Status:** Modified (1× — 1992)
@@ -2282,10 +2282,10 @@ receive the same compensation which the Governor would have received had he been
 employed in the duties of his office.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 9](#section-9); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=94) &bull; [↑ Back to TOC Entry](#toc-section-86) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 9](#sec-section-9); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=94) &bull; [↑ Back to TOC Entry](#toc-sec-section-86) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-87"></a>
+<a id="sec-section-87"></a>
 #### Section 87 — Who to act as Governor in absence of Lieutenant Governor and
 
 > **Status:** Modified (1× — 1992)
@@ -2311,10 +2311,10 @@ Senate for the purpose of choosing a President, and shall administer the governm
 a President is chosen.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 10](#section-10); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=95) &bull; [↑ Back to TOC Entry](#toc-section-87) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 10](#sec-section-10); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=95) &bull; [↑ Back to TOC Entry](#toc-sec-section-87) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-88"></a>
+<a id="sec-section-88"></a>
 #### Section 88 — Signature of bills by Governor -- Veto -- Passage over veto -- Partial
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2357,9 +2357,9 @@ become a law unless reconsidered and passed, as in case of a bill.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=96) &bull; [↑ Back to TOC Entry](#toc-section-88) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=96) &bull; [↑ Back to TOC Entry](#toc-sec-section-88) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-89"></a>
+<a id="sec-section-89"></a>
 #### Section 89 — Concurrent orders and resolutions on same footing as bill.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2376,9 +2376,9 @@ elected to both Houses, according to the rules and limitations prescribed in cas
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=97) &bull; [↑ Back to TOC Entry](#toc-section-89) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=97) &bull; [↑ Back to TOC Entry](#toc-sec-section-89) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-90"></a>
+<a id="sec-section-90"></a>
 #### Section 90 — Contest of election for Governor or Lieutenant Governor.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2391,9 +2391,9 @@ established by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=98) &bull; [↑ Back to TOC Entry](#toc-section-90) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=98) &bull; [↑ Back to TOC Entry](#toc-sec-section-90) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-91"></a>
+<a id="sec-section-91"></a>
 #### Section 91 — Constitutional State officers -- Election -- Qualifications -- Term of
 
 > **Status:** Modified (1× — 1992)
@@ -2425,10 +2425,10 @@ section shall enter upon the discharge of their duties the first Monday in Janua
 their election, and shall hold their offices until their successors are elected and qualified.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 11](#section-11); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99) &bull; [↑ Back to TOC Entry](#toc-section-91) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 11](#sec-section-11); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=99) &bull; [↑ Back to TOC Entry](#toc-sec-section-91) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-92"></a>
+<a id="sec-section-92"></a>
 #### Section 92 — Qualifications of Attorney General.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2439,9 +2439,9 @@ election.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=100) &bull; [↑ Back to TOC Entry](#toc-section-92) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=100) &bull; [↑ Back to TOC Entry](#toc-sec-section-92) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-93"></a>
+<a id="sec-section-93"></a>
 #### Section 93 — Succession of elected Constitutional State Officers -- Duties -- Inferior
 
 > **Status:** Modified (1× — 1992)
@@ -2469,10 +2469,10 @@ Senate, for a term not exceeding four years, and until their successors are appo
 elected and qualified.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 12](#section-12); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=101) &bull; [↑ Back to TOC Entry](#toc-section-93) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 12](#sec-section-12); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=101) &bull; [↑ Back to TOC Entry](#toc-sec-section-93) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-94"></a>
+<a id="sec-section-94"></a>
 #### Section 94 — (Repealed 1992)
 
 > **Status:** Repealed (1992)
@@ -2482,10 +2482,10 @@ Catchline at time of repeal: "Register of Land Office may be abolished."
 Repeal Ratified on: November 3, 1992.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1992 Ky. Acts ch. 168, [sec. 18](#section-18); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=102) &bull; [↑ Back to TOC Entry](#toc-section-94) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1992 Ky. Acts ch. 168, [sec. 18](#sec-section-18); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=102) &bull; [↑ Back to TOC Entry](#toc-sec-section-94) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-95"></a>
+<a id="sec-section-95"></a>
 #### Section 95 — Time of election of elected Constitutional State officers.
 
 > **Status:** Modified (1× — 1992)
@@ -2501,25 +2501,25 @@ in November, eighteen hundred and ninety-five, and the same day every four years
 thereafter.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 13](#section-13); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=103) &bull; [↑ Back to TOC Entry](#toc-section-95) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 13](#sec-section-13); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=103) &bull; [↑ Back to TOC Entry](#toc-sec-section-95) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-96"></a>
+<a id="sec-section-96"></a>
 #### Section 96 — Compensation of Constitutional State officers.
 
 > **Status:** Original 1891 Text (Unamended)
 
-All officers mentioned in [Section 95](#section-95) shall be paid for their services by salary, and
+All officers mentioned in [Section 95](#sec-section-95) shall be paid for their services by salary, and
 
 not otherwise.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=104) &bull; [↑ Back to TOC Entry](#toc-section-96) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=104) &bull; [↑ Back to TOC Entry](#toc-sec-section-96) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### Officers for Districts and Counties
 
-<a id="section-97"></a>
+<a id="sec-section-97"></a>
 #### Section 97 — Commonwealth's Attorney and Circuit Court Clerk -- Election -- Term.
 
 > **Status:** Modified (1× — 1992)
@@ -2535,10 +2535,10 @@ offices for six years from the first Monday in January after their election, and
 election and qualification of their successors.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 14](#section-14); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=106) &bull; [↑ Back to TOC Entry](#toc-section-97) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 14](#sec-section-14); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=106) &bull; [↑ Back to TOC Entry](#toc-sec-section-97) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-98"></a>
+<a id="sec-section-98"></a>
 #### Section 98 — Compensation of Commonwealth's Attorney.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2561,9 +2561,9 @@ collected and paid.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=107) &bull; [↑ Back to TOC Entry](#toc-section-98) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=107) &bull; [↑ Back to TOC Entry](#toc-sec-section-98) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-99"></a>
+<a id="sec-section-99"></a>
 #### Section 99 — County officers, justices of the peace, and constables -- Election -- Term.
 
 > **Status:** Modified (2× — 1984, 1992)
@@ -2583,10 +2583,10 @@ election, and who shall hold their offices four years until the election and qua
 their successors.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 15](#section-15); 1984 amendment was proposed by 1984 Ky. Acts ch. 35, [sec. 1](#section-1), and ratified November 6, 1984; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=108) &bull; [↑ Back to TOC Entry](#toc-section-99) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 15](#sec-section-15); 1984 amendment was proposed by 1984 Ky. Acts ch. 35, [sec. 1](#sec-section-1), and ratified November 6, 1984; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=108) &bull; [↑ Back to TOC Entry](#toc-sec-section-99) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-100"></a>
+<a id="sec-section-100"></a>
 #### Section 100 — Qualifications of officers for counties and districts.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2615,9 +2615,9 @@ supervision, and that he is qualified for the office for which he is a candidate
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=109) &bull; [↑ Back to TOC Entry](#toc-section-100) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=109) &bull; [↑ Back to TOC Entry](#toc-sec-section-100) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-101"></a>
+<a id="sec-section-101"></a>
 #### Section 101 — Qualifications and jurisdiction of constables.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2630,9 +2630,9 @@ shall continue in office until their successors are elected and qualified.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=110) &bull; [↑ Back to TOC Entry](#toc-section-101) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=110) &bull; [↑ Back to TOC Entry](#toc-sec-section-101) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-102"></a>
+<a id="sec-section-102"></a>
 #### Section 102 — Officers for new counties.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2645,9 +2645,9 @@ General Assembly may prescribe.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=111) &bull; [↑ Back to TOC Entry](#toc-section-102) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=111) &bull; [↑ Back to TOC Entry](#toc-sec-section-102) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-103"></a>
+<a id="sec-section-103"></a>
 #### Section 103 — Bonds of county officers and other officers.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2664,9 +2664,9 @@ law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=112) &bull; [↑ Back to TOC Entry](#toc-section-103) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=112) &bull; [↑ Back to TOC Entry](#toc-sec-section-103) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-104"></a>
+<a id="sec-section-104"></a>
 #### Section 104 — Abolishment of office of assessor -- Assessor may not succeed himself.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2681,9 +2681,9 @@ the office of Assessor two consecutive terms.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=113) &bull; [↑ Back to TOC Entry](#toc-section-104) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=113) &bull; [↑ Back to TOC Entry](#toc-sec-section-104) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-105"></a>
+<a id="sec-section-105"></a>
 #### Section 105 — Consolidation of offices of sheriff and jailer.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2698,9 +2698,9 @@ required to perform the duties of Jailer.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=114) &bull; [↑ Back to TOC Entry](#toc-section-105) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=114) &bull; [↑ Back to TOC Entry](#toc-sec-section-105) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-106"></a>
+<a id="sec-section-106"></a>
 #### Section 106 — Fees of county officers -- Fees in counties having seventy-five thousand
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2721,9 +2721,9 @@ of the fees collected by said officers, respectively, and paid into the Treasury
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=115) &bull; [↑ Back to TOC Entry](#toc-section-106) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=115) &bull; [↑ Back to TOC Entry](#toc-sec-section-106) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-107"></a>
+<a id="sec-section-107"></a>
 #### Section 107 — Additional county or district offices may be created.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2736,9 +2736,9 @@ may, from time to time, be necessary.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=116) &bull; [↑ Back to TOC Entry](#toc-section-107) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=116) &bull; [↑ Back to TOC Entry](#toc-sec-section-107) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-108"></a>
+<a id="sec-section-108"></a>
 #### Section 108 — Abolishment of office of Commonwealth's Attorney.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -2753,13 +2753,13 @@ office shall be discharged by the County Attorneys.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=117) &bull; [↑ Back to TOC Entry](#toc-section-108) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=117) &bull; [↑ Back to TOC Entry](#toc-sec-section-108) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## THE JUDICIAL DEPARTMENT
 
-<a id="section-109"></a>
+<a id="sec-section-109"></a>
 #### Section 109 — The judicial power -- Unified system -- Impeachment.
 
 > **Status:** Repealed (1975)
@@ -2777,12 +2777,12 @@ operation and administration. The impeachment powers of the General Assembly sha
 remain inviolate.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=119) &bull; [↑ Back to TOC Entry](#toc-section-109) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=119) &bull; [↑ Back to TOC Entry](#toc-sec-section-109) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### The Supreme Court
 
-<a id="section-110"></a>
+<a id="sec-section-110"></a>
 #### Section 110 — Composition -- Jurisdiction -- Quorum -- Special justices -- Districts --
 
 > **Status:** Repealed (1975)
@@ -2848,12 +2848,12 @@ submit the budget for the Court of Justice and perform all other necessary admin
 functions relating to the court.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=121) &bull; [↑ Back to TOC Entry](#toc-section-110) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=121) &bull; [↑ Back to TOC Entry](#toc-sec-section-110) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### The Court of Appeals
 
-<a id="section-111"></a>
+<a id="sec-section-111"></a>
 #### Section 111 — Composition -- Jurisdiction -- Administration -- Panels.
 
 > **Status:** Repealed (1975)
@@ -2893,12 +2893,12 @@ Chief Judge shall make assignments of judges to panels. The Court of Appeals sha
 prescribe the times and places in the Commonwealth at which each panel shall sit.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=123) &bull; [↑ Back to TOC Entry](#toc-section-111) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=123) &bull; [↑ Back to TOC Entry](#toc-sec-section-111) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### The Circuit Court
 
-<a id="section-112"></a>
+<a id="sec-section-112"></a>
 #### Section 112 — Location -- Circuits -- Composition -- Administration -- Jurisdiction.
 
 > **Status:** Repealed (1974, 2002)
@@ -2954,12 +2954,12 @@ shall retain the general jurisdiction of the Circuit Court and shall have additi
 jurisdiction as may be provided by the General Assembly.
 
 - **Ratified On:** November 5, 2002
-- **History:** 2002 amendment was proposed by 2001 Ky. Acts ch. 163, [sec. 1](#section-1); 1974 repeal and reenactment was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1), and ratified November 4, 1975, effective January 1, 1976; original version ratified August 3, 1891, and revised September 28, 1891. Legislative Research Commission Note (11-15-02). 2001 Ky. Acts ch. 163, which contained the text of the amendment to this section that was ratified on November 5, 2002, also contained [sec. 2](#section-2), which reads as follows: "District judges elected for the term beginning on the first Monday in January of 2003, who possess the qualifications of a Circuit Judge and who are assigned by the Chief Justice to serve as family court judges on or before the commencement of the term, shall on that date become Circuit Judges with terms of office coinciding with the terms of Circuit Judges generally, and another numbered division or divisions of that judicial circuit shall be created. When a District Judge becomes a Circuit Judge pursuant to this provision, that District Judgeship shall be abolished and there shall be no vacancy to fill. The General Assembly, upon the ratification of this amendment, shall enact legislation to implement the provisions of this amendment in a manner consistent with the Supreme Court's adjustment of any Circuit Court division as a family court division."
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=125) &bull; [↑ Back to TOC Entry](#toc-section-112) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2002 amendment was proposed by 2001 Ky. Acts ch. 163, [sec. 1](#sec-section-1); 1974 repeal and reenactment was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1), and ratified November 4, 1975, effective January 1, 1976; original version ratified August 3, 1891, and revised September 28, 1891. Legislative Research Commission Note (11-15-02). 2001 Ky. Acts ch. 163, which contained the text of the amendment to this section that was ratified on November 5, 2002, also contained [sec. 2](#sec-section-2), which reads as follows: "District judges elected for the term beginning on the first Monday in January of 2003, who possess the qualifications of a Circuit Judge and who are assigned by the Chief Justice to serve as family court judges on or before the commencement of the term, shall on that date become Circuit Judges with terms of office coinciding with the terms of Circuit Judges generally, and another numbered division or divisions of that judicial circuit shall be created. When a District Judge becomes a Circuit Judge pursuant to this provision, that District Judgeship shall be abolished and there shall be no vacancy to fill. The General Assembly, upon the ratification of this amendment, shall enact legislation to implement the provisions of this amendment in a manner consistent with the Supreme Court's adjustment of any Circuit Court division as a family court division."
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=125) &bull; [↑ Back to TOC Entry](#toc-sec-section-112) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### The District Court
 
-<a id="section-113"></a>
+<a id="sec-section-113"></a>
 #### Section 113 — Location -- Districts -- Composition -- Administration -- Trial
 
 > **Status:** Repealed (1975)
@@ -3019,12 +3019,12 @@ Supreme Court.
 original jurisdiction as may be provided by the General Assembly.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=127) &bull; [↑ Back to TOC Entry](#toc-section-113) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=127) &bull; [↑ Back to TOC Entry](#toc-sec-section-113) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### Clerks of Courts
 
-<a id="section-114"></a>
+<a id="sec-section-114"></a>
 #### Section 114 — Selection -- Removal.
 
 > **Status:** Repealed (1975)
@@ -3042,12 +3042,12 @@ the District Court. The clerks of the Circuit Court shall be removable from offi
 Supreme Court upon good cause shown.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=129) &bull; [↑ Back to TOC Entry](#toc-section-114) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=129) &bull; [↑ Back to TOC Entry](#toc-sec-section-114) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### Appellate Policy -- Rule-Making Power
 
-<a id="section-115"></a>
+<a id="sec-section-115"></a>
 #### Section 115 — Right of appeal -- Procedure.
 
 > **Status:** Repealed (1975)
@@ -3067,10 +3067,10 @@ expeditious and inexpensive appeals. Appeals shall be upon the record and not by
 novo.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=131) &bull; [↑ Back to TOC Entry](#toc-section-115) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=131) &bull; [↑ Back to TOC Entry](#toc-sec-section-115) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-116"></a>
+<a id="sec-section-116"></a>
 #### Section 116 — Rules governing jurisdiction, personnel, procedure, bar membership.
 
 > **Status:** Repealed (1975)
@@ -3084,12 +3084,12 @@ rules of practice and procedure for the Court of Justice. The Supreme Court shal
 rule, govern admission to the bar and the discipline of members of the bar.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=132) &bull; [↑ Back to TOC Entry](#toc-section-116) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=132) &bull; [↑ Back to TOC Entry](#toc-sec-section-116) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ### Offices of Justices and Judges
 
-<a id="section-117"></a>
+<a id="sec-section-117"></a>
 #### Section 117 — Election.
 
 > **Status:** Repealed (1975)
@@ -3101,17 +3101,17 @@ District Court shall be elected from their respective districts or circuits on a
 basis as provided by law.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=134) &bull; [↑ Back to TOC Entry](#toc-section-117) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=134) &bull; [↑ Back to TOC Entry](#toc-sec-section-117) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-118"></a>
+<a id="sec-section-118"></a>
 #### Section 118 — Vacancies.
 
 > **Status:** Repealed (1975)
 
 (1) A vacancy in the office of a justice of the Supreme Court, or of a judge of the
 
-Court of Appeals, circuit or district court which under [Section 152](#section-152) of this Constitution is
+Court of Appeals, circuit or district court which under [Section 152](#sec-section-152) of this Constitution is
 
 to be filled by appointment by the Governor shall be filled by the Governor from a list of
 
@@ -3156,10 +3156,10 @@ judicial nominating commission who holds any other public office or any office i
 political party or organization.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=135) &bull; [↑ Back to TOC Entry](#toc-section-118) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=135) &bull; [↑ Back to TOC Entry](#toc-sec-section-118) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-119"></a>
+<a id="sec-section-119"></a>
 #### Section 119 — Terms of office.
 
 > **Status:** Repealed (1975)
@@ -3175,10 +3175,10 @@ succeeding the regular election for the office. No justice or judge may be depri
 term of office by redistricting, or by a reduction in the number of justices or judges.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=136) &bull; [↑ Back to TOC Entry](#toc-section-119) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=136) &bull; [↑ Back to TOC Entry](#toc-sec-section-119) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-120"></a>
+<a id="sec-section-120"></a>
 #### Section 120 — Compensation -- Expenses.
 
 > **Status:** Repealed (1975)
@@ -3192,10 +3192,10 @@ shall be paid out of the State Treasury. The compensation of a justice or judge 
 be reduced during his term.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=137) &bull; [↑ Back to TOC Entry](#toc-section-120) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=137) &bull; [↑ Back to TOC Entry](#toc-sec-section-120) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-121"></a>
+<a id="sec-section-121"></a>
 #### Section 121 — Retirement and removal.
 
 > **Status:** Repealed (1975)
@@ -3221,10 +3221,10 @@ hold office for four-year terms. Its actions shall be subject to judicial review
 Supreme Court.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=138) &bull; [↑ Back to TOC Entry](#toc-section-121) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=138) &bull; [↑ Back to TOC Entry](#toc-sec-section-121) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-122"></a>
+<a id="sec-section-122"></a>
 #### Section 122 — Eligibility.
 
 > **Status:** Repealed (1975)
@@ -3246,10 +3246,10 @@ licensed attorney for at least eight years. No district judge shall serve who ha
 licensed attorney for at least two years.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=139) &bull; [↑ Back to TOC Entry](#toc-section-122) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=139) &bull; [↑ Back to TOC Entry](#toc-sec-section-122) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-123"></a>
+<a id="sec-section-123"></a>
 #### Section 123 — Prohibited activities.
 
 > **Status:** Repealed (1975)
@@ -3263,10 +3263,10 @@ elective office other than judicial office, or hold any office in a political pa
 organization.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=140) &bull; [↑ Back to TOC Entry](#toc-section-123) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=140) &bull; [↑ Back to TOC Entry](#toc-sec-section-123) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-124"></a>
+<a id="sec-section-124"></a>
 #### Section 124 — Conflicting provisions.
 
 > **Status:** Repealed (1975)
@@ -3292,10 +3292,10 @@ of the peace or county commissioners as executive, administrative and fiscal off
 county, or of the fiscal court as a governing body of a county.
 
 - **Ratified On:** November 4, 1975, effective January 1, 1976.
-- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=141) &bull; [↑ Back to TOC Entry](#toc-section-124) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal and reenactment proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=141) &bull; [↑ Back to TOC Entry](#toc-sec-section-124) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-125"></a>
+<a id="sec-section-125"></a>
 #### Section 125 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3305,10 +3305,10 @@ Catchline read at time of repeal: "Circuit Court for each county."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=142) &bull; [↑ Back to TOC Entry](#toc-section-125) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=142) &bull; [↑ Back to TOC Entry](#toc-sec-section-125) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-126"></a>
+<a id="sec-section-126"></a>
 #### Section 126 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3318,10 +3318,10 @@ Catchline read at time of repeal: "Jurisdiction of Circuit Courts."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=143) &bull; [↑ Back to TOC Entry](#toc-section-126) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=143) &bull; [↑ Back to TOC Entry](#toc-sec-section-126) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-127"></a>
+<a id="sec-section-127"></a>
 #### Section 127 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3331,10 +3331,10 @@ Catchline read at time of repeal: "Appeal from Circuit Court."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=144) &bull; [↑ Back to TOC Entry](#toc-section-127) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=144) &bull; [↑ Back to TOC Entry](#toc-sec-section-127) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-128"></a>
+<a id="sec-section-128"></a>
 #### Section 128 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3344,10 +3344,10 @@ Catchline read at time of repeal: "Circuit Court districts."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=145) &bull; [↑ Back to TOC Entry](#toc-section-128) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=145) &bull; [↑ Back to TOC Entry](#toc-sec-section-128) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-129"></a>
+<a id="sec-section-129"></a>
 #### Section 129 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3359,10 +3359,10 @@ Commissions -- Removal."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=146) &bull; [↑ Back to TOC Entry](#toc-section-129) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=146) &bull; [↑ Back to TOC Entry](#toc-sec-section-129) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-130"></a>
+<a id="sec-section-130"></a>
 #### Section 130 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3372,10 +3372,10 @@ Catchline read at time of repeal: "Qualifications of Circuit Judges."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=147) &bull; [↑ Back to TOC Entry](#toc-section-130) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=147) &bull; [↑ Back to TOC Entry](#toc-sec-section-130) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-131"></a>
+<a id="sec-section-131"></a>
 #### Section 131 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3385,10 +3385,10 @@ Catchline read at time of repeal: "Terms of Circuit Courts."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=148) &bull; [↑ Back to TOC Entry](#toc-section-131) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=148) &bull; [↑ Back to TOC Entry](#toc-sec-section-131) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-132"></a>
+<a id="sec-section-132"></a>
 #### Section 132 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3400,10 +3400,10 @@ limits."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=149) &bull; [↑ Back to TOC Entry](#toc-section-132) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=149) &bull; [↑ Back to TOC Entry](#toc-sec-section-132) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-133"></a>
+<a id="sec-section-133"></a>
 #### Section 133 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3413,10 +3413,10 @@ Catchline read at time of repeal: "Compensation of Circuit Judges."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=150) &bull; [↑ Back to TOC Entry](#toc-section-133) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=150) &bull; [↑ Back to TOC Entry](#toc-sec-section-133) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-134"></a>
+<a id="sec-section-134"></a>
 #### Section 134 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3426,10 +3426,10 @@ Catchline read at time of repeal: "When districts may be changed."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=151) &bull; [↑ Back to TOC Entry](#toc-section-134) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=151) &bull; [↑ Back to TOC Entry](#toc-sec-section-134) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-135"></a>
+<a id="sec-section-135"></a>
 #### Section 135 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3439,10 +3439,10 @@ Catchline read at time of repeal: "Only Constitutional Courts permitted.
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=152) &bull; [↑ Back to TOC Entry](#toc-section-135) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=152) &bull; [↑ Back to TOC Entry](#toc-sec-section-135) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-136"></a>
+<a id="sec-section-136"></a>
 #### Section 136 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3452,10 +3452,10 @@ Catchline read at time of repeal: "Special Judges of Circuit Courts."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=153) &bull; [↑ Back to TOC Entry](#toc-section-136) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=153) &bull; [↑ Back to TOC Entry](#toc-sec-section-136) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-137"></a>
+<a id="sec-section-137"></a>
 #### Section 137 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3469,10 +3469,10 @@ Clerk -- Criminal cases."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=154) &bull; [↑ Back to TOC Entry](#toc-section-137) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=154) &bull; [↑ Back to TOC Entry](#toc-sec-section-137) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-138"></a>
+<a id="sec-section-138"></a>
 #### Section 138 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3484,10 +3484,10 @@ Catchline read at time of repeal: "Certain counties may constitute separate dist
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=155) &bull; [↑ Back to TOC Entry](#toc-section-138) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=155) &bull; [↑ Back to TOC Entry](#toc-sec-section-138) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-139"></a>
+<a id="sec-section-139"></a>
 #### Section 139 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3499,14 +3499,14 @@ County Judge to preside."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=156) &bull; [↑ Back to TOC Entry](#toc-section-139) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=156) &bull; [↑ Back to TOC Entry](#toc-sec-section-139) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## COUNTY COURTS
 
-<a id="section-140"></a>
+<a id="sec-section-140"></a>
 #### Section 140 — County Court for each county -- Judge -- Compensation -- Commission
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3525,9 +3525,9 @@ his office by removal from the county in which he may have been elected.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=158) &bull; [↑ Back to TOC Entry](#toc-section-140) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=158) &bull; [↑ Back to TOC Entry](#toc-sec-section-140) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-141"></a>
+<a id="sec-section-141"></a>
 #### Section 141 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3537,14 +3537,14 @@ Catchline read at time of repeal: "Jurisdiction of County Courts."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=159) &bull; [↑ Back to TOC Entry](#toc-section-141) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=159) &bull; [↑ Back to TOC Entry](#toc-sec-section-141) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## JUSTICES OF THE PEACE
 
-<a id="section-142"></a>
+<a id="sec-section-142"></a>
 #### Section 142 — Justices' districts -- One Justice for each district -- Jurisdiction and
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3557,7 +3557,7 @@ laid off into districts in such manner as the General Assembly may direct; but n
 
 shall have less than three nor more than eight districts, in each of which districts one
 
-Justice of the Peace shall be elected as provided in [Section 99](#section-99). The General Assembly
+Justice of the Peace shall be elected as provided in [Section 99](#sec-section-99). The General Assembly
 
 shall make provisions for regulating the number of said districts from time to time within
 
@@ -3573,9 +3573,9 @@ districts, respectively, in which they may have been elected.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=161) &bull; [↑ Back to TOC Entry](#toc-section-142) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=161) &bull; [↑ Back to TOC Entry](#toc-sec-section-142) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-143"></a>
+<a id="sec-section-143"></a>
 #### Section 143 — (Repealed 1975)
 
 > **Status:** Repealed (1975)
@@ -3587,14 +3587,14 @@ Jurisdiction."
 Repeal Ratified on: November 4, 1975, effective January 1, 1976.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=162) &bull; [↑ Back to TOC Entry](#toc-section-143) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1974 Ky. Acts ch. 84, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=162) &bull; [↑ Back to TOC Entry](#toc-sec-section-143) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## FISCAL COURTS
 
-<a id="section-144"></a>
+<a id="sec-section-144"></a>
 #### Section 144 — Fiscal Court for each county -- To consist of Justices of the Peace or
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3619,13 +3619,13 @@ part of the county outside of such city.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=164) &bull; [↑ Back to TOC Entry](#toc-section-144) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=164) &bull; [↑ Back to TOC Entry](#toc-sec-section-144) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## SUFFRAGE AND ELECTIONS
 
-<a id="section-145"></a>
+<a id="sec-section-145"></a>
 #### Section 145 — Persons entitled to vote.
 
 > **Status:** Modified (2× — 1955, 2024)
@@ -3655,10 +3655,10 @@ judgment of a court for some penal offense.
 3. Idiots and insane persons.
 
 - **Ratified On:** November 5, 2024.
-- **History:** 2024 amendment was proposed by 2024 Ky. Acts ch. 7, [sec. 2](#section-2), and ratified November 5, 2024; 1955 amendment was proposed by 1954 Ky. Acts ch. 2, [sec. 1](#section-1), and ratified November 8, 1955; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=166) &bull; [↑ Back to TOC Entry](#toc-section-145) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2024 amendment was proposed by 2024 Ky. Acts ch. 7, [sec. 2](#sec-section-2), and ratified November 5, 2024; 1955 amendment was proposed by 1954 Ky. Acts ch. 2, [sec. 1](#sec-section-1), and ratified November 8, 1955; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=166) &bull; [↑ Back to TOC Entry](#toc-sec-section-145) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-146"></a>
+<a id="sec-section-146"></a>
 #### Section 146 — Soldiers or sailors stationed in State are not residents.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3669,9 +3669,9 @@ deemed a resident of this State by reason of being stationed within the same.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=167) &bull; [↑ Back to TOC Entry](#toc-section-146) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=167) &bull; [↑ Back to TOC Entry](#toc-sec-section-146) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-147"></a>
+<a id="sec-section-147"></a>
 #### Section 147 — Registration of voters -- Manner of voting -- Absent voting -- Voting
 
 > **Status:** Modified (2× — 1941, 1945)
@@ -3709,10 +3709,10 @@ laws to enforce this section, and shall provide that persons illiterate, blind, 
 disabled may have their ballots marked or voted as herein required.
 
 - **Ratified On:** November 6, 1945.
-- **History:** 1945 amendment was proposed by 1944 Ky. Acts ch. 5, [sec. 1](#section-1); 1941 amendment was proposed by 1940 Ky. Acts ch. 74, [sec. 1](#section-1), and ratified on November 4, 1941; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=168) &bull; [↑ Back to TOC Entry](#toc-section-147) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1945 amendment was proposed by 1944 Ky. Acts ch. 5, [sec. 1](#sec-section-1); 1941 amendment was proposed by 1940 Ky. Acts ch. 74, [sec. 1](#sec-section-1), and ratified on November 4, 1941; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=168) &bull; [↑ Back to TOC Entry](#toc-sec-section-147) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-148"></a>
+<a id="sec-section-148"></a>
 #### Section 148 — Number of elections -- Day and hours of election -- Qualifications of
 
 > **Status:** Modified (1× — 1992)
@@ -3738,10 +3738,10 @@ all employers shall allow employees, under reasonable regulations, at least four
 election days, in which to cast their votes.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 16](#section-16); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=169) &bull; [↑ Back to TOC Entry](#toc-section-148) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 16](#sec-section-16); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=169) &bull; [↑ Back to TOC Entry](#toc-sec-section-148) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-149"></a>
+<a id="sec-section-149"></a>
 #### Section 149 — Privilege from arrest during voting.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3754,9 +3754,9 @@ and while they are going to and returning therefrom.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=170) &bull; [↑ Back to TOC Entry](#toc-section-149) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=170) &bull; [↑ Back to TOC Entry](#toc-sec-section-149) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-150"></a>
+<a id="sec-section-150"></a>
 #### Section 150 — Disqualification from office for using money or property to secure or
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3811,9 +3811,9 @@ thereon, from power, bribery, tumult or other improper practices.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=171) &bull; [↑ Back to TOC Entry](#toc-section-150) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=171) &bull; [↑ Back to TOC Entry](#toc-sec-section-150) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-151"></a>
+<a id="sec-section-151"></a>
 #### Section 151 — Person guilty of fraud, intimidation, bribery, or corrupt practice to be
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3832,9 +3832,9 @@ acts done by others with his authority, or ratified by him.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=172) &bull; [↑ Back to TOC Entry](#toc-section-151) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=172) &bull; [↑ Back to TOC Entry](#toc-sec-section-151) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-152"></a>
+<a id="sec-section-152"></a>
 #### Section 152 — Vacancies -- When filled by appointment, when by election-- Who to
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3881,9 +3881,9 @@ filled at a special election, in such manner as may be provided by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=173) &bull; [↑ Back to TOC Entry](#toc-section-152) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=173) &bull; [↑ Back to TOC Entry](#toc-sec-section-152) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-153"></a>
+<a id="sec-section-153"></a>
 #### Section 153 — Power of General Assembly as to elections.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3898,9 +3898,9 @@ persons entitled thereto, and for the trial of contested elections.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=174) &bull; [↑ Back to TOC Entry](#toc-section-153) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=174) &bull; [↑ Back to TOC Entry](#toc-sec-section-153) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-154"></a>
+<a id="sec-section-154"></a>
 #### Section 154 — Laws as to sale or gift of liquor on election days.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -3913,9 +3913,9 @@ election days.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=175) &bull; [↑ Back to TOC Entry](#toc-section-154) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=175) &bull; [↑ Back to TOC Entry](#toc-sec-section-154) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-155"></a>
+<a id="sec-section-155"></a>
 #### Section 155 — School elections not governed by Constitution.
 
 > **Status:** Modified (1× — 2024)
@@ -3929,14 +3929,14 @@ regulated by the General Assembly, except as otherwise provided in this Constitu
 person who is not a citizen of the United States shall be allowed to vote in said elections.
 
 - **Ratified On:** November 5, 2024.
-- **History:** 2024 amendment was proposed by 2024 Ky. Acts ch. 7, [sec. 3](#section-3); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=176) &bull; [↑ Back to TOC Entry](#toc-section-155) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2024 amendment was proposed by 2024 Ky. Acts ch. 7, [sec. 3](#sec-section-3); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=176) &bull; [↑ Back to TOC Entry](#toc-sec-section-155) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## MUNICIPALITIES
 
-<a id="section-156"></a>
+<a id="sec-section-156"></a>
 #### Section 156 — (Repealed 1994)
 
 > **Status:** Repealed (1994)
@@ -3951,9 +3951,9 @@ Repeal Ratified on: November 8, 1994.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Repeal was proposed by 1994 Ky. Acts ch. 168, secs. 1 and 6; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=180) &bull; [↑ Back to TOC Entry](#toc-section-156) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=180) &bull; [↑ Back to TOC Entry](#toc-sec-section-156) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-156a"></a>
+<a id="sec-section-156a"></a>
 #### Section 156A — General Assembly authorized to provide for creation, governmental
 
 > **Status:** Modified (1× — 1994)
@@ -3977,10 +3977,10 @@ classification of all cities and the law pertaining to the classifications in ef
 of adoption of this section shall remain in effect until otherwise provided by law.
 
 - **Ratified On:** November 8, 1994
-- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=177) &bull; [↑ Back to TOC Entry](#toc-section-156a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=177) &bull; [↑ Back to TOC Entry](#toc-sec-section-156a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-156b"></a>
+<a id="sec-section-156b"></a>
 #### Section 156B — General Assembly authorized to permit municipal home rule for
 
 > **Status:** Modified (1× — 1994)
@@ -3994,10 +3994,10 @@ power and perform any function within their boundaries that is in furtherance of
 purpose of a city and not in conflict with a constitutional provision or statute.
 
 - **Ratified On:** November 8, 1994
-- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=178) &bull; [↑ Back to TOC Entry](#toc-section-156b) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=178) &bull; [↑ Back to TOC Entry](#toc-sec-section-156b) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-157"></a>
+<a id="sec-section-157"></a>
 #### Section 157 — Maximum tax rate for cities, counties, and taxing districts.
 
 > **Status:** Modified (1× — 1994)
@@ -4017,10 +4017,10 @@ thousand, seventy-five cents on the hundred dollars; and for counties and taxing
 fifty cents on the hundred dollars.
 
 - **Ratified On:** November 8, 1994.
-- **History:** 1994 amendment was proposed by 1994 Ky. Acts ch. 168, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=183) &bull; [↑ Back to TOC Entry](#toc-section-157) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1994 amendment was proposed by 1994 Ky. Acts ch. 168, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=183) &bull; [↑ Back to TOC Entry](#toc-sec-section-157) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-157a"></a>
+<a id="sec-section-157a"></a>
 #### Section 157A — Credit of Commonwealth may be loaned or given to county for roads
 
 > **Status:** Modified (1× — 1908)
@@ -4041,7 +4041,7 @@ ratification or rejection at a special election held for said purpose, in such m
 
 be provided by law and when any such indebtedness is incurred by any county said
 
-county may levy, in addition to the tax rate allowed under [Section 157](#section-157) of the Constitution
+county may levy, in addition to the tax rate allowed under [Section 157](#sec-section-157) of the Constitution
 
 of Kentucky, an amount not exceeding twenty cents on the one hundred dollars of the
 
@@ -4050,10 +4050,10 @@ assessed valuation of said county for the purpose of paying the interest on said
 indebtedness and providing a sinking fund for the payment of said indebtedness.
 
 - **Ratified On:** November 2, 1909.
-- **History:** Creation proposed by 1908 Ky. Acts ch. 36, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=181) &bull; [↑ Back to TOC Entry](#toc-section-157a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1908 Ky. Acts ch. 36, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=181) &bull; [↑ Back to TOC Entry](#toc-sec-section-157a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-157b"></a>
+<a id="sec-section-157b"></a>
 #### Section 157B — Adoption of budget required for cities, counties, and taxing districts -
 
 > **Status:** Modified (1× — 1994)
@@ -4081,10 +4081,10 @@ during the fiscal year, including amounts necessary to pay the principal and int
 during the fiscal year on any debt.
 
 - **Ratified On:** November 8, 1994.
-- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 3](#section-3).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=182) &bull; [↑ Back to TOC Entry](#toc-section-157b) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1994 Ky. Acts ch. 168, [sec. 3](#sec-section-3).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=182) &bull; [↑ Back to TOC Entry](#toc-sec-section-157b) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-158"></a>
+<a id="sec-section-158"></a>
 #### Section 158 — Maximum indebtedness of cities, counties, and taxing districts --
 
 > **Status:** Modified (1× — 1994)
@@ -4118,10 +4118,10 @@ indebtedness and conditions under which debt may be incurred by cities, counties
 taxing districts.
 
 - **Ratified On:** November 8, 1994.
-- **History:** 1994 amendment was proposed by 1994 Ky. Acts ch. 168, [sec. 4](#section-4); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=184) &bull; [↑ Back to TOC Entry](#toc-section-158) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1994 amendment was proposed by 1994 Ky. Acts ch. 168, [sec. 4](#sec-section-4); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=184) &bull; [↑ Back to TOC Entry](#toc-sec-section-158) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-159"></a>
+<a id="sec-section-159"></a>
 #### Section 159 — Tax to pay indebtedness in not more than forty years must be levied.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4138,9 +4138,9 @@ years from the time of contracting the same.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=185) &bull; [↑ Back to TOC Entry](#toc-section-159) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=185) &bull; [↑ Back to TOC Entry](#toc-sec-section-159) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-160"></a>
+<a id="sec-section-160"></a>
 #### Section 160 — Municipal officers -- Election and term of office -- Officers ineligible --
 
 > **Status:** Modified (1× — 1986)
@@ -4196,10 +4196,10 @@ for which they may be removed from office, and how vacancies in such offices may
 filled.
 
 - **Ratified On:** November 6, 1986.
-- **History:** 1986 amendment was proposed by 1986 Ky. Acts ch. 140, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=186) &bull; [↑ Back to TOC Entry](#toc-section-160) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1986 amendment was proposed by 1986 Ky. Acts ch. 140, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=186) &bull; [↑ Back to TOC Entry](#toc-sec-section-160) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-161"></a>
+<a id="sec-section-161"></a>
 #### Section 161 — Compensation of city, county, or municipal officer not to be changed
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4216,9 +4216,9 @@ appointed.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=187) &bull; [↑ Back to TOC Entry](#toc-section-161) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=187) &bull; [↑ Back to TOC Entry](#toc-sec-section-161) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-162"></a>
+<a id="sec-section-162"></a>
 #### Section 162 — Unauthorized contracts of cities, counties, and municipalities are void.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4231,9 +4231,9 @@ authority of law, and all such unauthorized agreements or contracts shall be nul
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=188) &bull; [↑ Back to TOC Entry](#toc-section-162) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=188) &bull; [↑ Back to TOC Entry](#toc-sec-section-162) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-163"></a>
+<a id="sec-section-163"></a>
 #### Section 163 — Public utilities must obtain franchise to use streets.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4254,9 +4254,9 @@ begun thereunder, the provisions of this section shall not apply.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=189) &bull; [↑ Back to TOC Entry](#toc-section-163) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=189) &bull; [↑ Back to TOC Entry](#toc-sec-section-163) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-164"></a>
+<a id="sec-section-164"></a>
 #### Section 164 — Term of franchises limited -- Advertisement and bids.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4275,9 +4275,9 @@ reject any or all bids. This section shall not apply to a trunk railway.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=190) &bull; [↑ Back to TOC Entry](#toc-section-164) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=190) &bull; [↑ Back to TOC Entry](#toc-sec-section-164) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-165"></a>
+<a id="sec-section-165"></a>
 #### Section 165 — Incompatible offices and employments.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4296,16 +4296,16 @@ hold any other office mentioned in this section.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=191) &bull; [↑ Back to TOC Entry](#toc-section-165) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=191) &bull; [↑ Back to TOC Entry](#toc-sec-section-165) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-166"></a>
+<a id="sec-section-166"></a>
 #### Section 166 — Expiration of city charters granted prior to Constitution.
 
 > **Status:** Original 1891 Text (Unamended)
 
 All acts of incorporation of cities and towns heretofore granted, and all amendments
 
-thereto, except as provided in [Section 167](#section-167), shall continue in force under this Constitution,
+thereto, except as provided in [Section 167](#sec-section-167), shall continue in force under this Constitution,
 
 and all City and Police Courts established in any city or town shall remain, with their
 
@@ -4323,9 +4323,9 @@ courts thereof, as provided in this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=192) &bull; [↑ Back to TOC Entry](#toc-section-166) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=192) &bull; [↑ Back to TOC Entry](#toc-sec-section-166) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-167"></a>
+<a id="sec-section-167"></a>
 #### Section 167 — Time of election of city, urban-county, and town officers.
 
 > **Status:** Modified (1× — 1992)
@@ -4337,10 +4337,10 @@ Constitution, or by general laws enacted in conformity to its provisions, shall 
 at the general elections in November in even-numbered years.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 17](#section-17); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=193) &bull; [↑ Back to TOC Entry](#toc-section-167) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 168, [sec. 17](#sec-section-17); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=193) &bull; [↑ Back to TOC Entry](#toc-sec-section-167) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-168"></a>
+<a id="sec-section-168"></a>
 #### Section 168 — Ordinance not to fix less penalty than statute for same offense --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4355,13 +4355,13 @@ constitute a bar to another prosecution for the same offense.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=194) &bull; [↑ Back to TOC Entry](#toc-section-168) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=194) &bull; [↑ Back to TOC Entry](#toc-sec-section-168) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## REVENUE AND TAXATION
 
-<a id="section-169"></a>
+<a id="sec-section-169"></a>
 #### Section 169 — Fiscal year.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4372,9 +4372,9 @@ otherwise provided by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=196) &bull; [↑ Back to TOC Entry](#toc-section-169) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=196) &bull; [↑ Back to TOC Entry](#toc-sec-section-169) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-170"></a>
+<a id="sec-section-170"></a>
 #### Section 170 — Property exempt from taxation -- Cities may exempt factories for five
 
 > **Status:** Modified (6× — 1955, 1971, 1975, 1981, 1990, 1998)
@@ -4442,10 +4442,10 @@ of this Constitution to the contrary, the General Assembly may provide by law an
 exemption for all or any portion of the property tax for any class of personal property.
 
 - **Ratified On:** November 3, 1998.
-- **History:** 1998 amendment was proposed by 1998 Ky. Acts ch. 227, [sec. 1](#section-1); 1990 amendment was proposed by 1990 Ky. Acts ch. 151, [sec. 1](#section-1), and ratified on November 6, 1990; 1981 amendment was proposed by 1980 Ky. Acts ch. 113, [sec. 1](#section-1), and ratified on November 3, 1981; 1975 amendment was proposed by 1974 Ky. Acts ch. 105, [sec. 1](#section-1), and ratified on November 4, 1975; 1971 amendment was proposed by 1970 Ky. Acts ch. 186, [sec. 1](#section-1), and ratified on November 2, 1971; 1955 amendment was proposed by 1954 Ky. Acts ch. 111, [sec. 1](#section-1), and ratified on November 8, 1955; original version was ratified on August 3, 1891, and revised on September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=197) &bull; [↑ Back to TOC Entry](#toc-section-170) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1998 amendment was proposed by 1998 Ky. Acts ch. 227, [sec. 1](#sec-section-1); 1990 amendment was proposed by 1990 Ky. Acts ch. 151, [sec. 1](#sec-section-1), and ratified on November 6, 1990; 1981 amendment was proposed by 1980 Ky. Acts ch. 113, [sec. 1](#sec-section-1), and ratified on November 3, 1981; 1975 amendment was proposed by 1974 Ky. Acts ch. 105, [sec. 1](#sec-section-1), and ratified on November 4, 1975; 1971 amendment was proposed by 1970 Ky. Acts ch. 186, [sec. 1](#sec-section-1), and ratified on November 2, 1971; 1955 amendment was proposed by 1954 Ky. Acts ch. 111, [sec. 1](#sec-section-1), and ratified on November 8, 1955; original version was ratified on August 3, 1891, and revised on September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=197) &bull; [↑ Back to TOC Entry](#toc-sec-section-170) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-171"></a>
+<a id="sec-section-171"></a>
 #### Section 171 — State tax to be levied -- Taxes to be levied and collected for public
 
 > **Status:** Modified (1× — 1915)
@@ -4529,10 +4529,10 @@ sections or parts of an act, shall not delay the remainder of that act from beco
 operative.
 
 - **Ratified On:** November 2, 1915.
-- **History:** 1915 amendment was proposed by 1914 Ky. Acts ch. 94, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=198) &bull; [↑ Back to TOC Entry](#toc-section-171) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1915 amendment was proposed by 1914 Ky. Acts ch. 94, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=198) &bull; [↑ Back to TOC Entry](#toc-sec-section-171) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-172"></a>
+<a id="sec-section-172"></a>
 #### Section 172 — Property to be assessed at fair cash value -- Punishment of assessor for
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4553,9 +4553,9 @@ punished as may be provided by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=201) &bull; [↑ Back to TOC Entry](#toc-section-172) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=201) &bull; [↑ Back to TOC Entry](#toc-sec-section-172) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-172a"></a>
+<a id="sec-section-172a"></a>
 #### Section 172A — Assessment for ad valorem tax purposes of agricultural and
 
 > **Status:** Modified (1× — 1968)
@@ -4576,7 +4576,7 @@ in land use from agricultural or horticultural to another use shall require the 
 
 additional tax not to exceed the additional amount that would have been owing had the
 
-land been assessed under [Section 172](#section-172) of this Constitution for the current year and the two
+land been assessed under [Section 172](#sec-section-172) of this Constitution for the current year and the two
 
 next preceding years.
 
@@ -4593,10 +4593,10 @@ land urban character which are furnished in one or several areas in contrast to 
 of the taxing district.
 
 - **Ratified On:** November 4, 1969.
-- **History:** Creation proposed by 1968 Ky. Acts. ch. 103, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=199) &bull; [↑ Back to TOC Entry](#toc-section-172a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1968 Ky. Acts. ch. 103, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=199) &bull; [↑ Back to TOC Entry](#toc-sec-section-172a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-172b"></a>
+<a id="sec-section-172b"></a>
 #### Section 172B — Property assessment or reassessment moratoriums.
 
 > **Status:** Modified (1× — 1980)
@@ -4624,10 +4624,10 @@ moratorium extend beyond five years for any particular unit of real property and
 improvements thereon.
 
 - **Ratified On:** November 3, 1981.
-- **History:** Creation proposed by 1980 Ky. Acts ch. 113, [sec. 2](#section-2).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=200) &bull; [↑ Back to TOC Entry](#toc-section-172b) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1980 Ky. Acts ch. 113, [sec. 2](#sec-section-2).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=200) &bull; [↑ Back to TOC Entry](#toc-sec-section-172b) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-173"></a>
+<a id="sec-section-173"></a>
 #### Section 173 — Officer receiving profit on public funds guilty of felony.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4646,9 +4646,9 @@ which punishment shall be disqualification to hold office.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=202) &bull; [↑ Back to TOC Entry](#toc-section-173) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=202) &bull; [↑ Back to TOC Entry](#toc-sec-section-173) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-174"></a>
+<a id="sec-section-174"></a>
 #### Section 174 — Property to be taxed according to value, whether corporate or
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4667,9 +4667,9 @@ taxation based on income, licenses or franchises.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=203) &bull; [↑ Back to TOC Entry](#toc-section-174) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=203) &bull; [↑ Back to TOC Entry](#toc-sec-section-174) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-175"></a>
+<a id="sec-section-175"></a>
 #### Section 175 — Power to tax property not to be surrendered.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4680,9 +4680,9 @@ grant to which the Commonwealth shall be a party.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=204) &bull; [↑ Back to TOC Entry](#toc-section-175) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=204) &bull; [↑ Back to TOC Entry](#toc-sec-section-175) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-176"></a>
+<a id="sec-section-176"></a>
 #### Section 176 — Commonwealth not to assume debt of county or city -- Exception.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4695,9 +4695,9 @@ itself in time of war, to repel invasion or to suppress insurrection.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=205) &bull; [↑ Back to TOC Entry](#toc-section-176) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=205) &bull; [↑ Back to TOC Entry](#toc-sec-section-176) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-177"></a>
+<a id="sec-section-177"></a>
 #### Section 177 — Commonwealth not to lend credit, nor become stockholder in
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4716,9 +4716,9 @@ construct a railroad or other highway.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=206) &bull; [↑ Back to TOC Entry](#toc-section-177) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=206) &bull; [↑ Back to TOC Entry](#toc-sec-section-177) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-178"></a>
+<a id="sec-section-178"></a>
 #### Section 178 — Law for borrowing money to specify purpose, for which alone money
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4735,9 +4735,9 @@ no other purpose.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=207) &bull; [↑ Back to TOC Entry](#toc-section-178) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=207) &bull; [↑ Back to TOC Entry](#toc-sec-section-178) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-179"></a>
+<a id="sec-section-179"></a>
 #### Section 179 — Political subdivision not to become stockholder in corporation, or
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4764,9 +4764,9 @@ comply with the offer.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=208) &bull; [↑ Back to TOC Entry](#toc-section-179) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=208) &bull; [↑ Back to TOC Entry](#toc-sec-section-179) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-180"></a>
+<a id="sec-section-180"></a>
 #### Section 180 — Act or ordinance levying any tax must specify purpose, for which alone
 
 > **Status:** Modified (1× — 1996)
@@ -4782,10 +4782,10 @@ tax, shall specify distinctly the purpose for which said tax is levied, and no t
 collected for one purpose shall ever be devoted to another purpose.
 
 - **Ratified On:** November 5, 1996.
-- **History:** 1996 amendment was proposed by 1996 Ky. Acts ch. 98, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=209) &bull; [↑ Back to TOC Entry](#toc-section-180) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1996 amendment was proposed by 1996 Ky. Acts ch. 98, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=209) &bull; [↑ Back to TOC Entry](#toc-sec-section-180) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-181"></a>
+<a id="sec-section-181"></a>
 #### Section 181 — General Assembly may not levy tax for political subdivision, but may
 
 > **Status:** Modified (1× — 1903)
@@ -4825,10 +4825,10 @@ ferry, bridge, gas, water, heating, telephone, telegraph, electric light or elec
 company.
 
 - **Ratified On:** November 3, 1903.
-- **History:** 1903 amendment was proposed by 1902 Ky. Acts ch. 50, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=210) &bull; [↑ Back to TOC Entry](#toc-section-181) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1903 amendment was proposed by 1902 Ky. Acts ch. 50, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=210) &bull; [↑ Back to TOC Entry](#toc-sec-section-181) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-182"></a>
+<a id="sec-section-182"></a>
 #### Section 182 — Railroad taxes -- How assessed and collected.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4843,13 +4843,13 @@ subject shall remain in force.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=211) &bull; [↑ Back to TOC Entry](#toc-section-182) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=211) &bull; [↑ Back to TOC Entry](#toc-sec-section-182) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## EDUCATION
 
-<a id="section-183"></a>
+<a id="sec-section-183"></a>
 #### Section 183 — General Assembly to provide for school system.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4860,9 +4860,9 @@ system of common schools throughout the State.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=213) &bull; [↑ Back to TOC Entry](#toc-section-183) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=213) &bull; [↑ Back to TOC Entry](#toc-sec-section-183) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-184"></a>
+<a id="sec-section-184"></a>
 #### Section 184 — Common school fund -- What constitutes -- Use -- Vote on tax for
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4897,9 +4897,9 @@ Mechanical College, shall remain until changed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=214) &bull; [↑ Back to TOC Entry](#toc-section-184) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=214) &bull; [↑ Back to TOC Entry](#toc-sec-section-184) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-185"></a>
+<a id="sec-section-185"></a>
 #### Section 185 — Interest on school fund -- Investment.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4920,9 +4920,9 @@ Bank of Kentucky.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=215) &bull; [↑ Back to TOC Entry](#toc-section-185) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=215) &bull; [↑ Back to TOC Entry](#toc-sec-section-185) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-186"></a>
+<a id="sec-section-186"></a>
 #### Section 186 — Distribution and use of school fund.
 
 > **Status:** Modified (3× — 1941, 1949, 1953)
@@ -4936,10 +4936,10 @@ Assembly shall by general law prescribe the manner of the distribution of the pu
 school fund among the school districts and its use for public school purposes.
 
 - **Ratified On:** November 3, 1953.
-- **History:** 1953 amendment was proposed by 1952 Ky. Acts ch. 89, [sec. 1](#section-1); 1949 amendment was proposed by 1948 Ky. Acts ch. 163, [sec. 1](#section-1), and ratified on November 8, 1949; 1941 amendment was proposed by 1940 Ky. Acts ch. 64, [sec. 1](#section-1), and ratified on November 4, 1941; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=216) &bull; [↑ Back to TOC Entry](#toc-section-186) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1953 amendment was proposed by 1952 Ky. Acts ch. 89, [sec. 1](#sec-section-1); 1949 amendment was proposed by 1948 Ky. Acts ch. 163, [sec. 1](#sec-section-1), and ratified on November 8, 1949; 1941 amendment was proposed by 1940 Ky. Acts ch. 64, [sec. 1](#sec-section-1), and ratified on November 4, 1941; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=216) &bull; [↑ Back to TOC Entry](#toc-sec-section-186) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-187"></a>
+<a id="sec-section-187"></a>
 #### Section 187 — Race or color not to affect distribution of school fund.
 
 > **Status:** Modified (1× — 1996)
@@ -4949,10 +4949,10 @@ In distributing the school fund no distinction shall be made on account of race 
 color.
 
 - **Ratified On:** November 5, 1996.
-- **History:** 1996 amendment was proposed by 1996 Ky. Acts ch. 98, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=217) &bull; [↑ Back to TOC Entry](#toc-section-187) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1996 amendment was proposed by 1996 Ky. Acts ch. 98, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=217) &bull; [↑ Back to TOC Entry](#toc-sec-section-187) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-188"></a>
+<a id="sec-section-188"></a>
 #### Section 188 — Refund of Federal direct tax part of school fund -- Irredeemable bond.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4961,7 +4961,7 @@ So much of any moneys as may be received by the Commonwealth from the United
 
 States under the recent act of Congress refunding the direct tax shall become a part of the
 
-school fund, and be held as provided in [Section 184](#section-184); but the General Assembly may
+school fund, and be held as provided in [Section 184](#sec-section-184); but the General Assembly may
 
 authorize the use, by the Commonwealth, of moneys so received or any part thereof, in
 
@@ -4969,13 +4969,13 @@ which event a bond shall be executed to the Board of Education for the amount so
 
 which bond shall be held on the same terms and conditions, and subject to the provisions
 
-of [Section 184](#section-184), concerning the bond therein referred to.
+of [Section 184](#sec-section-184), concerning the bond therein referred to.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=218) &bull; [↑ Back to TOC Entry](#toc-section-188) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=218) &bull; [↑ Back to TOC Entry](#toc-sec-section-188) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-189"></a>
+<a id="sec-section-189"></a>
 #### Section 189 — School money not to be used for church, sectarian, or denominational
 
 > **Status:** Original 1891 Text (Unamended)
@@ -4990,13 +4990,13 @@ sectarian or denominational school.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=219) &bull; [↑ Back to TOC Entry](#toc-section-189) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=219) &bull; [↑ Back to TOC Entry](#toc-sec-section-189) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## CORPORATIONS
 
-<a id="section-190"></a>
+<a id="sec-section-190"></a>
 #### Section 190 — Regulation of corporations by General Assembly.
 
 > **Status:** Modified (1× — 2002)
@@ -5014,10 +5014,10 @@ duties, and liabilities of corporations and the powers, rights, duties, and liab
 officers and stockholders or members.
 
 - **Ratified On:** November 5, 2002
-- **History:** 2002 amendment was proposed by 2002 Ky. Acts ch. 341, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=221) &bull; [↑ Back to TOC Entry](#toc-section-190) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2002 amendment was proposed by 2002 Ky. Acts ch. 341, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=221) &bull; [↑ Back to TOC Entry](#toc-sec-section-190) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-191"></a>
+<a id="sec-section-191"></a>
 #### Section 191 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5029,10 +5029,10 @@ revoked."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=222) &bull; [↑ Back to TOC Entry](#toc-section-191) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=222) &bull; [↑ Back to TOC Entry](#toc-sec-section-191) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-192"></a>
+<a id="sec-section-192"></a>
 #### Section 192 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5044,10 +5044,10 @@ of real estate limited."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=223) &bull; [↑ Back to TOC Entry](#toc-section-192) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=223) &bull; [↑ Back to TOC Entry](#toc-sec-section-192) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-193"></a>
+<a id="sec-section-193"></a>
 #### Section 193 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5059,10 +5059,10 @@ property or labor at market value -- Watered stock void."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=224) &bull; [↑ Back to TOC Entry](#toc-section-193) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=224) &bull; [↑ Back to TOC Entry](#toc-sec-section-193) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-194"></a>
+<a id="sec-section-194"></a>
 #### Section 194 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5074,10 +5074,10 @@ agent in State."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=225) &bull; [↑ Back to TOC Entry](#toc-section-194) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=225) &bull; [↑ Back to TOC Entry](#toc-sec-section-194) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-195"></a>
+<a id="sec-section-195"></a>
 #### Section 195 — Corporation property subject to eminent domain; corporations not to
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5098,9 +5098,9 @@ rights of individuals.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=226) &bull; [↑ Back to TOC Entry](#toc-section-195) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=226) &bull; [↑ Back to TOC Entry](#toc-sec-section-195) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-196"></a>
+<a id="sec-section-196"></a>
 #### Section 196 — Regulation of common carriers -- No relief from common-law liability.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5113,9 +5113,9 @@ common carrier shall be permitted to contract for relief from its common law lia
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=227) &bull; [↑ Back to TOC Entry](#toc-section-196) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=227) &bull; [↑ Back to TOC Entry](#toc-sec-section-196) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-197"></a>
+<a id="sec-section-197"></a>
 #### Section 197 — Free passes or reduced rates to officers forbidden.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5138,9 +5138,9 @@ Assembly to enact laws to enforce the provisions of this section.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=228) &bull; [↑ Back to TOC Entry](#toc-section-197) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=228) &bull; [↑ Back to TOC Entry](#toc-sec-section-197) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-198"></a>
+<a id="sec-section-198"></a>
 #### Section 198 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5152,10 +5152,10 @@ prevented."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=229) &bull; [↑ Back to TOC Entry](#toc-section-198) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=229) &bull; [↑ Back to TOC Entry](#toc-sec-section-198) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-199"></a>
+<a id="sec-section-199"></a>
 #### Section 199 — Telegraph and telephone companies -- Right to construct lines --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5190,9 +5190,9 @@ such city or town.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=230) &bull; [↑ Back to TOC Entry](#toc-section-199) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=230) &bull; [↑ Back to TOC Entry](#toc-sec-section-199) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-200"></a>
+<a id="sec-section-200"></a>
 #### Section 200 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5204,10 +5204,10 @@ not become foreign."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=231) &bull; [↑ Back to TOC Entry](#toc-section-200) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=231) &bull; [↑ Back to TOC Entry](#toc-sec-section-200) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-201"></a>
+<a id="sec-section-201"></a>
 #### Section 201 — Public utility company not to consolidate with, acquire or operate
 
 > **Status:** Modified (2× — 1917, 2000)
@@ -5255,10 +5255,10 @@ an agreement the state agency as may have jurisdiction over such matters, shall 
 term of such agreement.
 
 - **Ratified On:** November 7, 2000.
-- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 399, [sec. 1](#section-1); 1917 amendment was proposed by 1916 Ky. Acts ch. 125, [sec. 1](#section-1), and ratified November 6, 1917; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=232) &bull; [↑ Back to TOC Entry](#toc-section-201) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 399, [sec. 1](#sec-section-1); 1917 amendment was proposed by 1916 Ky. Acts ch. 125, [sec. 1](#sec-section-1), and ratified November 6, 1917; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=232) &bull; [↑ Back to TOC Entry](#toc-sec-section-201) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-202"></a>
+<a id="sec-section-202"></a>
 #### Section 202 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5270,10 +5270,10 @@ domestic."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=233) &bull; [↑ Back to TOC Entry](#toc-section-202) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=233) &bull; [↑ Back to TOC Entry](#toc-sec-section-202) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-203"></a>
+<a id="sec-section-203"></a>
 #### Section 203 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5285,10 +5285,10 @@ lease or alienation."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=234) &bull; [↑ Back to TOC Entry](#toc-section-203) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=234) &bull; [↑ Back to TOC Entry](#toc-sec-section-203) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-204"></a>
+<a id="sec-section-204"></a>
 #### Section 204 — Bank officer liable for receiving deposit for insolvent bank.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5307,9 +5307,9 @@ subject to such punishment as shall be prescribed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=235) &bull; [↑ Back to TOC Entry](#toc-section-204) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=235) &bull; [↑ Back to TOC Entry](#toc-sec-section-204) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-205"></a>
+<a id="sec-section-205"></a>
 #### Section 205 — Forfeiture of corporate charters in case of abuse or detrimental use.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5324,9 +5324,9 @@ interest and welfare of the Commonwealth or its citizens.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=236) &bull; [↑ Back to TOC Entry](#toc-section-205) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=236) &bull; [↑ Back to TOC Entry](#toc-sec-section-205) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-206"></a>
+<a id="sec-section-206"></a>
 #### Section 206 — Warehouses subject to legislative control -- Inspection -- Protection of
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5345,9 +5345,9 @@ producers, shippers and receivers of grain, tobacco and other produce.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=237) &bull; [↑ Back to TOC Entry](#toc-section-206) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=237) &bull; [↑ Back to TOC Entry](#toc-sec-section-206) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-207"></a>
+<a id="sec-section-207"></a>
 #### Section 207 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5359,10 +5359,10 @@ Proxies."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=238) &bull; [↑ Back to TOC Entry](#toc-section-207) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=238) &bull; [↑ Back to TOC Entry](#toc-sec-section-207) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-208"></a>
+<a id="sec-section-208"></a>
 #### Section 208 — (Repealed 2002)
 
 > **Status:** Repealed (2002)
@@ -5374,14 +5374,14 @@ association."
 Repeal Ratified on: November 5, 2002
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#section-2); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=239) &bull; [↑ Back to TOC Entry](#toc-section-208) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 2002 Ky. Acts ch. 341, [sec. 2](#sec-section-2); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=239) &bull; [↑ Back to TOC Entry](#toc-sec-section-208) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## RAILROADS AND COMMERCE
 
-<a id="section-209"></a>
+<a id="sec-section-209"></a>
 #### Section 209 — (Repealed 2000)
 
 > **Status:** Repealed (2000)
@@ -5395,10 +5395,10 @@ Removal -- Vacancies."
 Repeal Ratified on: November 7, 2000.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repealed was proposed by 2000 Ky. Acts ch. 399, [sec. 3](#section-3); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=241) &bull; [↑ Back to TOC Entry](#toc-section-209) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repealed was proposed by 2000 Ky. Acts ch. 399, [sec. 3](#sec-section-3); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=241) &bull; [↑ Back to TOC Entry](#toc-sec-section-209) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-210"></a>
+<a id="sec-section-210"></a>
 #### Section 210 — Common carrier corporation not to be interested in other business.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5415,9 +5415,9 @@ enact laws to give effect to the provisions of this section.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=242) &bull; [↑ Back to TOC Entry](#toc-section-210) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=242) &bull; [↑ Back to TOC Entry](#toc-sec-section-210) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-211"></a>
+<a id="sec-section-211"></a>
 #### Section 211 — Foreign railroad corporation may not condemn or acquire real estate.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5434,9 +5434,9 @@ pursuant to and in accordance with the laws of this Commonwealth.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=243) &bull; [↑ Back to TOC Entry](#toc-section-211) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=243) &bull; [↑ Back to TOC Entry](#toc-sec-section-211) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-212"></a>
+<a id="sec-section-212"></a>
 #### Section 212 — Rolling stock, earnings, and personal property of railroads subject to
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5467,9 +5467,9 @@ extent as such property of individuals in the hands of third persons.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=244) &bull; [↑ Back to TOC Entry](#toc-section-212) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=244) &bull; [↑ Back to TOC Entry](#toc-sec-section-212) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-213"></a>
+<a id="sec-section-213"></a>
 #### Section 213 — Railroad companies to handle traffic with connecting carriers without
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5502,9 +5502,9 @@ carrier to allow the use of its tracks for the trains of another engaged in like
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=245) &bull; [↑ Back to TOC Entry](#toc-section-213) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=245) &bull; [↑ Back to TOC Entry](#toc-sec-section-213) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-214"></a>
+<a id="sec-section-214"></a>
 #### Section 214 — Railroad not to make exclusive or preferential contract.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5519,9 +5519,9 @@ for the conduct of any business as a common carrier.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=246) &bull; [↑ Back to TOC Entry](#toc-section-214) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=246) &bull; [↑ Back to TOC Entry](#toc-sec-section-214) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-215"></a>
+<a id="sec-section-215"></a>
 #### Section 215 — Freight to be handled without discrimination.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5536,9 +5536,9 @@ the same manner and for the same charges, and for the same method of payment.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=247) &bull; [↑ Back to TOC Entry](#toc-section-215) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=247) &bull; [↑ Back to TOC Entry](#toc-sec-section-215) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-216"></a>
+<a id="sec-section-216"></a>
 #### Section 216 — Railroad must allow tracks of others to cross or unite.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5551,9 +5551,9 @@ crossing is reasonable or feasible.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=248) &bull; [↑ Back to TOC Entry](#toc-section-216) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=248) &bull; [↑ Back to TOC Entry](#toc-sec-section-216) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-217"></a>
+<a id="sec-section-217"></a>
 #### Section 217 — Penalties for violating Sections 213, 214, 215, or 216 -- Attorney
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5580,9 +5580,9 @@ sections.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=249) &bull; [↑ Back to TOC Entry](#toc-section-217) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=249) &bull; [↑ Back to TOC Entry](#toc-sec-section-217) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-218"></a>
+<a id="sec-section-218"></a>
 #### Section 218 — Long and short hauls.
 
 > **Status:** Modified (1× — 2000)
@@ -5618,14 +5618,14 @@ or person or corporation, owning or operating a railroad in this State, may be r
 from the operation of this section.
 
 - **Ratified On:** November 7, 2000.
-- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 399, [sec. 2](#section-2); original ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=250) &bull; [↑ Back to TOC Entry](#toc-section-218) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 2000 amendment was proposed by 2000 Ky. Acts ch. 399, [sec. 2](#sec-section-2); original ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=250) &bull; [↑ Back to TOC Entry](#toc-sec-section-218) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## THE MILITIA
 
-<a id="section-219"></a>
+<a id="sec-section-219"></a>
 #### Section 219 — Militia, what to consist of.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5638,9 +5638,9 @@ persons as may be exempted by the laws of the State or of the United States.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=252) &bull; [↑ Back to TOC Entry](#toc-section-219) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=252) &bull; [↑ Back to TOC Entry](#toc-sec-section-219) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-220"></a>
+<a id="sec-section-220"></a>
 #### Section 220 — General Assembly to provide for militia -- Exemptions from service.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5653,9 +5653,9 @@ but such persons shall pay an equivalent for such exemption.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=253) &bull; [↑ Back to TOC Entry](#toc-section-220) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=253) &bull; [↑ Back to TOC Entry](#toc-sec-section-220) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-221"></a>
+<a id="sec-section-221"></a>
 #### Section 221 — Government of militia to conform to Army regulations.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5666,9 +5666,9 @@ practicable to the regulations for the government of the armies of the United St
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=254) &bull; [↑ Back to TOC Entry](#toc-section-221) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=254) &bull; [↑ Back to TOC Entry](#toc-sec-section-221) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-222"></a>
+<a id="sec-section-222"></a>
 #### Section 222 — Officers of militia -- Adjutant General.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5697,9 +5697,9 @@ provisions of this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=255) &bull; [↑ Back to TOC Entry](#toc-section-222) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=255) &bull; [↑ Back to TOC Entry](#toc-sec-section-222) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-223"></a>
+<a id="sec-section-223"></a>
 #### Section 223 — Safekeeping of public arms, military records, relics, and banners.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5710,13 +5710,13 @@ records, relics and banners of the Commonwealth of Kentucky.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=256) &bull; [↑ Back to TOC Entry](#toc-section-223) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=256) &bull; [↑ Back to TOC Entry](#toc-sec-section-223) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## GENERAL PROVISIONS
 
-<a id="section-224"></a>
+<a id="sec-section-224"></a>
 #### Section 224 — Bonds -- What officers to give -- Liability on.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5727,9 +5727,9 @@ bond for the faithful discharge of their duties, and fix the liability therein.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=258) &bull; [↑ Back to TOC Entry](#toc-section-224) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=258) &bull; [↑ Back to TOC Entry](#toc-sec-section-224) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-225"></a>
+<a id="sec-section-225"></a>
 #### Section 225 — Armed men not to be brought into State -- Exception.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5744,9 +5744,9 @@ not be in session.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=259) &bull; [↑ Back to TOC Entry](#toc-section-225) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=259) &bull; [↑ Back to TOC Entry](#toc-sec-section-225) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-226"></a>
+<a id="sec-section-226"></a>
 #### Section 226 — State lottery -- Charitable lotteries and charitable gift enterprises --
 
 > **Status:** Modified (2× — 1988, 1992)
@@ -5798,10 +5798,10 @@ section by proper penalties. All lottery privileges or charters heretofore grant
 revoked.
 
 - **Ratified On:** November 3, 1992.
-- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 113, [sec. 1](#section-1); 1988 amendment was proposed by 1988 Ky. Acts ch. 116, [sec. 1](#section-1), and ratified on November 8, 1988; original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=261) &bull; [↑ Back to TOC Entry](#toc-section-226) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1992 amendment was proposed by 1992 Ky. Acts ch. 113, [sec. 1](#sec-section-1); 1988 amendment was proposed by 1988 Ky. Acts ch. 116, [sec. 1](#sec-section-1), and ratified on November 8, 1988; original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=261) &bull; [↑ Back to TOC Entry](#toc-sec-section-226) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-226a"></a>
+<a id="sec-section-226a"></a>
 #### Section 226A — (Repealed 1935)
 
 > **Status:** Repealed (1918, 1935)
@@ -5813,10 +5813,10 @@ intoxicating liquors prohibited -- Exception -- Legislature to enforce."
 Repeal Ratified on: November 5, 1935.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
-- **History:** Repeal was proposed by 1934 Ky. Acts ch. 58, [sec. 1](#section-1); creation proposed by 1918 Ky. Acts ch. 63, [sec. 1](#section-1), and ratified on November 4, 1919.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=260) &bull; [↑ Back to TOC Entry](#toc-section-226a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Repeal was proposed by 1934 Ky. Acts ch. 58, [sec. 1](#sec-section-1); creation proposed by 1918 Ky. Acts ch. 63, [sec. 1](#sec-section-1), and ratified on November 4, 1919.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=260) &bull; [↑ Back to TOC Entry](#toc-sec-section-226a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-227"></a>
+<a id="sec-section-227"></a>
 #### Section 227 — Prosecution and removal of local officers for misfeasance, malfeasance,
 
 > **Status:** Modified (1× — 1919)
@@ -5844,10 +5844,10 @@ officer for neglect of duty, and may provide the method, manner or mode of reins
 of such officers.
 
 - **Ratified On:** November 4, 1919.
-- **History:** 1919 amendment was proposed by 1918 Ky. Acts ch. 62, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=262) &bull; [↑ Back to TOC Entry](#toc-section-227) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1919 amendment was proposed by 1918 Ky. Acts ch. 62, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=262) &bull; [↑ Back to TOC Entry](#toc-sec-section-227) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-228"></a>
+<a id="sec-section-228"></a>
 #### Section 228 — Oath of officers and attorneys.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5878,9 +5878,9 @@ offending, so help me God.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=263) &bull; [↑ Back to TOC Entry](#toc-section-228) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=263) &bull; [↑ Back to TOC Entry](#toc-sec-section-228) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-229"></a>
+<a id="sec-section-229"></a>
 #### Section 229 — "Treason" defined -- Evidence necessary to convict.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5895,9 +5895,9 @@ confession in open court.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=264) &bull; [↑ Back to TOC Entry](#toc-section-229) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=264) &bull; [↑ Back to TOC Entry](#toc-sec-section-229) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-230"></a>
+<a id="sec-section-230"></a>
 #### Section 230 — Money not to be drawn from Treasury unless appropriated -- Annual
 
 > **Status:** Modified (1× — 1945)
@@ -5923,10 +5923,10 @@ construction, reconstruction, rights-of-way, maintenance and repair of public hi
 and bridges, and expense of enforcing state traffic and motor vehicle laws.
 
 - **Ratified On:** November 6, 1945.
-- **History:** 1945 amendment was proposed by 1944 Ky. Acts ch. 9, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=265) &bull; [↑ Back to TOC Entry](#toc-section-230) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1945 amendment was proposed by 1944 Ky. Acts ch. 9, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=265) &bull; [↑ Back to TOC Entry](#toc-sec-section-230) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-231"></a>
+<a id="sec-section-231"></a>
 #### Section 231 — Suits against the Commonwealth.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5937,9 +5937,9 @@ may be brought against the Commonwealth.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=266) &bull; [↑ Back to TOC Entry](#toc-section-231) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=266) &bull; [↑ Back to TOC Entry](#toc-sec-section-231) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-232"></a>
+<a id="sec-section-232"></a>
 #### Section 232 — Manner of administering oath.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5952,9 +5952,9 @@ Assembly the most solemn appeal to God.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=267) &bull; [↑ Back to TOC Entry](#toc-section-232) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=267) &bull; [↑ Back to TOC Entry](#toc-sec-section-232) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-233"></a>
+<a id="sec-section-233"></a>
 #### Section 233 — General laws of Virginia in force in this State until repealed.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -5971,9 +5971,9 @@ State until they shall be altered or repealed by the General Assembly.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=269) &bull; [↑ Back to TOC Entry](#toc-section-233) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=269) &bull; [↑ Back to TOC Entry](#toc-sec-section-233) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-233a"></a>
+<a id="sec-section-233a"></a>
 #### Section 233A — Valid or recognized marriage -- Legal status of unmarried
 
 > **Status:** Modified (1× — 2004)
@@ -5987,10 +5987,10 @@ marriage in Kentucky. A legal status identical or substantially similar to that 
 for unmarried individuals shall not be valid or recognized.
 
 - **Ratified On:** November 2, 2004.
-- **History:** Creation proposed by 2004 Ky. Acts ch. 128, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=268) &bull; [↑ Back to TOC Entry](#toc-section-233a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 2004 Ky. Acts ch. 128, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=268) &bull; [↑ Back to TOC Entry](#toc-sec-section-233a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-234"></a>
+<a id="sec-section-234"></a>
 #### Section 234 — Residence and place of office of public officers.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6003,9 +6003,9 @@ or towns, and shall keep their offices at such places therein as may be required
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=270) &bull; [↑ Back to TOC Entry](#toc-section-234) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=270) &bull; [↑ Back to TOC Entry](#toc-sec-section-234) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-235"></a>
+<a id="sec-section-235"></a>
 #### Section 235 — Salaries of public officers not to be changed during term -- Deductions
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6022,9 +6022,9 @@ section shall apply to members of the General Assembly also.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=271) &bull; [↑ Back to TOC Entry](#toc-section-235) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=271) &bull; [↑ Back to TOC Entry](#toc-sec-section-235) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-236"></a>
+<a id="sec-section-236"></a>
 #### Section 236 — When officers to enter upon duties.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6037,9 +6037,9 @@ duties of their respective offices, except where the time is fixed by this Const
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=272) &bull; [↑ Back to TOC Entry](#toc-section-236) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=272) &bull; [↑ Back to TOC Entry](#toc-sec-section-236) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-237"></a>
+<a id="sec-section-237"></a>
 #### Section 237 — Federal office incompatible with State office.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6054,9 +6054,9 @@ pursuance thereof.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=273) &bull; [↑ Back to TOC Entry](#toc-section-237) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=273) &bull; [↑ Back to TOC Entry](#toc-sec-section-237) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-238"></a>
+<a id="sec-section-238"></a>
 #### Section 238 — Discharge of sureties on officers' bonds.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6069,9 +6069,9 @@ suretyship.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=274) &bull; [↑ Back to TOC Entry](#toc-section-238) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=274) &bull; [↑ Back to TOC Entry](#toc-sec-section-238) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-239"></a>
+<a id="sec-section-239"></a>
 #### Section 239 — Disqualification from office for presenting or accepting challenge to
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6094,9 +6094,9 @@ General Assembly may prescribe by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=275) &bull; [↑ Back to TOC Entry](#toc-section-239) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=275) &bull; [↑ Back to TOC Entry](#toc-sec-section-239) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-240"></a>
+<a id="sec-section-240"></a>
 #### Section 240 — Pardon of person convicted of dueling.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6109,13 +6109,13 @@ and to restore him to all the rights, privileges and immunities to which he was 
 
 before such participation. Upon presentation of such pardon the oath prescribed in
 
-[Section 228](#section-228) shall be varied to suit the case.
+[Section 228](#sec-section-228) shall be varied to suit the case.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=276) &bull; [↑ Back to TOC Entry](#toc-section-240) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=276) &bull; [↑ Back to TOC Entry](#toc-sec-section-240) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-241"></a>
+<a id="sec-section-241"></a>
 #### Section 241 — Recovery for wrongful death.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6136,9 +6136,9 @@ form part of the personal estate of the deceased person.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=277) &bull; [↑ Back to TOC Entry](#toc-section-241) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=277) &bull; [↑ Back to TOC Entry](#toc-sec-section-241) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-242"></a>
+<a id="sec-section-242"></a>
 #### Section 242 — Just compensation to be made in condemning private property -- Right
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6165,9 +6165,9 @@ course of the common law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=278) &bull; [↑ Back to TOC Entry](#toc-section-242) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=278) &bull; [↑ Back to TOC Entry](#toc-sec-section-242) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-243"></a>
+<a id="sec-section-243"></a>
 #### Section 243 — Child labor.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6180,9 +6180,9 @@ provide adequate penalties for violations of such law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=279) &bull; [↑ Back to TOC Entry](#toc-section-243) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=279) &bull; [↑ Back to TOC Entry](#toc-sec-section-243) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-244"></a>
+<a id="sec-section-244"></a>
 #### Section 244 — Wage-earners in industry or of corporations to be paid in money.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6195,9 +6195,9 @@ prescribe adequate penalties for violations of this section.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=281) &bull; [↑ Back to TOC Entry](#toc-section-244) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=281) &bull; [↑ Back to TOC Entry](#toc-sec-section-244) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-244a"></a>
+<a id="sec-section-244a"></a>
 #### Section 244A — Old age assistance.
 
 > **Status:** Modified (1× — 1935)
@@ -6207,10 +6207,10 @@ The General Assembly shall prescribe such laws as may be necessary for the
 granting and paying of old persons an annuity or pension.
 
 - **Ratified On:** November 5, 1935.
-- **History:** Creation proposed by 1934 Ky. Acts ch. 59, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=280) &bull; [↑ Back to TOC Entry](#toc-section-244a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 1934 Ky. Acts ch. 59, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=280) &bull; [↑ Back to TOC Entry](#toc-sec-section-244a) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-245"></a>
+<a id="sec-section-245"></a>
 #### Section 245 — Revision of statutes to conform to Constitution.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6239,9 +6239,9 @@ shall occur, the Governor shall appoint another or others in his or their place.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=282) &bull; [↑ Back to TOC Entry](#toc-section-245) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=282) &bull; [↑ Back to TOC Entry](#toc-sec-section-245) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-246"></a>
+<a id="sec-section-246"></a>
 #### Section 246 — Maximum limit on compensation of public officers.
 
 > **Status:** Modified (1× — 1949)
@@ -6275,10 +6275,10 @@ receive, for the year 1949, any compensation in excess of the limit in force pri
 adoption of this amendment.
 
 - **Ratified On:** November 8, 1949.
-- **History:** 1949 amendment was proposed by 1948 Ky. Acts ch. 172, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=283) &bull; [↑ Back to TOC Entry](#toc-section-246) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1949 amendment was proposed by 1948 Ky. Acts ch. 172, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=283) &bull; [↑ Back to TOC Entry](#toc-sec-section-246) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-247"></a>
+<a id="sec-section-247"></a>
 #### Section 247 — Public printing -- Contract for -- Officers not to have interest in --
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6299,9 +6299,9 @@ contracts shall be subject to the approval of the Governor.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=284) &bull; [↑ Back to TOC Entry](#toc-section-247) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=284) &bull; [↑ Back to TOC Entry](#toc-sec-section-247) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-248"></a>
+<a id="sec-section-248"></a>
 #### Section 248 — Juries -- Number of jurors -- Three-fourths may indict or give verdict.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6322,9 +6322,9 @@ signed by all the jurors who agree to it.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=285) &bull; [↑ Back to TOC Entry](#toc-section-248) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=285) &bull; [↑ Back to TOC Entry](#toc-sec-section-248) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-249"></a>
+<a id="sec-section-249"></a>
 #### Section 249 — Employees of General Assembly -- Number and compensation.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6345,9 +6345,9 @@ provide, by general law, for fixing the per diem or salary of all of said employ
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=286) &bull; [↑ Back to TOC Entry](#toc-section-249) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=286) &bull; [↑ Back to TOC Entry](#toc-sec-section-249) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-250"></a>
+<a id="sec-section-250"></a>
 #### Section 250 — Arbitration, method for to be provided.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6360,9 +6360,9 @@ parties who may choose that summary mode of adjustment.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=287) &bull; [↑ Back to TOC Entry](#toc-section-250) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=287) &bull; [↑ Back to TOC Entry](#toc-sec-section-250) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-251"></a>
+<a id="sec-section-251"></a>
 #### Section 251 — Limitation of actions to recover possession of land based on early
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6389,9 +6389,9 @@ of this Commonwealth.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=288) &bull; [↑ Back to TOC Entry](#toc-section-251) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=288) &bull; [↑ Back to TOC Entry](#toc-sec-section-251) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-252"></a>
+<a id="sec-section-252"></a>
 #### Section 252 — Houses of reform to be established and maintained.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6408,9 +6408,9 @@ Said institution shall be known as the "House of Reform."
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=289) &bull; [↑ Back to TOC Entry](#toc-section-252) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=289) &bull; [↑ Back to TOC Entry](#toc-sec-section-252) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-253"></a>
+<a id="sec-section-253"></a>
 #### Section 253 — Working of penitentiary prisoners -- When and where permitted.
 
 > **Status:** Modified (1× — 1915)
@@ -6425,7 +6425,7 @@ public works of the Commonwealth of Kentucky, or when, during pestilence or in c
 
 the destruction of the prison buildings, they cannot be confined in the penitentiary.
 
-That [Section 253](#section-253) of the Constitution be amended so that the Commonwealth of
+That [Section 253](#sec-section-253) of the Constitution be amended so that the Commonwealth of
 
 Kentucky may use and employ outside of the walls of the penitentiaries in such manner
 
@@ -6444,10 +6444,10 @@ ways or means, as may be provided by law, aid the counties for road and bridge p
 work on the State farm or farms.
 
 - **Ratified On:** November 2, 1915.
-- **History:** 1915 amendment was proposed by 1914 Ky. Acts ch. 93, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=290) &bull; [↑ Back to TOC Entry](#toc-section-253) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1915 amendment was proposed by 1914 Ky. Acts ch. 93, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=290) &bull; [↑ Back to TOC Entry](#toc-sec-section-253) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-254"></a>
+<a id="sec-section-254"></a>
 #### Section 254 — Control and support of convicts -- Leasing of labor.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6460,9 +6460,9 @@ be leased.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=291) &bull; [↑ Back to TOC Entry](#toc-section-254) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=291) &bull; [↑ Back to TOC Entry](#toc-sec-section-254) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-255"></a>
+<a id="sec-section-255"></a>
 #### Section 255 — Frankfort is state capital.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6475,9 +6475,9 @@ adoption of this Constitution.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=292) &bull; [↑ Back to TOC Entry](#toc-section-255) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=292) &bull; [↑ Back to TOC Entry](#toc-sec-section-255) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-255a"></a>
+<a id="sec-section-255a"></a>
 #### Section 255A — Personal right to hunt, fish, and harvest wildlife - Limitations.
 
 > **Status:** Modified (1× — 2011)
@@ -6497,14 +6497,14 @@ section shall not be construed to modify any provision of law relating to trespa
 rights, or the regulation of commercial activities.
 
 - **Ratified On:** November 6, 2012.
-- **History:** Creation proposed by 2011 Ky. Acts ch. 4, [sec. 1](#section-1).
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=302) &bull; [↑ Back to TOC Entry](#toc-section-255a) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** Creation proposed by 2011 Ky. Acts ch. 4, [sec. 1](#sec-section-1).
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=302) &bull; [↑ Back to TOC Entry](#toc-sec-section-255a) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## MODE OF REVISION
 
-<a id="section-256"></a>
+<a id="sec-section-256"></a>
 #### Section 256 — Amendments to Constitution -- How proposed and voted upon.
 
 > **Status:** Modified (1× — 1979)
@@ -6560,10 +6560,10 @@ resolution or vote of the General Assembly, proposing an amendment or amendments
 this Constitution.
 
 - **Ratified On:** November 6, 1979.
-- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 433, [sec. 1](#section-1); original version ratified August 3, 1891, and revised September 28, 1891.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=294) &bull; [↑ Back to TOC Entry](#toc-section-256) &bull; [⤒ Top of TOC](#table-of-contents)
+- **History:** 1979 amendment was proposed by 1978 Ky. Acts ch. 433, [sec. 1](#sec-section-1); original version ratified August 3, 1891, and revised September 28, 1891.
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=294) &bull; [↑ Back to TOC Entry](#toc-sec-section-256) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-257"></a>
+<a id="sec-section-257"></a>
 #### Section 257 — Publication of proposed amendments.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6578,9 +6578,9 @@ may be prescribed by law.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=295) &bull; [↑ Back to TOC Entry](#toc-section-257) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=295) &bull; [↑ Back to TOC Entry](#toc-sec-section-257) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-258"></a>
+<a id="sec-section-258"></a>
 #### Section 258 — Constitutional Convention -- How proposed, voted upon, and called.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6627,9 +6627,9 @@ revise or amend this Constitution, and such amendments as may have been made the
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=296) &bull; [↑ Back to TOC Entry](#toc-section-258) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=296) &bull; [↑ Back to TOC Entry](#toc-sec-section-258) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-259"></a>
+<a id="sec-section-259"></a>
 #### Section 259 — Number and qualifications of delegates.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6642,9 +6642,9 @@ elected from the same districts as said Representatives.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=297) &bull; [↑ Back to TOC Entry](#toc-section-259) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=297) &bull; [↑ Back to TOC Entry](#toc-sec-section-259) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-260"></a>
+<a id="sec-section-260"></a>
 #### Section 260 — Election of delegates -- meeting.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6659,9 +6659,9 @@ the State, and continue in session until their work is completed.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=298) &bull; [↑ Back to TOC Entry](#toc-section-260) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=298) &bull; [↑ Back to TOC Entry](#toc-sec-section-260) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-261"></a>
+<a id="sec-section-261"></a>
 #### Section 261 — Certification of election and compensation of delegates.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6674,9 +6674,9 @@ provide for their compensation.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=299) &bull; [↑ Back to TOC Entry](#toc-section-261) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=299) &bull; [↑ Back to TOC Entry](#toc-sec-section-261) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-262"></a>
+<a id="sec-section-262"></a>
 #### Section 262 — Determination of election and qualifications of delegates -- Contests.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6691,9 +6691,9 @@ cases, and for issuing a writ of election in case of a tie.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=300) &bull; [↑ Back to TOC Entry](#toc-section-262) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=300) &bull; [↑ Back to TOC Entry](#toc-sec-section-262) &bull; [⤒ Top of TOC](#table-of-contents)
 
-<a id="section-263"></a>
+<a id="sec-section-263"></a>
 #### Section 263 — Notice of election on question of calling convention.
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6706,13 +6706,13 @@ by the act directing said vote to be taken.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=301) &bull; [↑ Back to TOC Entry](#toc-section-263) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=301) &bull; [↑ Back to TOC Entry](#toc-sec-section-263) &bull; [⤒ Top of TOC](#table-of-contents)
 
 ---
 
 ## SCHEDULE
 
-<a id="schedule-and-ordinance"></a>
+<a id="sec-schedule-and-ordinance"></a>
 #### Schedule and Ordinance
 
 > **Status:** Original 1891 Text (Unamended)
@@ -6825,4 +6825,4 @@ therein instituted.
 
 - **Ratified On:** August 3, 1891, and revised September 28, 1891.
 - **History:** Not yet amended. ORDINANCE We, the representatives of the people of Kentucky, in Convention assembled, in their name and by their authority and in virtue of the power vested in us as Delegates from the counties and districts respectively affixed to our names, do ordain and proclaim the foregoing to be the Constitution of the Commonwealth of Kentucky from and after this date. Done at Frankfort this twenty-eighth day of September, in the year of our Lord one thousand eight hundred and ninety-one, and in the one hundredth year of the Commonwealth. Text as Ratified on: August 3, 1891, and revised September 28, 1891. History: Not yet amended.
-- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=306) &bull; [↑ Back to TOC Entry](#toc-schedule-and-ordinance) &bull; [⤒ Top of TOC](#table-of-contents)
+- **Source PDF:** [Official LRC PDF](https://apps.legislature.ky.gov/Law/Constitution/Constitution/ViewConstitution?rsn=306) &bull; [↑ Back to TOC Entry](#toc-sec-schedule-and-ordinance) &bull; [⤒ Top of TOC](#table-of-contents)
