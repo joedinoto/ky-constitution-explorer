@@ -4,10 +4,10 @@ The full text of the **Constitution of Kentucky** as of **December 4, 2026**, al
 
 ## Live Editions & Repository Links
 
-* **[Interactive Constitution Reader & Amendment Analytics (`kentucky_constitution.html`)](https://github.io)** — Features a sidebar TOC, search, and analytics.
-* **[Rendered Master Markdown Edition (`kentucky_constitution_md.html`)](https://github.io)** — Dynamic web view with hierarchical TOC and anchors.
-* **[Project Landing Hub](https://github.io)** — Central portal linking to all web tools and reports.
-* **[GitHub Repository](https://github.com)** — Source code, datasets, and documentation.
+* **[Interactive Constitution Reader & Amendment Analytics (`kentucky_constitution.html`)](https://joedinoto.github.io/ky-constitution-explorer/output_html/kentucky_constitution.html)** — Features a sidebar TOC, search, and analytics.
+* **[Rendered Master Markdown Edition (`kentucky_constitution_md.html`)](https://joedinoto.github.io/ky-constitution-explorer/output_html/kentucky_constitution_md.html)** — Dynamic web view with hierarchical TOC and anchors.
+* **[Project Landing Hub](https://joedinoto.github.io/ky-constitution-explorer/)** — Central portal linking to all web tools and reports.
+* **[GitHub Repository](https://github.comjoedinoto/ky-constitution-explorer)** — Source code, datasets, and documentation.
 
 ## Scraping & Data-Organization Challenges
 
