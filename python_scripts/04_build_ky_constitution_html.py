@@ -124,7 +124,8 @@ html_template = f"""<!DOCTYPE html>
     background: var(--bg);
     color: var(--text);
     display: flex;
-    height: 100vh;
+    height: 100dvh;
+    max-width: 100vw;
     overflow: hidden;
   }}
   #sidebar {{
@@ -591,6 +592,30 @@ html_template = f"""<!DOCTYPE html>
   table.data-tbl tr:hover td {{
     background: #f8fafc;
   }}
+
+  @media (max-width: 900px) {{
+    #sidebar {{
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 85vw !important;
+      max-width: 340px !important;
+      min-width: 0 !important;
+      height: 100dvh;
+      z-index: 1000;
+      margin-left: 0 !important;
+      transform: translateX(0);
+      transition: transform 0.22s ease;
+      box-shadow: 4px 0 20px rgba(0,0,0,0.35);
+    }}
+    #sidebar.collapsed {{
+      transform: translateX(-105%);
+    }}
+    #resizer {{
+      display: none !important;
+    }}
+  }}
 </style>
 </head>
 <body>
@@ -688,6 +713,9 @@ function linkifyAndHighlight(rawText, query) {{
 }}
 
 function jumpToSection(anchor) {{
+  if (window.innerWidth <= 900 && typeof setSidebarCollapsed === "function") {{
+    setSidebarCollapsed(true);
+  }}
   switchTab("reader");
   let target = document.getElementById(anchor);
   if (!target) {{
